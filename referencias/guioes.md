@@ -2,6 +2,11 @@
 
 Exemplos de ritmo, reviravoltas, pergunta e ponte do loop.
 
+## Y si tu mejor amiga te OLVIDARA en Año Nuevo
+Primeiro guião feito com o teste "tem de fazer sentido". 63 s. Uma só regra ("lo que tiras al fuego… lo OLVIDAS"), mostrada com uma piada aos 14 s. As pistas são "¡Suerte mañana!", a mala e os dedos com tinta verde. A última cena é a primeira vista de outra maneira. Falta a opinião do Bruno.
+
+> Lu mira a Tomi… y pregunta: "¿Y tú quién eres?" Tomi se ríe. Lu no. Es su mejor amiga… ¡y no lo CONOCE! Es la última noche del año. Y en esta plaza, la fogata tiene una regla: lo que tiras al fuego… lo OLVIDAS. Don Ramón quema un papel: "La final que perdimos." Y sonríe: "¿Cuál final?" Entonces Tomi ve otro papel, a medio quemar. Es la letra de Lu. Y dice… "TOMI". ¡Lo borró a PROPÓSITO! ¿Pero por qué? Don Ramón lo abraza: "¡Suerte mañana, muchacho!" ¿Suerte de qué? A su lado hay una maleta… que no es de nadie. Y Tomi tiene los dedos manchados… de tinta verde. No entiende nada. Solo le duele. Así que escribe otro papel: "LU". Si ella lo olvidó… él también. ¡Diez! ¡Nueve! ¡Ocho! Va a soltarlo… y entre las cenizas ve un papel más. Tinta verde. ¡Su PROPIA letra! "Mañana me MUDO." La maleta es suya. Él mismo quemó ese papel, para no pasar triste su última noche. Y Lu quemó su nombre… para no extrañarlo. ¡Tres! ¡Dos! ¡Uno! Tomi rompe el papel. Prefiere extrañarla. Y se acerca: "Hola. Soy Tomi." ¿Y tú qué harías: OLVIDAR o EXTRAÑAR? Comenta una palabra. Y como la primera vez…
+
 ## Y quién está detrás del ESPEJO
 Regras novas. 56 s. A revelação muda tudo desde o segundo 0; as pistas são os letreiros, o relógio e a camisola ao contrário.
 

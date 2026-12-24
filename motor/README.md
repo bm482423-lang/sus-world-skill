@@ -28,7 +28,7 @@ Precisa de `google-chrome`, `ffmpeg`, Node e Python com numpy. Os frames vão pa
 | `mix2.py` | Efeitos, ambiente e música no tempo certo | Sim |
 | `render.mjs`, `enc.sh` | Render e mp4 | Número de frames e duração |
 | `a/` | Efeitos de som para reutilizar | Acrescentar |
-| `cenarios-extra/` | Praça com torre do relógio e o `main.js` que a usa | Consulta |
+| `cenarios-extra/` | Praça com torre do relógio e o `main.js` que a usa; `fogueira/`, praça à noite com fogueira, contagem e fogo de artifício | Consulta |
 
 `a/voice.mp3` e `a/music.mp3` não estão no repositório: criam-se para cada vídeo.
 

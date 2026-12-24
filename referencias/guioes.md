@@ -2,6 +2,11 @@
 
 Exemplos de ritmo, reviravoltas, pergunta e ponte do loop.
 
+## Y quién falta en la FOTO de Año Nuevo
+64,6 s. Uma só regra ("Esa cámara no toma la foto de hoy. Toma la del PRÓXIMO año"). Pistas: a faixa diz 2028, a sombra tem boné, as fotos antigas estão penduradas atrás da mamá e é sempre ela que segura a máquina. O susto (falta alguém) vira ternura, e o final é a escolha do Tomi. Falta a opinião do Bruno.
+
+> Mamá toma la foto… ¡y Tomi no SALE! Nacho, sí. Lu, también. ¿Y Tomi? ¡Si estaba en MEDIO! Es treinta y uno de diciembre. Toda la vecindad posa para la foto de Año Nuevo… y mamá estrena una cámara del mercado. Otra foto. Tomi se pone hasta adelante. ¡NADA! Entonces Lu ve el letrero. En el patio dice: dos mil veintisiete. En la foto… ¡dos mil veintiOCHO! Esa cámara no toma la foto de hoy. Toma la del PRÓXIMO año. ¿Y en un año… Tomi ya no ESTÁ? Y hay algo peor. La foto termina de revelarse… y en el lugar de Tomi… está mamá. LLORANDO. Tomi tiembla. Si no hay cámara… no hay foto. Así que la agarra… ¡y la levanta para ROMPERLA! Pero ahí, colgadas, ve las otras fotos. Una por cada Año Nuevo. Tomi bebé. Tomi sin dientes. Tomi, Tomi… ¡TOMI! ¿Y mamá? No sale en NINGUNA. "¿Por qué, mamá?" "Porque alguien tiene que TOMARLA, mi amor." Tomi vuelve a ver la foto. En el piso… hay una sombra. La sombra de quien la toma. Y tiene… ¡GORRA! ¡Es ÉL! Tomi no falta en la foto. ¡Tomi la TOMÓ! Un año después, todos corren a posar. Tomi, no. Agarra la cámara: "Hoy sales TÚ, mamá." Y mamá llora… de FELICIDAD. ¿Y tú, en la foto: SALIR o TOMARLA? Comenta una palabra. Y fíjate en la sombra, cuando…
+
 ## Y si una UVA te cumpliera cualquier deseo
 63,8 s. Uma só regra ("las uvas solo cumplen lo que pides para OTRO"): aos 9 s vê-se que os desejos para si próprio falham e só no fim se percebe porquê. Pistas: o Nacho só aplaude, o 10, o nome na bola, o letreiro da casa, as onze uvas no prato. A decisão do Tomi usa a regra e causa o final. Falta a opinião do Bruno.
 

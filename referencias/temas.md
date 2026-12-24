@@ -13,6 +13,8 @@
 | Data | Vídeo | [categoria · mecanismo · sítio] | Voz | Pergunta |
 |---|---|---|---|---|
 | sai a 2027-01-07 | Y quién está detrás del ESPEJO | melhor amigo · estivemos sempre dentro do espelho · rua | Leon – Deep Cinematic Narrator | SALVARLO o SALVARTE |
+| sai a 2026-12-30 | Y quién falta en la FOTO de Año Nuevo | mãe/vecindad · o herói faltava porque foi ele que tirou a foto, para a mãe sair nela · pátio da vecindad | Roberto, Natural, Deep (`kv8mm0O10LmmJ1KUHP4L`) | SALIR o TOMARLA |
+| sai a 2026-12-29 | Y si una UVA te cumpliera cualquier deseo | melhor amigo · o Nacho gastou o único desejo dele no Tomi e pagava com as suas coisas · terraço na passagem de ano | Nacho Torres, Latin American Narrator (`ayN2ap4mwqC0aY14NsUt`) | PEDIR o DAR |
 | sai a 2026-12-28 | Y si una MALETA te quitara diez años | casal de vizinhos (don Ramón e doña Rosa) · cada volta era mais uma década a pedir-lhe que fosse com ela · esquina com a loja | SANDMOR, Latin Spanish Narrator (`NNyuU2PGU4uwmrHysPYW`) | VIAJAR o ESPERAR |
 | sai a 2026-12-27 | Y si tu mejor amiga te OLVIDARA en Año Nuevo | melhor amiga/mudança · foi o próprio herói que queimou a memória · praça à noite com fogueira | PaulLP storytelling voice (`G7PzgUnzbxpbetzC2QMe`) | OLVIDAR o EXTRAÑAR |
 | sai a 2026-12-26 | Y quién llora dentro de la bola de NIEVE | família/pai · o desconhecido era o pai · praça de Natal | sem registo | MAMÁ o PAPÁ |

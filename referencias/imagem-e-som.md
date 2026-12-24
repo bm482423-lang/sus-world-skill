@@ -30,6 +30,8 @@ Tomi (boné verde, camisola amarela), Nacho (afro, camisola vermelha 10), Lu (do
 - **A voz tem de se ouvir bem por cima de tudo.** `mix2.py` chama `voicecheck.check(voz, música, efeitos, ambiente)`, que mede de 600 a 5000 Hz só enquanto há voz e para a mistura se falhar. Não baixar os limites: baixar o que tapa a voz.
 - **Ambiente contínuo (fogueira, vento, multidão, chuva) numa pista à parte.** Tapa as palavras mesmo quando parece baixo, por isso é o que mais desce quando há voz. Os efeitos do mesmo som (labaredas) também contam.
 
+- **Música gerada com o fim mais alto do que o meio:** nivelar primeiro (janela de 2 s) e só depois aplicar a curva da história. Exemplo em `cenarios-extra/patio/mix2.py`.
+
 Cada par é mediana / pior 10%, em dB acima do fundo:
 
 | Vídeo | voz − música | voz − ambiente | voz − tudo |

@@ -13,6 +13,7 @@
 | Data | Vídeo | [categoria · mecanismo · sítio] | Voz | Pergunta |
 |---|---|---|---|---|
 | sai a 2027-01-07 | Y quién está detrás del ESPEJO | melhor amigo · estivemos sempre dentro do espelho · rua | Leon – Deep Cinematic Narrator | SALVARLO o SALVARTE |
+| sai a 2026-12-28 | Y si una MALETA te quitara diez años | casal de vizinhos (don Ramón e doña Rosa) · cada volta era mais uma década a pedir-lhe que fosse com ela · esquina com a loja | SANDMOR, Latin Spanish Narrator (`NNyuU2PGU4uwmrHysPYW`) | VIAJAR o ESPERAR |
 | sai a 2026-12-27 | Y si tu mejor amiga te OLVIDARA en Año Nuevo | melhor amiga/mudança · foi o próprio herói que queimou a memória · praça à noite com fogueira | PaulLP storytelling voice (`G7PzgUnzbxpbetzC2QMe`) | OLVIDAR o EXTRAÑAR |
 | sai a 2026-12-26 | Y quién llora dentro de la bola de NIEVE | família/pai · o desconhecido era o pai · praça de Natal | sem registo | MAMÁ o PAPÁ |
 | sai a 2026-12-25 | Y si TODOS se congelaran menos tú | melhor amigo · o vilão era o salvador · praça | David - Deep, Attractive, Mysterious | QUEDARTE o HUIR |

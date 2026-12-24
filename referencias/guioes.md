@@ -2,6 +2,11 @@
 
 Exemplos de ritmo, reviravoltas, pergunta e ponte do loop.
 
+## Y si una MALETA te quitara diez años
+64,5 s. Uma só regra ("cada vuelta… diez años menos"), dita e mostrada aos 14 s, a partir da tradição de dar a volta ao quarteirão com uma mala. A mesma pergunta ("¿Vienes?") e a mesma resposta ("Ahorita") repetem-se até a revelação lhes mudar o sentido, e no fim trocam de boca. Pistas: a pergunta, a manga laranja de fora da mala, o letreiro "50 AÑOS SIN CERRAR". Falta a opinião do Bruno.
+
+> Doña Rosa pasa con una maleta… ¡y se vuelve diez años más JOVEN! Su esposo, don Ramón, no lo puede creer. ¿Y por qué ella no se detiene? Es treinta y uno de diciembre. Dicen que si le das la vuelta a la manzana con una maleta… viajas. Pero nadie dijo que hacia ATRÁS. Cada vuelta… diez años menos. ¿Vienes, Ramón? Ahorita, mi amor. Tengo clientes. Así que Rosa da otra vuelta. ¡Cincuenta años! ¿Vienes? Ahorita… Otra vuelta. ¡Cuarenta! Don Ramón saca la cuenta. Treinta… veinte… ¡una NIÑA! ¡La va a PERDER! Y la tienda está llena. Don Ramón no la ha cerrado ni un solo día… en cincuenta años. ¡Veinte! Una vuelta más… y será tarde. Así que baja la cortina… y CORRE. La alcanza en la esquina. La maleta cae… y se abre. Adentro… hay ropa de ÉL. Rosa no quería ser joven. Quería que él fuera con ella. Se lo pidió a los sesenta. A los cincuenta. A los cuarenta. ¡Toda la VIDA! Y él siempre dijo: Ahorita. Don Ramón toma la maleta. Ahora, las vueltas las da él. ¡Cincuenta! ¡Treinta! ¡VEINTE! Y le pregunta: ¿Vienes? ¡AHORA! Y esta vez no dan la vuelta… siguen derecho. ¿Y tú qué harías: VIAJAR o ESPERAR? Comenta una palabra. Y en la última tarde del año…
+
 ## Y si tu mejor amiga te OLVIDARA en Año Nuevo
 Primeiro guião feito com o teste "tem de fazer sentido". 63 s. Uma só regra ("lo que tiras al fuego… lo OLVIDAS"), mostrada com uma piada aos 14 s. As pistas são "¡Suerte mañana!", a mala e os dedos com tinta verde. A última cena é a primeira vista de outra maneira. Falta a opinião do Bruno.
 

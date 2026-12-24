@@ -24,13 +24,14 @@ Com menos de ~14 vídeos, um padrão é uma **pista**, não uma prova. Não muda
 | 12-03 | CAMBIO | 1510 | 155 | 219 | 23,6 s | 1,8 s | 29,6% |
 | 12-04 | PERRO | 248 | 311 | 265 | 25,8 s | 8,9 s | 25,3% |
 | 12-05 | MERIENDA | 2279 | 148 | 260 | 18,9 s | 7,0 s | 24,2% |
-| 12-23 | SANTA (só 9 h, ainda a crescer) | – | – | 906 | – | 15,6 s | – |
+| 12-23 | SANTA (só 12 h, ainda a crescer) | – | 171 | 906 | 32,2 s | 15,6 s | 26,7% |
 | 12-24 | Compilação 1 | – | | | | | |
 | 12-26 | NIEVE (o Bruno achou-o confuso) | – | | | | | |
 | 12-27 | OLVIDARA (primeiro com o teste "tem de fazer sentido") | – | | | | | |
+| 12-28 | MALETA | – | | | | | |
 
 ## Pistas até agora
-- **SANTA:** mais de 3 vezes o melhor TikTok anterior e o maior tempo médio. Mudaram várias coisas ao mesmo tempo (época, personagem conhecida, título no primeiro frame, alguém que sabe o teu segredo), por isso não se sabe qual contou.
+- **SANTA:** mais de 3 vezes o melhor TikTok anterior e o maior tempo médio. No Instagram tem também o maior tempo médio até agora (32,2 s, contra 30,6 s da Ruleta), mas ainda só com 171 views. Mudaram várias coisas ao mesmo tempo (época, personagem conhecida, título no primeiro frame, alguém que sabe o teu segredo), por isso não se sabe qual contou.
 - **"Y quién…" com um pequeno roubo do dia a dia:** média de 2822 views no YouTube, contra 1412 nos "Y si…" (3 contra 4 vídeos).
 - **ABUELA:** o mais visto no Instagram e o que menos gente saltou.
 - **Mais fracos:** CAMBIO teve mais saltos e o pior tempo no TikTok; PERRO teve menos views no YouTube.

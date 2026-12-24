@@ -29,7 +29,7 @@ Precisa de `google-chrome`, `ffmpeg`, Node e Python com numpy. Os frames vão pa
 | `voicecheck.py` | Mede a voz contra a música, o ambiente e os efeitos e para a mistura se não se ouvir bem | Não |
 | `render.mjs`, `enc.sh` | Render e mp4 | Número de frames e duração |
 | `a/` | Efeitos de som para reutilizar | Acrescentar |
-| `cenarios-extra/` | Praça com torre do relógio e o `main.js` que a usa; `fogueira/`, praça à noite com fogueira, contagem e fogo de artifício; `esquina/`, rua com a loja do don Ramón ao pôr do sol e miniatura do quarteirão; `azotea/`, terraço na passagem de ano com sino, bicicleta, bola e casa da árvore; `patio/`, pátio da vecindad com fotos de Ano Novo, sombras no chão e a mãe do Tomi; `playa/`, praia com cabina telefónica, relógio de rua, foguetão, ecrã dividido e rebobinar | Consulta |
+| `cenarios-extra/` | Praça com torre do relógio e o `main.js` que a usa; `fogueira/`, praça à noite com fogueira, contagem e fogo de artifício; `esquina/`, rua com a loja do don Ramón ao pôr do sol e miniatura do quarteirão; `azotea/`, terraço na passagem de ano com sino, bicicleta, bola e casa da árvore; `patio/`, pátio da vecindad com fotos de Ano Novo, sombras no chão e a mãe do Tomi; `playa/`, praia com cabina telefónica, relógio de rua, foguetão, ecrã dividido e rebobinar; `pueblo/`, praça colonial à noite com pira, banca, fonte, beco, boneco de palha e gatinho | Consulta |
 
 `a/voice.mp3` e `a/music.mp3` não estão no repositório: criam-se para cada vídeo.
 

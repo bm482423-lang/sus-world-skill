@@ -2,6 +2,11 @@
 
 Exemplos de ritmo, reviravoltas, pergunta e ponte do loop.
 
+## Y quién DESPERTÓ al muñeco de Año Viejo
+65 s. Uma só regra ("Un muñeco solo despierta… si alguien lo NECESITA"). Pistas: tapa sempre a barriga, rouba leite, molha tudo menos a barriga e arranca o próprio braço para o fogo não chegar lá. O batimento parece um coração e é o gatinho. As cenas da fuga repetem-se aos 47 s com outro sentido. O final é a escolha do Tomi, e um ano depois abre-se um olho, que é a primeira imagem. Falta a opinião do Bruno.
+
+> El muñeco de Año Viejo abre los ojos… ¡y sale CORRIENDO! ¿Y por qué se tapa la PANZA? Es 31 de diciembre. El pueblo lo llenó de paja, para quemarlo a las doce. Así se va lo malo del año. Don Ramón se pone pálido: "Un muñeco solo despierta… si alguien lo NECESITA." ¿Pero QUIÉN? El muñeco pasa por un puesto… ¡y se roba la LECHE! Cruza la fuente… y se moja todo. Menos la panza. Entonces le cae un cohete… ¡y se le prende el BRAZO! ¡Se lo ARRANCA! Tomi lo alcanza: "¿Qué escondes ahí?" El muñeco le toma la mano… y se la pone encima. Pum, pum. Pum, pum. ¡Tiene CORAZÓN! Pero ya viene todo el pueblo: "¡Al FUEGO!" Tomi se pone enfrente: "¡NO! ¡Está VIVO!" Entonces, el muñeco confía en él… y se abre la camisa. Adentro hay dos orejas. ¡MIAU! No era su corazón… ¡era un GATITO! Se había metido en la paja, para no pasar frío. El muñeco no tenía miedo de quemarse. ¡Tenía miedo de que se quemara ÉL! El muñeco vuelve a su silla… y cierra los ojos. Ya nadie lo necesita. Don Ramón levanta la antorcha… ¡y Tomi se la APAGA! "Lo malo, que se vaya. Él se QUEDA." ¿Y tú qué harías: QUEMARLO o GUARDARLO? Comenta una palabra. Y si otra vez alguien lo necesita…
+
 ## Y quién te LLAMA desde el año que viene
 64,7 s. Uma só regra ("Ese teléfono habla con el PASADO", dez minutos atrás). Pistas: o Mateo diz que não vai acender nada, o don Ramón está à espera dele com o braço no ar, e o gelado cai do susto e não por acaso. As frases da chamada do início repetem-se aos 35 s e aí mudam de sentido. O Tomi salva o amigo ao desligar, e o telefone volta a tocar. Final cómico, de propósito diferente dos anteriores. Falta a opinião do Bruno.
 

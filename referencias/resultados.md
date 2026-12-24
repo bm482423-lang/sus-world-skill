@@ -27,6 +27,7 @@ Com menos de ~14 vídeos, um padrão é uma **pista**, não uma prova. Não muda
 | 12-23 | SANTA (só 9 h, ainda a crescer) | – | – | 906 | – | 15,6 s | – |
 | 12-24 | Compilação 1 | – | | | | | |
 | 12-26 | NIEVE (o Bruno achou-o confuso) | – | | | | | |
+| 12-27 | OLVIDARA (primeiro com o teste "tem de fazer sentido") | – | | | | | |
 
 ## Pistas até agora
 - **SANTA:** mais de 3 vezes o melhor TikTok anterior e o maior tempo médio. Mudaram várias coisas ao mesmo tempo (época, personagem conhecida, título no primeiro frame, alguém que sabe o teu segredo), por isso não se sabe qual contou.

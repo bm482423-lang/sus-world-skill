@@ -21,7 +21,7 @@ Ler [resultados](referencias/resultados.md), [história](referencias/historia.md
 7. **Imagem.** Copiar `motor/` para uma pasta de trabalho e mudar história, cenário, câmara e legendas, seguindo os tempos de `words.json`. Ver [motor/README.md](motor/README.md).
 8. **Stills.** Ver o meio de cada plano, o frame 0 e o último. Corrigir até estarem limpos.
 9. **Render e montagem.** 4 processos em paralelo, em segundo plano; depois `mix2.py` e `enc.sh`. A capa é o frame 0, guardado como `capa.png`.
-10. **Verificar o mp4.** Duração 55–65 s, som a −14 LUFS, frame 0 igual à capa, loop sem salto, nenhum frame vazio.
+10. **Verificar o mp4.** Duração 55–65 s, som a −14 LUFS, `voicecheck` com OK nas duas linhas (voz acima da música), frame 0 igual à capa, loop sem salto, nenhum frame vazio.
 11. **Guardar** mp4, `capa.png` e `motor/` (sem frames) em `/mnt/project-files/sus-world/<data>-<slug>/`.
 12. **Publicar.** Enviar mp4 e capa para `sus-world-media` e agendar: YouTube e Instagram pelo Metricool, TikTok pelo Buffer. Não é preciso perguntar ao Bruno. Confirmar nos dois calendários. Ver [publicação](referencias/publicacao.md).
 13. **Registar o que se aprendeu** (abaixo) e dizer ao Bruno o título, a data e a história em duas frases, com o vídeo e a capa.

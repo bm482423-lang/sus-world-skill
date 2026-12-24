@@ -69,14 +69,26 @@ wet=np.zeros_like(v)
 for d,g in((.017,.10),(.029,.075),(.047,.055),(.083,.035)):
     k=int(d*SR);wet[k:]+=v[:-k][:,::-1]*g
 v=v+wet*env([(0,1),(38.2,1),(38.4,1.8),(40.4,1.8),(40.6,1),(D,1)])[:,None]
-# duck music under voice
-e=np.convolve(np.abs(v[:,0]),np.ones(4800)/4800,'same');dk=1-.42*np.clip(e/.06,0,1)
-mix=v*1.0+m*(M*dk)[:,None]*.95+fx*.8+A*.5
+# voice clarity: less low rumble, a little presence
+def eq(x,f): 
+    X=np.fft.rfft(x,axis=0);q=np.fft.rfftfreq(len(x),1/SR);return np.fft.irfft(X*f(q)[:,None],len(x),axis=0).astype(np.float32)
+bell=lambda q,f0,w,g:10**(g/20*np.exp(-.5*(np.log2(np.maximum(q,1)/f0)/w)**2))
+_c=np.convolve(np.abs(v[:,0]),np.ones(2400)/2400,'same');v=v*np.clip((.07/np.maximum(_c,.012))**.35,.75,1.5)[:,None]  # evens out quiet words
+v=eq(v,lambda q:np.clip((q-50)/50,0,1)*bell(q,2800,.8,2.5))
+m=eq(m,lambda q:bell(q,2000,1.1,-5))  # hole in the music where the words live
+# duck music and effects under voice: the gain drops 80 ms before a word and comes back slowly
+a=np.abs(v[:,0]);h=480;a=a[:len(a)//h*h].reshape(-1,h).max(1);on=(a>.03).astype(float)
+on=np.array([on[max(0,i-25):i+9].max() for i in range(len(on))]);on=np.convolve(np.pad(on,8,'edge'),np.ones(17)/17,'valid')
+duck=np.interp(np.arange(N),np.arange(len(on))*h+h/2,on)
+MUS=m*(M*db(-4)*10**(-9*duck/20))[:,None]*.95
+REST=fx*.68*(10**(-7*duck/20))[:,None]+A*.35*(10**(-7*duck/20))[:,None]
+import voicecheck;voicecheck.check(v,MUS,REST)
+mix=v+MUS+REST
 # loop: music tail crossfades into its own start
 
 x=np.tanh(mix*1.05)
 x.astype(np.float32).tofile('mix.f32')
-for n,q in(('voz',v),('musica',m*(M*dk)[:,None]*.62),('sfx',fx*.8),('amb',A*.5)):print(n,round(20*np.log10(np.sqrt((q**2).mean())+1e-9),1))
+for n,q in(('voz',v),('musica',MUS),('sfx+amb',REST)):print(n,round(20*np.log10(np.sqrt((q**2).mean())+1e-9),1))
 b=load('a/music.mp3');print('music env',[round(20*np.log10(np.sqrt((b[i*SR*2:(i+1)*SR*2]**2).mean())+1e-9)) for i in range(30)])
 subprocess.run('ffmpeg -v error -y -f f32le -ar 48000 -ac 2 -i mix.f32 -af loudnorm=I=-14:TP=-1.2:LRA=9 -ar 48000 mix.wav',shell=True)
 print(subprocess.run('ffmpeg -i mix.wav -af ebur128=peak=true -f null - 2>&1|tail -12|grep -E "I:|Peak:|LRA:"',shell=True,capture_output=True,text=True).stdout, N/SR)

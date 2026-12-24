@@ -27,5 +27,16 @@ Tomi (boné verde, camisola amarela), Nacho (afro, camisola vermelha 10), Lu (do
 - Cerca de 8 efeitos por cada 10 s, no frame certo, sempre abaixo da voz. O ambiente muda com o sítio.
 - Procurar primeiro em `motor/a/` antes de gerar efeitos novos.
 - Volume final: −14 LUFS.
+- **A voz tem de se ouvir bem por cima de tudo.** `mix2.py` chama `voicecheck.check(voz, música, resto)`, que mede de 600 a 5000 Hz só enquanto há voz e para a mistura se falhar. Não baixar os limites: baixar a música ou os efeitos.
+
+| Vídeo | voz − música: mediana / pior 10% | voz − tudo: mediana / pior 10% |
+|---|---|---|
+| Mínimo a cumprir | 12 / 4 dB | 6 / 0 dB |
+| OLVIDARA v1 ("a musica de fundo ficou mt alta e quase n da para ouvir as vozes", Bruno, 2026-12-24) | 1,1 / −9,6 | −3,1 / −11,1 |
+| OLVIDARA v2 (falta a opinião do Bruno) | 13,6 / 4,3 | 7,5 / 0,9 |
+| TODOS se congelaran (aprovado) | 1,2 / −8,6 | −1,2 / −9,8 |
+| ESPEJO (sem queixa até agora) | 3,9 / −4,3 | −2,8 / −9,9 |
+
+O vídeo aprovado fica perto do recusado, por isso os limites têm folga de propósito. Os −14 LUFS não detetam este problema.
 
 O Claude não consegue ouvir o resultado: só mede volume e tempos. Dizer isso ao Bruno quando a voz ou a música for nova.

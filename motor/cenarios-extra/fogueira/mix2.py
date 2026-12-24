@@ -14,6 +14,7 @@ db=lambda d:10**(d/20)
 S={k:norm(load(f'a/{k}.mp3')) for k in 'gasp whoosh run kick pop sob dun freeze scrape bang burst bell flare peel camp fireworks scribble rip'.split()}
 fx=np.zeros((N,2),np.float32)
 def put(k,t,g,rate=1,pan=0,maxd=None):
+    if k in('flare','camp'):g+=FLAME
     x=S[k] if rate==1 else norm(load(f'a/{k}.mp3',rate));x=x.copy()
     if maxd: n=int(maxd*SR);x=x[:n];f=min(len(x),2400);x[-f:]*=np.linspace(1,0,f)[:,None]
     x=x*db(g)*np.array([min(1,1-pan),min(1,1+pan)]);i=int(t*SR);x=x[:max(0,N-i)];fx[i:i+len(x)]+=x
@@ -27,6 +28,7 @@ def steps(a,b,sp,g,pan0=0,pan1=0):
     while t<b:
         n=int(.05*SR);y=r.normal(0,1,n)*np.exp(-np.arange(n)/SR*90);y=np.convolve(y,np.ones(14)/14,'same')*db(g+r.uniform(-2,2));p=pan0+(pan1-pan0)*(t-a)/(b-a);i=int(t*SR);fx[i:i+n]+=np.stack([y*(1-max(0,p)),y*(1+min(0,p))],1);t+=sp*r.uniform(.92,1.08)
 W=put
+FLAME=-6  # dB on every burst of flames: Bruno heard the fire over the voices
 
 def tick(t,g,p=0): tone(t,2600,2200,.03,g,pan=p);tone(t+.004,900,700,.04,g-4,pan=p)
 W('whoosh',.2,-15,1.1);W('gasp',.05,-15,1.1,-.2);W('pop',1.76,-12,.8);W('dun',1.95,-13,1)
@@ -56,7 +58,7 @@ A=np.tile(loop,(int(N/len(loop))+2,1))[:N].copy()
 T=np.arange(N)/SR
 def env(P):return np.interp(T,[p[0] for p in P],[p[1] for p in P])
 A*=env([(0,.55),(20.8,.55),(21,.25),(22.2,.5),(39.6,.7),(39.9,.1),(45.3,.15),(51.9,.2),(52.1,.9),(D,.55)])[:,None]
-fr=load('a/camp.mp3');fr*=.05/np.sqrt((fr**2).mean());fr=np.tile(fr,(4,1))[:N]
+fr=load('a/camp.mp3');fr*=.035/np.sqrt((fr**2).mean());fr=np.tile(fr,(4,1))[:N]
 A+=fr*env([(0,.7),(6.4,.6),(8,1.6),(16,1),(17,1.7),(20,1),(39.7,1),(40,2.2),(42.7,1),(D,.7)])[:,None]
 # music: story arc + hard drops
 m=load('a/music.mp3');_e=np.abs(m).max(1);m=m[max(0,np.argmax(_e>.03)-480):][:N];m=np.pad(m,((0,N-len(m)),(0,0)));_i=int(58.4*SR);_f=np.clip((np.arange(N)-_i)/(1.0*SR),0,1)[:,None];_h=np.zeros_like(m);_h[_i:]=m[:N-_i];m=m*(1-_f)+_h*_f;m*=.1/np.sqrt((m**2).mean())
@@ -79,14 +81,15 @@ a=np.abs(v[:,0]);h=480;a=a[:len(a)//h*h].reshape(-1,h).max(1);on=(a>.03).astype(
 on=np.array([on[max(0,i-25):i+9].max() for i in range(len(on))]);on=np.convolve(np.pad(on,8,'edge'),np.ones(17)/17,'valid')
 duck=np.interp(np.arange(N),np.arange(len(on))*h+h/2,on)
 MUS=m*(M*db(-4)*10**(-9*duck/20))[:,None]*.95
-REST=fx*.68*(10**(-7*duck/20))[:,None]+A*.35*(10**(-7*duck/20))[:,None]
-import voicecheck;voicecheck.check(v,MUS,REST)
-mix=v+MUS+REST
+SFX=fx*.68*(10**(-7*duck/20))[:,None]
+AMB=A*.26*(10**(-14*duck/20))[:,None]  # fire, wind, crowd: constant sounds mask speech, so they drop the most
+import voicecheck;voicecheck.check(v,MUS,SFX,AMB)
+mix=v+MUS+SFX+AMB
 # loop: music tail crossfades into its own start
 
 x=np.tanh(mix*1.05)
 x.astype(np.float32).tofile('mix.f32')
-for n,q in(('voz',v),('musica',MUS),('sfx+amb',REST)):print(n,round(20*np.log10(np.sqrt((q**2).mean())+1e-9),1))
+for n,q in(('voz',v),('musica',MUS),('sfx',SFX),('amb',AMB)):print(n,round(20*np.log10(np.sqrt((q**2).mean())+1e-9),1))
 b=load('a/music.mp3');print('music env',[round(20*np.log10(np.sqrt((b[i*SR*2:(i+1)*SR*2]**2).mean())+1e-9)) for i in range(30)])
 subprocess.run('ffmpeg -v error -y -f f32le -ar 48000 -ac 2 -i mix.f32 -af loudnorm=I=-14:TP=-1.2:LRA=9,volume=-0.7dB -ar 48000 mix.wav',shell=True)
 print(subprocess.run('ffmpeg -i mix.wav -af ebur128=peak=true -f null - 2>&1|tail -12|grep -E "I:|Peak:|LRA:"',shell=True,capture_output=True,text=True).stdout, N/SR)

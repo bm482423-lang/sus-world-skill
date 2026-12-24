@@ -26,7 +26,7 @@ Precisa de `google-chrome`, `ffmpeg`, Node e Python com numpy. Os frames vão pa
 | `voice.py` | Tempos de cada palavra `W` e pausas a manter `KEEP` | Sim |
 | `words.json` | Tempos finais das legendas | Gerado |
 | `mix2.py` | Efeitos, ambiente e música no tempo certo | Sim |
-| `voicecheck.py` | Mede a voz contra a música e os efeitos e para a mistura se não se ouvir bem | Não |
+| `voicecheck.py` | Mede a voz contra a música, o ambiente e os efeitos e para a mistura se não se ouvir bem | Não |
 | `render.mjs`, `enc.sh` | Render e mp4 | Número de frames e duração |
 | `a/` | Efeitos de som para reutilizar | Acrescentar |
 | `cenarios-extra/` | Praça com torre do relógio e o `main.js` que a usa; `fogueira/`, praça à noite com fogueira, contagem e fogo de artifício | Consulta |

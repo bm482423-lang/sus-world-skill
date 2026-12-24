@@ -81,14 +81,15 @@ a=np.abs(v[:,0]);h=480;a=a[:len(a)//h*h].reshape(-1,h).max(1);on=(a>.03).astype(
 on=np.array([on[max(0,i-25):i+9].max() for i in range(len(on))]);on=np.convolve(np.pad(on,8,'edge'),np.ones(17)/17,'valid')
 duck=np.interp(np.arange(N),np.arange(len(on))*h+h/2,on)
 MUS=m*(M*db(-4)*10**(-9*duck/20))[:,None]*.95
-REST=fx*.68*(10**(-7*duck/20))[:,None]+A*.35*(10**(-7*duck/20))[:,None]
-import voicecheck;voicecheck.check(v,MUS,REST)
-mix=v+MUS+REST
+SFX=fx*.68*(10**(-7*duck/20))[:,None]
+AMB=A*.26*(10**(-14*duck/20))[:,None]  # fire, wind, crowd: constant sounds mask speech, so they drop the most
+import voicecheck;voicecheck.check(v,MUS,SFX,AMB)
+mix=v+MUS+SFX+AMB
 # loop: music tail crossfades into its own start
 
 x=np.tanh(mix*1.05)
 x.astype(np.float32).tofile('mix.f32')
-for n,q in(('voz',v),('musica',MUS),('sfx+amb',REST)):print(n,round(20*np.log10(np.sqrt((q**2).mean())+1e-9),1))
+for n,q in(('voz',v),('musica',MUS),('sfx',SFX),('amb',AMB)):print(n,round(20*np.log10(np.sqrt((q**2).mean())+1e-9),1))
 b=load('a/music.mp3');print('music env',[round(20*np.log10(np.sqrt((b[i*SR*2:(i+1)*SR*2]**2).mean())+1e-9)) for i in range(30)])
 subprocess.run('ffmpeg -v error -y -f f32le -ar 48000 -ac 2 -i mix.f32 -af loudnorm=I=-14:TP=-1.2:LRA=9 -ar 48000 mix.wav',shell=True)
 print(subprocess.run('ffmpeg -i mix.wav -af ebur128=peak=true -f null - 2>&1|tail -12|grep -E "I:|Peak:|LRA:"',shell=True,capture_output=True,text=True).stdout, N/SR)

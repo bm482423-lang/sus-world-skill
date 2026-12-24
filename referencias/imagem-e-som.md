@@ -27,16 +27,20 @@ Tomi (boné verde, camisola amarela), Nacho (afro, camisola vermelha 10), Lu (do
 - Cerca de 8 efeitos por cada 10 s, no frame certo, sempre abaixo da voz. O ambiente muda com o sítio.
 - Procurar primeiro em `motor/a/` antes de gerar efeitos novos.
 - Volume final: −14 LUFS.
-- **A voz tem de se ouvir bem por cima de tudo.** `mix2.py` chama `voicecheck.check(voz, música, resto)`, que mede de 600 a 5000 Hz só enquanto há voz e para a mistura se falhar. Não baixar os limites: baixar a música ou os efeitos.
+- **A voz tem de se ouvir bem por cima de tudo.** `mix2.py` chama `voicecheck.check(voz, música, efeitos, ambiente)`, que mede de 600 a 5000 Hz só enquanto há voz e para a mistura se falhar. Não baixar os limites: baixar o que tapa a voz.
+- **Ambiente contínuo (fogueira, vento, multidão, chuva) numa pista à parte.** Tapa as palavras mesmo quando parece baixo, por isso é o que mais desce quando há voz. Os efeitos do mesmo som (labaredas) também contam.
 
-| Vídeo | voz − música: mediana / pior 10% | voz − tudo: mediana / pior 10% |
-|---|---|---|
-| Mínimo a cumprir | 12 / 4 dB | 6 / 0 dB |
-| OLVIDARA v1 ("a musica de fundo ficou mt alta e quase n da para ouvir as vozes", Bruno, 2026-12-24) | 1,1 / −9,6 | −3,1 / −11,1 |
-| OLVIDARA v2 (falta a opinião do Bruno) | 13,6 / 4,3 | 7,5 / 0,9 |
-| TODOS se congelaran (aprovado) | 1,2 / −8,6 | −1,2 / −9,8 |
-| ESPEJO (sem queixa até agora) | 3,9 / −4,3 | −2,8 / −9,9 |
+Cada par é mediana / pior 10%, em dB acima do fundo:
 
-O vídeo aprovado fica perto do recusado, por isso os limites têm folga de propósito. Os −14 LUFS não detetam este problema.
+| Vídeo | voz − música | voz − ambiente | voz − tudo |
+|---|---|---|---|
+| Mínimo a cumprir | 12 / 4 | 18 / 10 | 8 / 1 |
+| TODOS se congelaran (aprovado) | 1,2 / −8,6 | 31,9 / 6,8 | −1,2 / −9,8 |
+| OLVIDARA v1 ("a musica de fundo ficou mt alta e quase n da para ouvir as vozes", Bruno, 2026-12-24) | 1,1 / −9,6 | não medido | −3,1 / −11,1 |
+| OLVIDARA v2 ("o som da fogueira tambem abafa um pouco as vozes", Bruno, 2026-12-24) | 13,6 / 4,3 | 12,3 / 5,2 | 7,5 / 0,9 |
+| OLVIDARA v3 (falta a opinião do Bruno) | 13,6 / 4,3 | 22,9 / 15,4 | 10,3 / 2,8 |
+| ESPEJO (sem queixa até agora) | 3,9 / −4,3 | 2,4 / −4,7 | −2,8 / −9,9 |
+
+O vídeo aprovado não cumpre os mínimos da música, por isso eles têm folga de propósito. Os −14 LUFS não detetam nenhum destes problemas.
 
 O Claude não consegue ouvir o resultado: só mede volume e tempos. Dizer isso ao Bruno quando a voz ou a música for nova.

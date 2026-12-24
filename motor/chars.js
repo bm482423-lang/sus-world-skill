@@ -79,6 +79,10 @@ export function drawProp(c,k,x,y,t){
   if(k==='camL'){c.scale(.8,.8);camara(c);}
   if(k==='foto'&&FOTO.img){c.rotate(-.08);P(c,c=>{c.roundRect(-74,-150,148,178,8);});fs(c,'#fff',9);c.drawImage(FOTO.img,-62,-138,124,124);}
   if(k==='uva')uva(c,0,-14,24);
+  if(k==='tel'||k==='tel0'){c.rotate(k==='tel'?.12:0);P(c,c=>{c.roundRect(-17,-84,34,168,15);});fs(c,'#d9202b',11);for(const q of[-72,72]){P(c,c=>{c.roundRect(-16,q-27,58,54,17);});fs(c,'#d9202b',11);}P(c,c=>{c.roundRect(-10,-78,20,156,10);});c.fillStyle='#d9202b';c.fill();c.fillStyle='rgba(255,255,255,.4)';c.fillRect(-9,-58,6,116);if(k==='tel'){ell(c,0,0,17,17);c.fillStyle=INK;c.fill();}}
+  if(k==='cono'||k==='cono0'){c.rotate(.06);P(c,c=>{c.moveTo(-40,-34);c.lineTo(40,-34);c.lineTo(0,74);c.closePath();});fs(c,'#e2a14e',11);c.save();c.clip();c.lineWidth=5;c.strokeStyle='#a8682a';for(let i=-4;i<5;i++){P(c,c=>{c.moveTo(i*20-60,-40);c.lineTo(i*20+40,80);c.moveTo(i*20+60,-40);c.lineTo(i*20-40,80);});c.stroke();}c.restore();P(c,c=>{c.roundRect(-46,-46,92,20,9);});fs(c,'#f0b765',9);
+    if(k==='cono'){ell(c,0,-88,56,50);fs(c,'#ff8ac0',11);P(c,c=>{c.moveTo(-50,-62);c.quadraticCurveTo(-38,-30,-24,-54);c.quadraticCurveTo(-8,-22,8,-52);c.quadraticCurveTo(26,-28,50,-62);});c.fillStyle='#ff8ac0';c.fill();c.lineWidth=9;c.strokeStyle=INK;c.stroke();c.fillStyle='rgba(255,255,255,.7)';ell(c,-20,-106,13,9,-.5);c.fill();c.lineWidth=6;for(const[x,y,q]of[[14,-108,'#fff'],[28,-84,'#ffd23e'],[-6,-80,'#fff'],[-32,-82,'#ffd23e']]){c.strokeStyle=q;P(c,c=>{c.moveTo(x-6,y-4);c.lineTo(x+6,y+4);});c.stroke();}ell(c,4,-140,14,14);fs(c,'#e2141f',8);}
+    ell(c,0,18,15,15);c.fillStyle=INK;c.fill();}
   if(k.startsWith('plato:'))plato(c,0,0,1,+k.slice(6));
   if(k==='perro'){c.scale(.82,.82);perro(c,0,170,t,{eyes:'shut'});}
   if(k==='perro2'){c.scale(.82,.82);perro(c,0,170,t,{eyes:'dot'});}
@@ -270,3 +274,7 @@ export function toy(c,k){c.lineJoin=c.lineCap='round';
   if(k==='casco'){P(c,c=>{c.moveTo(-90,-8);c.bezierCurveTo(-100,-150,100,-150,90,-8);c.closePath();});fs(c,'#ff7ad1',14);c.lineWidth=12;c.strokeStyle='#fff';for(const x of[-36,0,36]){P(c,c=>{c.moveTo(x*.6,-104);c.quadraticCurveTo(x*1.2,-70,x*1.3,-28);});c.stroke();}}
   if(k==='cometa'){P(c,c=>{c.moveTo(0,-250);c.lineTo(84,-150);c.lineTo(0,-10);c.lineTo(-84,-150);c.closePath();});fs(c,'#ff4b3e',13);P(c,c=>{c.moveTo(0,-250);c.lineTo(0,-10);c.moveTo(-84,-150);c.lineTo(84,-150);});c.lineWidth=8;c.strokeStyle='#ffd23e';c.stroke();}
 }
+
+// flat rocket for bubbles and cards, 200 x 420 centred
+export function cohete2d(c,fire=0,t=0){c.save();c.lineJoin=c.lineCap='round';if(fire){P(c,c=>{c.moveTo(-46,140);c.quadraticCurveTo(-30,230,0,270+Math.sin(t*50)*22);c.quadraticCurveTo(30,230,46,140);});fs(c,'#ff7a1f',12);P(c,c=>{c.moveTo(-22,140);c.quadraticCurveTo(-12,190,0,214);c.quadraticCurveTo(12,190,22,140);});c.fillStyle='#ffd23e';c.fill();}
+  for(const q of[-1,1]){P(c,c=>{c.moveTo(q*50,40);c.lineTo(q*104,120);c.lineTo(q*104,160);c.lineTo(q*50,130);c.closePath();});fs(c,'#2f7de0',13);}P(c,c=>{c.rect(-54,-100,108,240);});fs(c,'#e2141f',14);c.fillStyle='#fff';c.fillRect(-47,-78,94,24);c.fillRect(-47,92,94,24);P(c,c=>{c.moveTo(-70,-100);c.lineTo(70,-100);c.lineTo(0,-215);c.closePath();});fs(c,'#ffd23e',14);c.restore();}

@@ -2,6 +2,11 @@
 
 Exemplos de ritmo, reviravoltas, pergunta e ponte do loop.
 
+## Y quién te LLAMA desde el año que viene
+64,7 s. Uma só regra ("Ese teléfono habla con el PASADO", dez minutos atrás). Pistas: o Mateo diz que não vai acender nada, o don Ramón está à espera dele com o braço no ar, e o gelado cai do susto e não por acaso. As frases da chamada do início repetem-se aos 35 s e aí mudam de sentido. O Tomi salva o amigo ao desligar, e o telefone volta a tocar. Final cómico, de propósito diferente dos anteriores. Falta a opinião do Bruno.
+
+> Tomi contesta el teléfono… ¡y escucha su PROPIA voz! "¡Soy TÚ! ¡Te llamo desde el año que VIENE!" Es 31 de diciembre. Faltan diez minutos para las doce. Tomi se ríe. Pero la voz le dice: "Se te va a caer el helado." ¡PLAF! Ya no se ríe. "En diez minutos, Mateo sale VOLANDO. ¡Quítale el cohete!" Su amigo Mateo carga un cohete… ¡GIGANTE! Así que corre: "¡SUÉLTALO!" "¡Pero si yo no lo voy a encender!" Tomi jala. Mateo jala. El cohete se engancha en su capucha… cae sobre una vela… ¡y Mateo sale VOLANDO! Suenan las doce. Ese teléfono habla con el PASADO. ¡Todavía puede avisarse! Tomi marca. Y del otro lado… contesta ÉL. "¡Soy TÚ! ¡Te llamo desde el año que…!" Y se queda mudo. Son las MISMAS palabras. El helado se cayó… por el susto. Y Mateo no iba a encender nada: le llevaba el cohete a don Ramón. El accidente no causó la llamada. ¡La llamada causó el ACCIDENTE! Tomi respira… y dice: "Perdón. Número EQUIVOCADO." Y cuelga. Diez minutos antes, Tomi se come su helado. Don Ramón lanza el cohete. Y Mateo… sigue en el SUELO. ¡Feliz año! Pero el teléfono… vuelve a SONAR. ¿Y tú qué harías: CONTESTAR o COLGAR? Comenta una palabra. Porque esta vez…
+
 ## Y quién falta en la FOTO de Año Nuevo
 64,6 s. Uma só regra ("Esa cámara no toma la foto de hoy. Toma la del PRÓXIMO año"). Pistas: a faixa diz 2028, a sombra tem boné, as fotos antigas estão penduradas atrás da mamá e é sempre ela que segura a máquina. O susto (falta alguém) vira ternura, e o final é a escolha do Tomi. Falta a opinião do Bruno.
 

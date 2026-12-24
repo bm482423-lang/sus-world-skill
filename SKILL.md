@@ -15,7 +15,7 @@ Ler [resultados](referencias/resultados.md), [história](referencias/historia.md
 1. **Data primeiro.** Encontrar a próxima meia-noite livre (00:00 de Lisboa, um vídeo por dia), vendo o Metricool e o Buffer. O tema tem de ser da época dessa data, não do dia em que o vídeo é feito.
 2. **Resultados.** Ler os números recentes, atualizar `referencias/resultados.md` e usar o que resultou.
 3. **Tema e título.** Ver as regras de rotação em `temas.md`. Escrever 3 títulos e escolher o mais irresistível.
-4. **Enredo e guião.** Escrever 5 enredos, eliminar os que se adivinham e só depois escrever as frases (150–190 palavras). Passar a lista de verificação de `historia.md` antes de gastar créditos na voz.
+4. **Enredo e guião.** Escrever 5 enredos, eliminar os que se adivinham e só depois escrever as frases (150–190 palavras). **Antes de gastar créditos na voz, passar o teste "tem de fazer sentido"** e a lista de verificação de `historia.md`. A clareza vem antes do espanto.
 5. **Voz.** Gerar com o conector ElevenLabs (`creative_generate_speech`): uma só take, voz diferente da do vídeo anterior. Descarregar para `a/voice.mp3`. Transcrever com `creative_transcribe_audio` para ter o início e o fim de cada palavra e pô-los em `W`, no `voice.py`. O script corta as pausas, acelera um pouco e cria `words.json`. Ver [imagem e som](referencias/imagem-e-som.md).
 6. **Música e efeitos.** Música nova para `a/music.mp3`. Efeitos: primeiro os de `motor/a/`, gerar só os que faltarem. Marcar os tempos em `mix2.py`.
 7. **Imagem.** Copiar `motor/` para uma pasta de trabalho e mudar história, cenário, câmara e legendas, seguindo os tempos de `words.json`. Ver [motor/README.md](motor/README.md).

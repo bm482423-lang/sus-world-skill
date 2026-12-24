@@ -7,6 +7,9 @@ Com menos de ~14 vídeos, um padrão é uma **pista**, não uma prova. Não muda
 ## O que o Bruno disse que funcionou
 - 2026-12-24: o vídeo do Pai Natal "deu muito certo". As regras novas das histórias mantêm-se.
 
+## O que o Bruno disse que não funcionou
+- 2026-12-24, "Y quién llora dentro de la bola de NIEVE": "o plot ficou meio sem sentido, espero que melhores no proximo". Regras a mais e coisas por explicar. Ver o exemplo em [historia.md](historia.md).
+
 ## Números (lidos a 2026-12-24)
 "–" quer dizer sem dados. "Saltaram" é quem saiu nos primeiros 3 s no Instagram.
 
@@ -23,6 +26,7 @@ Com menos de ~14 vídeos, um padrão é uma **pista**, não uma prova. Não muda
 | 12-05 | MERIENDA | 2279 | 148 | 260 | 18,9 s | 7,0 s | 24,2% |
 | 12-23 | SANTA (só 9 h, ainda a crescer) | – | – | 906 | – | 15,6 s | – |
 | 12-24 | Compilação 1 | – | | | | | |
+| 12-26 | NIEVE (o Bruno achou-o confuso) | – | | | | | |
 
 ## Pistas até agora
 - **SANTA:** mais de 3 vezes o melhor TikTok anterior e o maior tempo médio. Mudaram várias coisas ao mesmo tempo (época, personagem conhecida, título no primeiro frame, alguém que sabe o teu segredo), por isso não se sabe qual contou.

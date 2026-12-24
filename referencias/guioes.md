@@ -2,6 +2,11 @@
 
 Exemplos de ritmo, reviravoltas, pergunta e ponte do loop.
 
+## Y si una UVA te cumpliera cualquier deseo
+63,8 s. Uma só regra ("las uvas solo cumplen lo que pides para OTRO"): aos 9 s vê-se que os desejos para si próprio falham e só no fim se percebe porquê. Pistas: o Nacho só aplaude, o 10, o nome na bola, o letreiro da casa, as onze uvas no prato. A decisão do Tomi usa a regra e causa o final. Falta a opinião do Bruno.
+
+> Tomi se come una uva… ¡y le cae una BICI del cielo! ¿Y por qué solo a ÉL? Es Año Nuevo. Doce campanadas, doce uvas… y cada uva, un deseo. Lu pide una corona. Nada. Don Ramón pide pelo. ¡Nada! Pero Tomi pide un balón… ¡PUM! ¡Una casa del árbol! ¡PUUUM! Y Nacho, su mejor amigo, solo aplaude. Entonces Tomi mira la bici. Tiene un número: el DIEZ. El balón tiene un nombre. La casa… también. ¡Todo era de NACHO! ¡Cada deseo se lo QUITA a él! Y queda una sola uva. La que Tomi guardó para lo que más quiere en el mundo: un perro. Abre la boca… y ve a Nacho. Está abrazando a su perro, con los ojos cerrados. Como si se DESPIDIERA. ¡Nacho ya lo sabía! ¿Pero cómo? En su plato quedan once uvas. Solo se comió UNA. "¿Qué pediste, Nacho?" "Que se te cumpla todo a ti… aunque sea con lo MÍO. Tú siempre me das la mitad de tu torta." Las uvas solo cumplen… lo que pides para OTRO. ¡Última campanada! Tomi se come la uva: "¡Que todo vuelva con NACHO!" ¡Y todo vuelve! Tomi se queda sin nada… hasta que Nacho parte sus once uvas. Mitad y mitad. ¿Y tú, con la última uva: PEDIR o DAR? Comenta una palabra. Porque cada Año Nuevo…
+
 ## Y si una MALETA te quitara diez años
 64,5 s. Uma só regra ("cada vuelta… diez años menos"), dita e mostrada aos 14 s, a partir da tradição de dar a volta ao quarteirão com uma mala. A mesma pergunta ("¿Vienes?") e a mesma resposta ("Ahorita") repetem-se até a revelação lhes mudar o sentido, e no fim trocam de boca. Pistas: a pergunta, a manga laranja de fora da mala, o letreiro "50 AÑOS SIN CERRAR". Falta a opinião do Bruno.
 

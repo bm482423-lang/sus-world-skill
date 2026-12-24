@@ -8,5 +8,6 @@ Para usar: copiar `motor/` para uma pasta de trabalho e depois estes ficheiros p
 - `post.js`: contador de uvas, prato em ecrã inteiro, cartões "PARA MÍ / PARA OTRO", divisão das 11 uvas e janela do loop em forma de uva.
 - `par.sh folha.jpg t1 t2 …`: imagens de teste em 3 processos; 12 imagens demoram cerca de 5 s.
 - Cuidado: quando uma palavra grande coincide com algo que é preciso ler (o 10 da camisola), apontar a câmara mais para baixo para o pormenor ficar acima da legenda.
+- Título do primeiro frame: a primeira linha fica abaixo da marca de água (y ≥ 390) para ela não tapar a última letra.
 - Efeitos novos em `motor/a/`: `campana` (sino de igreja), `ladrido` (cãozinho), `uva` (dentada e engolir), `casa` (casa a cair).
 - Som medido (mediana / pior 10%): música 15,0 / 6,7, ambiente 23,4 / 16,1, tudo 10,8 / 3,5.

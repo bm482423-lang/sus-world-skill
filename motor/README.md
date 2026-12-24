@@ -1,0 +1,36 @@
+# Motor dos vídeos
+
+three.js no Chrome sem janela, sem GPU. A versão que está aqui desenha "Y quién está detrás del ESPEJO" (1688 frames, 56,27 s): copiar a pasta e mudar a história.
+
+## Comandos (dentro da pasta copiada)
+```bash
+npm i
+sed 's/BUNDLE/main.b.js/' page.html > main.html
+bash sheet.sh folha.jpg 0 5.2 33 56.2      # monta e faz uma folha de stills nesses segundos
+for w in 0 1 2 3; do node render.mjs 820$w $w 4 & done; wait   # ~5 min; retoma se parar
+python3 voice.py                           # corta a voz e escreve words.json
+python3 mix2.py                            # mistura para mix.wav a -14 LUFS
+bash enc.sh                                # v1.mp4
+```
+Precisa de `google-chrome`, `ffmpeg`, Node e Python com numpy. Os frames vão para `/tmp/fr`: apagar os que mudarem antes de voltar a renderizar.
+
+## Ficheiros
+| Ficheiro | O que é | Muda em cada vídeo? |
+|---|---|---|
+| `story.js` | O que cada personagem faz e a lista de planos `SH` | Sim |
+| `post.js` | Legendas, título, pergunta, flashes, loop | Textos, cores e tempos |
+| `mirror.js` | Cenário: rua com espelho gigante | Trocar por um novo |
+| `head0.js`, `build.py` | Base comum; `build.py` junta tudo em `main.js` e define `NF` (número de frames) | `NF` e o cenário |
+| `chars.js` | Personagens, expressões e objetos | Só para acrescentar |
+| `world.js` | Peças 3D (caixas, prédios, árvores, letreiros) | Só para acrescentar |
+| `voice.py` | Tempos de cada palavra `W` e pausas a manter `KEEP` | Sim |
+| `words.json` | Tempos finais das legendas | Gerado |
+| `mix2.py` | Efeitos, ambiente e música no tempo certo | Sim |
+| `render.mjs`, `enc.sh` | Render e mp4 | Número de frames e duração |
+| `a/` | Efeitos de som para reutilizar | Acrescentar |
+| `cenarios-extra/` | Praça com torre do relógio e o `main.js` que a usa | Consulta |
+
+`a/voice.mp3` e `a/music.mp3` não estão no repositório: criam-se para cada vídeo.
+
+## Mudar o número de frames
+O total aparece em `build.py` (NF), `render.mjs`, `mix2.py` (D) e `enc.sh` (-t). Mudar nos quatro.

@@ -1,0 +1,40 @@
+# Resultados e o que funciona
+
+O Bruno quer tudo o que dá certo anotado aqui, para os vídeos seguintes o usarem. Atualizar em cada vídeo.
+
+Com menos de ~14 vídeos, um padrão é uma **pista**, não uma prova. Não mudar tudo por causa de um só vídeo.
+
+## O que o Bruno disse que funcionou
+- 2026-12-24: o vídeo do Pai Natal "deu muito certo". As regras novas das histórias mantêm-se.
+
+## Números (lidos a 2026-12-24)
+"–" quer dizer sem dados. "Saltaram" é quem saiu nos primeiros 3 s no Instagram.
+
+| Data | Vídeo | YouTube | Instagram | TikTok | Tempo médio IG | Tempo médio TikTok | Saltaram |
+|---|---|---|---|---|---|---|---|
+| 11-26 | Ruleta | 1808 | 255 | 1 | 30,6 s | – | 26,0% |
+| 11-27 | Phil Ivey | 1457 | 186 | 0 | 26,9 s | – | 22,0% |
+| 11-29 | CALCETINES | 2812 | 2063 | 0 | 24,3 s | – | 26,8% |
+| 11-30 | ABUELA | 1611 | 2087 | 0 | 29,4 s | – | 20,5% |
+| 12-01 | PIZZA | 4359 | 182 | 0 | 25,5 s | – | 26,9% |
+| 12-02 | DESEOS | 1294 | 1624 | 200 | 28,4 s | 3,7 s | 23,3% |
+| 12-03 | CAMBIO | 1510 | 155 | 219 | 23,6 s | 1,8 s | 29,6% |
+| 12-04 | PERRO | 248 | 311 | 265 | 25,8 s | 8,9 s | 25,3% |
+| 12-05 | MERIENDA | 2279 | 148 | 260 | 18,9 s | 7,0 s | 24,2% |
+| 12-23 | SANTA (só 9 h, ainda a crescer) | – | – | 906 | – | 15,6 s | – |
+| 12-24 | Compilação 1 | – | | | | | |
+
+## Pistas até agora
+- **SANTA:** mais de 3 vezes o melhor TikTok anterior e o maior tempo médio. Mudaram várias coisas ao mesmo tempo (época, personagem conhecida, título no primeiro frame, alguém que sabe o teu segredo), por isso não se sabe qual contou.
+- **"Y quién…" com um pequeno roubo do dia a dia:** média de 2822 views no YouTube, contra 1412 nos "Y si…" (3 contra 4 vídeos).
+- **ABUELA:** o mais visto no Instagram e o que menos gente saltou.
+- **Mais fracos:** CAMBIO teve mais saltos e o pior tempo no TikTok; PERRO teve menos views no YouTube.
+- **Pergunta final:** quase não traz comentários (2 no total). Vale a pena testar outra forma.
+
+## Como ler os números
+- Metricool, `getAnalyticsDataByMetrics`, brandId 8420812.
+  - TikTok: TKPO02, TKPO05, TKPO07 views, TKPO08 likes, TKPO09 comentários, TKPO10 partilhas, TKPO13 viu até ao fim, TKPO15 tempo médio.
+  - Instagram: IGRE02, IGRE03, IGRE23 views, IGRE24 tempo médio, IGRE30 saltaram, IGRE07, IGRE10, IGRE21.
+  - YouTube: YTVV02, YTVV17, YTVV06 views, YTVV08 tempo médio, YTVV09, YTVV11, YTVV12. Vieram vazios a 2026-12-24.
+- O que faltar: Buffer `list_posts` (org 6b082097b1b925c96ec42369, status sent, includeMetrics true).
+- Os números contam a partir das 48 h. Fechar a linha aos 7 dias.

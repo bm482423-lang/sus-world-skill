@@ -1,0 +1,1 @@
+for k in 0 1 2 3 4 5 6; do ffmpeg -v error -y -framerate 30 -i /tmp/fr/c$k/%05d.jpg -vf "scale=out_range=tv:out_color_matrix=bt709,format=yuv420p" -r 30 -c:v libx264 -preset veryfast -crf 17 -video_track_timescale 30000 -color_range tv -colorspace bt709 /tmp/seg/c$k.mp4; done

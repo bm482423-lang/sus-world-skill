@@ -1,0 +1,32 @@
+# Temas
+
+## Rotação
+- Pelo menos 2 em cada 3 vídeos fora de casa, com amigos ou pessoas da cidade. Casa ou família nunca duas vezes seguidas.
+- Não repetir uma ideia, a categoria dos últimos 3 vídeos, nem o mecanismo da reviravolta do vídeo anterior.
+- Sem pessoas reais ou famosas.
+- Vários vídeos seguidos da mesma época são normais, cada um com ideia diferente. A época tem de fazer parte do enredo, não ser só decoração.
+
+## Épocas (público latino)
+1–26 dez Natal · 27 dez–1 jan passagem de ano · 2–6 jan Reis · perto de 14 fev São Valentim · Carnaval · Páscoa · Dia da Mãe e do Pai · verão e férias · regresso às aulas · 24 out–2 nov Halloween e Dia de Mortos. Fora disto, a estação do ano ou um tema normal.
+
+## Já feitos (mais recente primeiro)
+| Data | Vídeo | [categoria · mecanismo · sítio] | Voz | Pergunta |
+|---|---|---|---|---|
+| sai a 2027-01-07 | Y quién está detrás del ESPEJO | melhor amigo · estivemos sempre dentro do espelho · rua | Leon – Deep Cinematic Narrator | SALVARLO o SALVARTE |
+| sai a 2026-12-25 | Y si TODOS se congelaran menos tú | melhor amigo · o vilão era o salvador · praça | David - Deep, Attractive, Mysterious | QUEDARTE o HUIR |
+| 2026-12-24 | Y si cuatro amigos tuvieran UNA sola sombra (compilação) | amigos · a sombra é o Tomi já velho · fogueira | El Faraon 2 - Abuelo Narrador De Historias | LLAMAR o ESPERAR |
+| 2026-12-23 | Y si SANTA supiera tu secreto | melhor amigo · amigo disfarçado (agora proibido) · praça | sem registo | confesar o huir |
+| 2026-12-05 | MERIENDA a un penal | | | |
+| 2026-12-04 | PERRO con otra familia | | | |
+| 2026-12-03 | CAMBIO de más | | | |
+| 2026-12-02 | Y quién roba los DESEOS | | | |
+| 2026-12-01 | Y quién se come tu PIZZA | | | |
+| 2026-11-30 | Y si tu ABUELA fuera mejor gamer | | | |
+| 2026-11-29 | Y quién se roba tus CALCETINES | | | |
+| 2026-11-27 | Phil Ivey (caso real; já não se fazem) | | | |
+| 2026-11-26 | Ruleta (caso real; já não se fazem) | | | |
+
+Os campos vazios não ficaram registados.
+
+## Ideia escrita mas não produzida
+Mateo no último autocarro: o condutor é o Mateo daqui a 50 anos e os passageiros são pessoas que ele ainda vai salvar. Só fazer se o Bruno pedir.

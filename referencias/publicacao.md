@@ -1,0 +1,31 @@
+# Publicação
+
+Pedido do Bruno (2026-12-24): agendar cada vídeo novo para a próxima meia-noite livre (00:00 de Lisboa), sem perguntar, e dizer a data no fim.
+
+## Passos
+1. Ver os **dois** calendários: Metricool `getScheduledPosts` (blogId 8420812, Europe/Lisbon) e Buffer `list_posts` (org 6b082097b1b925c96ec42369, status scheduled). Um dia só está livre se não tiver vídeo em nenhum. Repetir mesmo antes de agendar.
+2. Enviar para o repositório público `sus-world-media`, em `main`: `videos/<slug>.mp4` e `covers/<slug>.png` (1080x1920). Confirmar que os dois links descarregam:
+   `https://raw.githubusercontent.com/bm482423-lang/sus-world-media/main/videos/<slug>.mp4`
+3. **YouTube e Instagram pelo Metricool** (`createScheduledPost`), com o link do mp4 em media e o da capa em `videoThumbnailUrl`.
+   - YouTube: type short, category ENTERTAINMENT, público, madeForKids false, notifySubscribers false.
+   - Instagram: type REEL, showReelOnFeed true.
+4. **TikTok pelo Buffer** (canal 6b082aec8541f09ecbaf049e): `upload_asset` com o link e depois `create_post`, schedulingType automatic, mode customScheduled, título em metadata.tiktok.title, thumbnailOffset 0.
+5. Confirmar nos dois calendários. No dia seguinte, confirmar que saiu nos três canais e que a capa apareceu.
+
+Texto em todos: o título, a pergunta com as duas opções e "Comenta una palabra.". Sem hashtags.
+
+## Regras
+- Nunca dois vídeos no mesmo dia, nem o mesmo vídeo no mesmo canal pelos dois serviços.
+- Pedido do Bruno: não marcar como gerado por IA. Deixar de fora `isAiGenerated`, `isAiGeneratedContent` e `isAigc`.
+- O Metricool não tem "publicar agora": usar uma hora uns minutos à frente.
+
+## Problemas conhecidos
+| Problema | O que fazer |
+|---|---|
+| A capa não sobe no YouTube | O canal tem de estar verificado (youtube.com/verify). Senão, pô-la no YouTube Studio |
+| TikTok ignora a capa | Só aceita em contas Business. Por isso o frame 0 é a capa |
+| Metricool: limite diário de envios do YouTube | Aconteceu às 01:03 e resultou às 08:15 do mesmo dia. Não insistir entre as 00:00 e as 08:00 |
+| Buffer: "requires additional permissions" | O Bruno tem de religar o Buffer em claude.ai/customize/connectors |
+| Vídeo com mais de 100 MB | O GitHub não aceita. Comprimir para cerca de 90 MB |
+
+O primeiro vídeo curto agendado pelo Metricool sai a 2026-12-25 às 00:00. Falta confirmar se correu bem e se as capas apareceram.

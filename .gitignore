@@ -1,0 +1,10 @@
+node_modules/
+main.html
+main.b.js
+motor/main.js
+st/
+*.f32
+*.wav
+*.mp4
+l
+.env

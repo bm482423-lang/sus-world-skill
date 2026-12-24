@@ -1,0 +1,43 @@
+---
+name: sus-world-videos
+description: Fazer um vídeo do canal Sus World (YouTube, Instagram, TikTok), do tema ao agendamento. Usar quando se pede um vídeo novo, uma capa, um guião ou uma compilação do Sus World, ou para registar o que resultou.
+---
+# Vídeos do Sus World
+
+Vídeo vertical 1080x1920, 30 fps, 55–65 s. Personagens 2D de cabeça redonda num mundo 3D, histórias "Y si…" / "Y quién…" narradas em espanhol latino. Faz-se tudo na cloud, sem PC nem GPU. Falar com o Bruno em português europeu.
+
+**Quem manda, se houver conflito:** o que o Bruno disser agora, depois a memória do projeto, se for mais recente, e depois esta skill.
+
+## Antes de começar
+Ler [resultados](referencias/resultados.md), [história](referencias/historia.md) e [temas](referencias/temas.md). Ler as outras referências no passo que as usa.
+
+## Passos
+1. **Data primeiro.** Encontrar a próxima meia-noite livre (00:00 de Lisboa, um vídeo por dia), vendo o Metricool e o Buffer. O tema tem de ser da época dessa data, não do dia em que o vídeo é feito.
+2. **Resultados.** Ler os números recentes, atualizar `referencias/resultados.md` e usar o que resultou.
+3. **Tema e título.** Ver as regras de rotação em `temas.md`. Escrever 3 títulos e escolher o mais irresistível.
+4. **Enredo e guião.** Escrever 5 enredos, eliminar os que se adivinham e só depois escrever as frases (150–190 palavras). Passar a lista de verificação de `historia.md` antes de gastar créditos na voz.
+5. **Voz.** Gerar com o conector ElevenLabs (`creative_generate_speech`): uma só take, voz diferente da do vídeo anterior. Descarregar para `a/voice.mp3`. Transcrever com `creative_transcribe_audio` para ter o início e o fim de cada palavra e pô-los em `W`, no `voice.py`. O script corta as pausas, acelera um pouco e cria `words.json`. Ver [imagem e som](referencias/imagem-e-som.md).
+6. **Música e efeitos.** Música nova para `a/music.mp3`. Efeitos: primeiro os de `motor/a/`, gerar só os que faltarem. Marcar os tempos em `mix2.py`.
+7. **Imagem.** Copiar `motor/` para uma pasta de trabalho e mudar história, cenário, câmara e legendas, seguindo os tempos de `words.json`. Ver [motor/README.md](motor/README.md).
+8. **Stills.** Ver o meio de cada plano, o frame 0 e o último. Corrigir até estarem limpos.
+9. **Render e montagem.** 4 processos em paralelo, em segundo plano; depois `mix2.py` e `enc.sh`. A capa é o frame 0, guardado como `capa.png`.
+10. **Verificar o mp4.** Duração 55–65 s, som a −14 LUFS, frame 0 igual à capa, loop sem salto, nenhum frame vazio.
+11. **Guardar** mp4, `capa.png` e `motor/` (sem frames) em `/mnt/project-files/sus-world/<data>-<slug>/`.
+12. **Publicar.** Enviar mp4 e capa para `sus-world-media` e agendar: YouTube e Instagram pelo Metricool, TikTok pelo Buffer. Não é preciso perguntar ao Bruno. Confirmar nos dois calendários. Ver [publicação](referencias/publicacao.md).
+13. **Registar o que se aprendeu** (abaixo) e dizer ao Bruno o título, a data e a história em duas frases, com o vídeo e a capa.
+
+## Registar, sempre, no fim de cada vídeo
+Atualizar neste repositório, com commit e push para `main`:
+- `referencias/temas.md`: linha nova com [categoria · mecanismo · sítio], voz e opções da pergunta.
+- `referencias/resultados.md`: linha nova, ainda sem números. Anotar o que o Bruno disser que resultou, com a data.
+- `referencias/guioes.md`: o guião, se for um bom exemplo.
+- `motor/`: cenários, personagens e efeitos novos que sirvam para outros vídeos. Sem frames, vozes, músicas nem mp4.
+- A regra certa, quando algo falhou e foi corrigido.
+
+Nunca pôr aqui chaves, palavras-passe ou ficheiros `.env`.
+
+## Se algo falhar
+Não agendar nada incompleto. Dizer ao Bruno o que falhou e o que é preciso. Se falhar só um canal, dizer qual e não repetir os que já ficaram agendados.
+
+## No dia seguinte
+Confirmar que o vídeo saiu nos três canais e que a capa apareceu. Se falhou, dizer ao Bruno. Os números só contam a partir das 48 h.

@@ -1,0 +1,1 @@
+ffmpeg -v error -y -framerate 30 -i /tmp/fr/%05d.jpg -i mix.wav -vf "scale=out_range=tv:out_color_matrix=bt709,format=yuv420p" -c:v libx264 -preset veryfast -crf 19 -color_range tv -colorspace bt709 -color_primaries bt709 -color_trc bt709 -c:a aac -b:a 192k -movflags +faststart -t 56.2667 v1.mp4

@@ -8,3 +8,4 @@ st/
 *.mp4
 l
 .env
+__pycache__/

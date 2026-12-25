@@ -2,6 +2,11 @@
 
 Exemplos de ritmo, reviravoltas, pergunta e ponte do loop.
 
+## Y quién DESAPARECE al partir la rosca de Reyes
+64,8 s. Uma só regra ("quien esconde el muñequito, desaparece… hasta que alguien se lo reciba"), mostrada antes de ser explicada. Pistas: a cadeira vazia, a rosca que se morde sozinha, as cerejas que faltam. O que parecia um roubo era um pedido de ajuda, e a razão é pequena e humana (a Lu não tinha dinheiro para os tamales). A regra volta-se contra o Tomi no fim. Falta a opinião do Bruno.
+
+> Nacho esconde el muñequito de la rosca… ¡y DESAPARECE! Su ropa, su voz… ¡nada! Hasta que Tomi estira la mano: "¡Dámelo!" ¡Y Nacho VUELVE! Don Ramón se pone pálido: "Así es esta rosca de Reyes. Quien esconde el muñequito, desaparece… hasta que alguien se lo reciba." Todos se ríen. Pero entonces… la rosca se muerde SOLA. Si este muñequito está en la mesa… ¿quién tiene el del año PASADO? ¡Alguien lleva un AÑO desaparecido! Tomi mira la rosca. Faltan todas las CEREZAS. Y solo una amiga se comía primero las cerezas: LU. Un día dejó de venir. Todos pensaron que ya no los quería. Nadie puede verla. Así que Tomi esconde el muñequito… y DESAPARECE también. Y ahí está Lu. ¡Gritándoles a todos! Un año entero. No se robaba la rosca… ¡pedía AYUDA! El que saca el muñequito paga los tamales. Lu no tenía dinero… y le dio pena. Tomi abre la mano: "Dámelo." ¡Y Lu VUELVE! Pero ahora… nadie ve a TOMI. Solo Lu sabe dónde está. Así que estira la mano: "¡Dámelo!" Y este año, los tamales los pagan entre TODOS. ¿Y tú qué harías: DESAPARECER o QUEDARTE? Comenta una palabra. Y al año siguiente…
+
 ## Y quién APAGÓ la estrella de los Reyes Magos
 64,7 s. Uma só regra ("los Reyes solo le dejan regalo al que está DORMIDO") que dá o preço da escolha e explica porque o don Ramón nunca recebeu nada. Pistas: a estrela treme e uma nuvem passa por TRÁS dela. O presente do fim é o que ele pediu aos nove anos. O loop liga "Y cada noche de Reyes…" a "Los Reyes Magos siguen la estrella…".
 

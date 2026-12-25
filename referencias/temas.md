@@ -12,6 +12,7 @@
 ## Já feitos (mais recente primeiro)
 | Data | Vídeo | [categoria · mecanismo · sítio] | Voz | Pergunta |
 |---|---|---|---|---|
+| sai a 2027-01-03 | Y quién APAGÓ la estrella de los Reyes Magos | don Ramón/aldeia · ninguém a apagou: a estrela é uma lâmpada de lata que ele acende à manivela há 60 noites de Reis, por isso nunca recebeu presente · dunas, cerro e quartos à noite | Daniel - Warm, Natural and Genuine (`T7BErSAR6r6NDaGdTLKB`) | SUBIR o DORMIR |
 | sai a 2027-01-01 | Y quién DESPERTÓ al muñeco de Año Viejo | aldeia/boneco de Ano Velho · o que o acordou foi um gatinho a dormir na palha da barriga; o "coração" era o gatinho · praça colonial à noite | Edwin Orozco - Colombian Stories (`eenbp9bQ68w4OociIBtA`) | QUEMARLO o GUARDARLO |
 | sai a 2027-01-07 | Y quién está detrás del ESPEJO | melhor amigo · estivemos sempre dentro do espelho · rua | Leon – Deep Cinematic Narrator | SALVARLO o SALVARTE |
 | sai a 2026-12-30 | Y quién falta en la FOTO de Año Nuevo | mãe/vecindad · o herói faltava porque foi ele que tirou a foto, para a mãe sair nela · pátio da vecindad | Roberto, Natural, Deep (`kv8mm0O10LmmJ1KUHP4L`) | SALIR o TOMARLA |

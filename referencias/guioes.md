@@ -2,6 +2,11 @@
 
 Exemplos de ritmo, reviravoltas, pergunta e ponte do loop.
 
+## Y quién APAGÓ la estrella de los Reyes Magos
+64,7 s. Uma só regra ("los Reyes solo le dejan regalo al que está DORMIDO") que dá o preço da escolha e explica porque o don Ramón nunca recebeu nada. Pistas: a estrela treme e uma nuvem passa por TRÁS dela. O presente do fim é o que ele pediu aos nove anos. O loop liga "Y cada noche de Reyes…" a "Los Reyes Magos siguen la estrella…".
+
+> Los Reyes Magos siguen la estrella… ¡y la estrella se APAGA! ¿Quién la apagó? Es noche de Reyes. Sin estrella, los camellos dan vueltas… ¡y se van para otro lado! Tomi lo ve desde su cama. ¡Adiós, regalos! Pero la estrella vuelve. Débil. Y TIEMBLA. ¿Desde cuándo tiembla una estrella? Entonces pasa una nube… ¡por DETRÁS! ¡Esa estrella no está en el cielo! ¡Está en la punta del cerro! Tomi salta de la cama. Y eso es grave: los Reyes solo le dejan regalo… al que está DORMIDO. Pero sube. Arriba hay una estrella de lata, una manivela… y alguien de rodillas. ¡Don RAMÓN! "¿Usted la apagó?" "No, muchacho. Yo la ENCIENDO." Cuando Ramón tenía nueve años, los Reyes se perdieron. Así que subió una estrella al cerro. Mientras alguien le da vueltas… brilla. Lleva sesenta noches de Reyes aquí arriba. Despierto. ¡Sesenta años… sin un solo REGALO! Pero hoy, sus brazos ya no pueden. ¡Se apaga! ¡Los Reyes se van! Y Tomi todavía puede volver a su cama. "Váyase a dormir. Hoy la enciendo YO." ¡Y la estrella brilla como NUNCA! En la mañana, Tomi no tiene regalo. Don Ramón… sí. El caballito de madera que pidió… a los NUEVE años. ¿Y tú, esa noche: SUBIR o DORMIR? Comenta una palabra. Y cada noche de Reyes…
+
 ## Y quién DESPERTÓ al muñeco de Año Viejo
 65 s. Uma só regra ("Un muñeco solo despierta… si alguien lo NECESITA"). Pistas: tapa sempre a barriga, rouba leite, molha tudo menos a barriga e arranca o próprio braço para o fogo não chegar lá. O batimento parece um coração e é o gatinho. As cenas da fuga repetem-se aos 47 s com outro sentido. O final é a escolha do Tomi, e um ano depois abre-se um olho, que é a primeira imagem. Falta a opinião do Bruno.
 

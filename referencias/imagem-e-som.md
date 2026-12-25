@@ -7,6 +7,8 @@ Tomi (boné verde, camisola amarela), Nacho (afro, camisola vermelha 10), Lu (do
 - Pelo menos um cenário novo por vídeo.
 - Uma ação e um movimento de câmara por frase. A câmara nunca para.
 - As personagens nunca ficam dentro de objetos nem tapadas por eles. Nada atravessa nada.
+- Se o segredo é um objeto do cenário, escondê-lo até à revelação (no vídeo da estrela, o cerro e o poste só aparecem quando se afasta o plano). Ver o frame 0 com esta pergunta: já se percebe o final?
+- Nos planos abertos as personagens ficam à altura das legendas (y 1480): descê-las para y 1740 com `capY` em `post.js`.
 - Legendas de 1–2 palavras, no tempo da voz. A palavra forte leva cor.
 - Marca do canal pequena e transparente num canto superior.
 

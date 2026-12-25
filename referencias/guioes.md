@@ -2,6 +2,11 @@
 
 Exemplos de ritmo, reviravoltas, pergunta e ponte do loop.
 
+## Y si tu carta a los REYES pesara una tonelada
+64,0 s. Uma só regra ("una carta con una mentira… PESA"), provada logo a seguir com o cabelo do don Ramón. Pistas: a Lu não trouxe carta, tem no pulso um bocado de globo rebentado, diz "ya estoy GRANDE", a fenda do chão corre até ela e a mão do Tomi tapa metade de "LU NO QUIERE". A decisão com custo é apagar a bicicleta para dar espaço à verdade da amiga. O loop liga "Me porté MUY bien…" ao globo que cai como pedra. Falta a opinião do Bruno.
+
+> El globo de Tomi cae como PIEDRA… ¡y rompe el piso! ¿Por qué el suyo no VUELA? Es noche de Reyes. Todos mandan su carta en un globo. Pero en esta plaza, una carta con una mentira… PESA. Don Ramón hace la prueba: "Tengo mucho PELO." ¡PUM! ¿Y qué mentira escribió Tomi? Se pone rojo… y corrige: "Me porté… más o MENOS." Lu, su mejor amiga, lo ayuda a soltarlo. Ella no trajo carta: "Ya estoy GRANDE para eso." El globo sube… sube… ¡y se CAE! ¡Todavía hay OTRA mentira! ¿Será la bici? No. La quiere desde hace un AÑO. Solo queda la última línea: "Lu no quiere NADA." Tomi voltea. Lu mira los globos… y se le sale una lágrima. "El año pasado, mi globo se ROMPIÓ. Y mis zapatos amanecieron… VACÍOS." Por eso decía que no quería nada. La mentira no era de Tomi… ¡era de LU! Él solo la copió. Y en la hoja ya no cabe nada más. Así que Tomi borra su BICI… y le da el lápiz a ella. Lu escribe la verdad. Y el globo… ¡VUELA! Amanece. Y en la ventana de Lu hay una bici… ¡con DOS asientos! ¿Y tú, si algo te duele: DECIRLO o CALLARLO? Comenta una palabra. Y al año siguiente, Tomi escribe: "Me porté MUY bien…"
+
 ## Y quién DESAPARECE al partir la rosca de Reyes
 64,8 s. Uma só regra ("quien esconde el muñequito, desaparece… hasta que alguien se lo reciba"), mostrada antes de ser explicada. Pistas: a cadeira vazia, a rosca que se morde sozinha, as cerejas que faltam. O que parecia um roubo era um pedido de ajuda, e a razão é pequena e humana (a Lu não tinha dinheiro para os tamales). A regra volta-se contra o Tomi no fim. Falta a opinião do Bruno.
 

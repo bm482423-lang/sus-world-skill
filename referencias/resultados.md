@@ -34,6 +34,7 @@ Com menos de ~14 vídeos, um padrão é uma **pista**, não uma prova. Não muda
 | 12-31 | LLAMA (final cómico, ecrã dividido) | – | | | | | |
 | 01-01 | MUÑECO (boneco de palha que acorda, gatinho escondido) | – | | | | | |
 | 01-03 | ESTRELLA (don Ramón acende a estrela dos Reis à manivela) | – | | | | | |
+| 01-04 | ZAPATOS (os sapatos andam sozinhos até à janela vazia do sapateiro) | – | | | | | |
 | 01-05 | ROSCA (quem esconde o bonequinho desaparece; a Lu invisível há um ano) | – | | | | | |
 
 ## Pistas até agora

@@ -24,6 +24,7 @@ Texto em todos: o título, a pergunta com as duas opções e "Comenta una palabr
 |---|---|
 | A capa não sobe no YouTube | O canal tem de estar verificado (youtube.com/verify). Senão, pô-la no YouTube Studio |
 | TikTok ignora a capa | Só aceita em contas Business. Por isso o frame 0 é a capa |
+| Buffer: "Scheduled posts limit reached" | O plano só aceita 10 posts agendados. Abre um lugar por dia, quando o vídeo da meia-noite sai: agendar o TikTok logo depois. Apareceu a 2026-12-25 |
 | Metricool: limite diário de envios do YouTube | Aconteceu às 01:03 e resultou às 08:15 do mesmo dia. Não insistir entre as 00:00 e as 08:00 |
 | Buffer: "requires additional permissions" | O Bruno tem de religar o Buffer em claude.ai/customize/connectors |
 | Buffer: `list_posts` com vários estados juntos veio vazio, embora houvesse posts | Pedir só `["scheduled"]`. Uma lista vazia não prova que o dia está livre |

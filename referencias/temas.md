@@ -12,6 +12,7 @@
 ## Já feitos (mais recente primeiro)
 | Data | Vídeo | [categoria · mecanismo · sítio] | Voz | Pergunta |
 |---|---|---|---|---|
+| sai a 2027-01-04 | Y si tus ZAPATOS se fueran sin ti | vizinho, o sapateiro rabugento don Chema · os sapatos não fugiam: foram encher a janela vazia dele, porque cortou os seus sapatos vermelhos para remendar os de todos · rua das janelas e oficina na noite de Reis | Ruva - Narrador mexicano natural (`BgSuJ0Hy2FCBCixYWq4c`) | DEJARLOS o LLEVÁRTELOS |
 | sai a 2027-01-05 | Y quién DESAPARECE al partir la rosca de Reyes | amiga Lu · não roubava a rosca, pedia ajuda: estava invisível há um ano porque escondeu o bonequinho por não ter dinheiro · mesa na rua em frente à padaria | Picaiola - Warm, Clear (`MMg50Rq1jyJ5ngEK4Yvg`) | DESAPARECER o QUEDARTE |
 | sai a 2027-01-03 | Y quién APAGÓ la estrella de los Reyes Magos | don Ramón/aldeia · ninguém a apagou: a estrela é uma lâmpada de lata que ele acende à manivela há 60 noites de Reis, por isso nunca recebeu presente · dunas, cerro e quartos à noite | Daniel - Warm, Natural and Genuine (`T7BErSAR6r6NDaGdTLKB`) | SUBIR o DORMIR |
 | sai a 2027-01-01 | Y quién DESPERTÓ al muñeco de Año Viejo | aldeia/boneco de Ano Velho · o que o acordou foi um gatinho a dormir na palha da barriga; o "coração" era o gatinho · praça colonial à noite | Edwin Orozco - Colombian Stories (`eenbp9bQ68w4OociIBtA`) | QUEMARLO o GUARDARLO |

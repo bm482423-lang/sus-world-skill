@@ -33,6 +33,7 @@ Com menos de ~14 vídeos, um padrão é uma **pista**, não uma prova. Não muda
 | 12-30 | FOTO | – | | | | | |
 | 12-31 | LLAMA (final cómico, ecrã dividido) | – | | | | | |
 | 01-01 | MUÑECO (boneco de palha que acorda, gatinho escondido) | – | | | | | |
+| 01-03 | ESTRELLA (don Ramón acende a estrela dos Reis à manivela) | – | | | | | |
 
 ## Pistas até agora
 - **SANTA:** mais de 3 vezes o melhor TikTok anterior e o maior tempo médio. No Instagram tem também o maior tempo médio até agora (32,2 s, contra 30,6 s da Ruleta), mas ainda só com 171 views. Mudaram várias coisas ao mesmo tempo (época, personagem conhecida, título no primeiro frame, alguém que sabe o teu segredo), por isso não se sabe qual contou.

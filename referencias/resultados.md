@@ -46,7 +46,7 @@ Com menos de ~14 vídeos, um padrão é uma **pista**, não uma prova. Não muda
 - **ABUELA:** o mais visto no Instagram e o que menos gente saltou.
 - **Mais fracos:** CAMBIO teve mais saltos e o pior tempo no TikTok; PERRO teve menos views no YouTube.
 - **NIEVE:** a história que o Bruno achou confusa tem, nas primeiras 11 h, o menor tempo médio no Instagram (17,1 s) e quase o maior número de saltos (29,4%). Aponta para a regra "tem de fazer sentido", mas são poucas horas.
-- **Pergunta final:** quase não traz comentários (2 no total). Vale a pena testar outra forma.
+- **Pergunta final de duas opções:** quase não traz comentários. A 2026-12-26, 12 vídeos curtos com cerca de 37 500 views tinham 6 comentários e 4 partilhas (as do YouTube não aparecem). O Bruno mandou trocá-la por uma pergunta pessoal mais uma frase de envio, e alongar os vídeos para 70–75 s. Vale para os vídeos feitos a partir de 2026-12-27: comparar comentários, partilhas e tempo médio com os anteriores. O tempo médio em percentagem pode descer só por o vídeo ser mais longo.
 
 ## Como ler os números
 - Metricool, `getAnalyticsDataByMetrics`, brandId 8420812.

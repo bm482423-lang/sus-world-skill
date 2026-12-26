@@ -4,7 +4,8 @@ three.js no Chrome sem janela, sem GPU. A versão que está aqui desenha "Y qui�
 
 ## Comandos (dentro da pasta copiada)
 ```bash
-npm i
+npm i --ignore-scripts
+bash objetos.sh                            # sculta/*.sculta -> .glb e uma imagem .png de cada um
 sed 's/BUNDLE/main.b.js/' page.html > main.html
 bash sheet.sh folha.jpg 0 5.2 33 56.2      # monta e faz uma folha de stills nesses segundos
 for w in 0 1 2 3; do node render.mjs 820$w $w 4 & done; wait   # ~5 min; retoma se parar
@@ -22,7 +23,8 @@ Precisa de `google-chrome`, `ffmpeg`, Node e Python com numpy. Os frames vão pa
 | `mirror.js` | Cenário: rua com espelho gigante | Trocar por um novo |
 | `head0.js`, `build.py` | Base comum; `build.py` junta tudo em `main.js` e define `NF` (número de frames) | `NF` e o cenário |
 | `chars.js` | Personagens, expressões e objetos | Só para acrescentar |
-| `world.js` | Peças 3D (caixas, prédios, árvores, letreiros) | Só para acrescentar |
+| `world.js` | Peças 3D simples (caixas, prédios, árvores, letreiros), para o fundo | Só para acrescentar |
+| `sculta.js`, `sculta/`, `objetos.sh` | Objetos e cenário do plano principal, feitos com o Sculta. Ver `../referencias/sculta.md` | Objetos novos |
 | `voice.py` | Tempos de cada palavra `W` e pausas a manter `KEEP` | Sim |
 | `words.json` | Tempos finais das legendas | Gerado |
 | `mix2.py` | Efeitos, ambiente e música no tempo certo | Sim |

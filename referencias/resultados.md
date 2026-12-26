@@ -10,7 +10,7 @@ Com menos de ~14 vídeos, um padrão é uma **pista**, não uma prova. Não muda
 ## O que o Bruno disse que não funcionou
 - 2026-12-24, "Y quién llora dentro de la bola de NIEVE": "o plot ficou meio sem sentido, espero que melhores no proximo". Regras a mais e coisas por explicar. Ver o exemplo em [historia.md](historia.md).
 
-## Números (lidos a 2026-12-24; SANTA, TODOS, MERIENDA e Compilação a 2026-12-25)
+## Números (lidos a 2026-12-24; SANTA no YouTube e MERIENDA a 2026-12-25; SANTA no Instagram e TikTok, TODOS, NIEVE e Compilação a 2026-12-26)
 "–" quer dizer sem dados. "Saltaram" é quem saiu nos primeiros 3 s no Instagram.
 
 | Data | Vídeo | YouTube | Instagram | TikTok | Tempo médio IG | Tempo médio TikTok | Saltaram |
@@ -25,9 +25,9 @@ Com menos de ~14 vídeos, um padrão é uma **pista**, não uma prova. Não muda
 | 12-04 | PERRO | 248 | 311 | 265 | 25,8 s | 8,9 s | 25,3% |
 | 12-05 | MERIENDA | 2280 | 148 | 260 | 18,9 s | 7,0 s | 24,2% |
 | 12-23 | SANTA (36 h, ainda a crescer) | 6480 | 171 | 918 | 32,2 s | 15,8 s | 26,7% |
-| 12-24 | Compilação 1 | 13 | | | | | |
-| 12-25 | TODOS (12 h, ainda a crescer) | – | 1538 | 280 | 23,9 s | 10,5 s | 24,3% |
-| 12-26 | NIEVE (o Bruno achou-o confuso) | – | | | | | |
+| 12-24 | Compilação 1 | 31 | | | | | |
+| 12-25 | TODOS (36 h, ainda a crescer) | 1329 | 1542 | 291 | 23,9 s | 11,1 s | 24,2% |
+| 12-26 | NIEVE (11 h, ainda a crescer; o Bruno achou-o confuso) | – | 339 | 125 | 17,1 s | 10,7 s | 29,4% |
 | 12-27 | OLVIDARA (primeiro com o teste "tem de fazer sentido") | – | | | | | |
 | 12-28 | MALETA | – | | | | | |
 | 12-29 | UVA | – | | | | | |
@@ -38,12 +38,14 @@ Com menos de ~14 vídeos, um padrão é uma **pista**, não uma prova. Não muda
 | 01-03 | ESTRELLA (don Ramón acende a estrela dos Reis à manivela) | – | | | | | |
 | 01-04 | ZAPATOS (os sapatos andam sozinhos até à janela vazia do sapateiro) | – | | | | | |
 | 01-05 | ROSCA (quem esconde o bonequinho desaparece; a Lu invisível há um ano) | – | | | | | |
+| 01-06 | MANO (sai uma mão do presente; o presente era ele) | – | | | | | |
 
 ## Pistas até agora
 - **SANTA:** o vídeo mais visto do canal no YouTube (6480 views, 115 gostos; o melhor antes era a PIZZA, com 4359), mais de 3 vezes o melhor TikTok anterior e o maior tempo médio. No Instagram tem também o maior tempo médio até agora (32,2 s, contra 30,6 s da Ruleta), mas ainda só com 171 views. Mudaram várias coisas ao mesmo tempo (época, personagem conhecida, título no primeiro frame, alguém que sabe o teu segredo), por isso não se sabe qual contou.
 - **"Y quién…" com um pequeno roubo do dia a dia:** média de 2822 views no YouTube, contra 1412 nos "Y si…" (3 contra 4 vídeos).
 - **ABUELA:** o mais visto no Instagram e o que menos gente saltou.
 - **Mais fracos:** CAMBIO teve mais saltos e o pior tempo no TikTok; PERRO teve menos views no YouTube.
+- **NIEVE:** a história que o Bruno achou confusa tem, nas primeiras 11 h, o menor tempo médio no Instagram (17,1 s) e quase o maior número de saltos (29,4%). Aponta para a regra "tem de fazer sentido", mas são poucas horas.
 - **Pergunta final:** quase não traz comentários (2 no total). Vale a pena testar outra forma.
 
 ## Como ler os números

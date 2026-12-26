@@ -2,6 +2,11 @@
 
 Exemplos de ritmo, reviravoltas, pergunta e ponte do loop.
 
+## Y si de tu regalo de Reyes saliera una MANO
+64,0 s. Uma só regra ("Lo que entra en esta caja… sale por OTRA"), mostrada com a gorra e a rosca antes de ser dita. Pistas: a gorra volta molhada e com uma estrela-do-mar, ouvem-se ondas, a luz dentro da caixa pisca ao mesmo tempo que o farol ao fundo, e o papel "No te VAYAS". A decisão com custo é entrar numa caixa que se desfaz. A reviravolta vira o título: o presente era ele. O loop liga "Porque esa mañana…" a "Tomi abre su regalo de Reyes…". Falta a opinião do Bruno.
+
+> Tomi abre su regalo de Reyes… ¡y sale una MANO! ¿Y de QUIÉN es? Es la mañana de Reyes. La mano lo saluda… le roba la gorra… ¡y DESAPARECE! Tomi mira adentro. ¡La caja está VACÍA! Entonces, la gorra vuelve. MOJADA. Y con una estrella de mar. Tomi mete un pedazo de rosca… y la mano le devuelve las migajas. Lo que entra en esta caja… sale por OTRA. ¿Pero DÓNDE? Adentro se oyen olas. Y una luz… se prende y se apaga. Juegan toda la mañana. Hasta que la mano le pasa un papel: "No te VAYAS." Alguien está ahí… y está SOLO. Y entonces… ¡una OLA! La caja es de cartón. ¡Se DESHACE! La mano se agarra de la suya… y tiembla. Nacho grita: "¡SUÉLTALA!" Si Tomi entra… quizá no pueda VOLVER. Tomi respira… ¡y se mete ENTERO! Del otro lado hay una niña: Mar. Vive en un FARO, sola con su abuelo. Esa mañana, ella también abrió un regalo… ¡y salió una MANO! La de TOMI. Y en la pared está su carta: "Queridos Reyes: quiero un AMIGO." La caja no era el regalo… ¡El regalo era ÉL! Tomi se asoma… y enfrente está su PUEBLO. Toda la vida vio esa luz… y nunca preguntó quién vivía ahí. Al otro día, la barca llega LLENA. ¿Y tú qué harías: ENTRAR o CERRARLA? Comenta una palabra. Porque esa mañana…
+
 ## Y si tu carta a los REYES pesara una tonelada
 64,0 s. Uma só regra ("una carta con una mentira… PESA"), provada logo a seguir com o cabelo do don Ramón. Pistas: a Lu não trouxe carta, tem no pulso um bocado de globo rebentado, diz "ya estoy GRANDE", a fenda do chão corre até ela e a mão do Tomi tapa metade de "LU NO QUIERE". A decisão com custo é apagar a bicicleta para dar espaço à verdade da amiga. O loop liga "Me porté MUY bien…" ao globo que cai como pedra. Falta a opinião do Bruno.
 

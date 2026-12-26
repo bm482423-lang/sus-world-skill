@@ -1,6 +1,7 @@
 import * as T from 'three';
 import {drawChar,drawProp,santaHat,beard,CW,CH,INK} from './chars.js';
 import {rnd} from './world.js';
+import {loadSculta,sculta} from './sculta.js';
 import {clockPlaza,stepPlaza} from './clock.js';
 const W=1080,H=1920,FPS=30,NF=1854,DUR=NF/FPS;
 const cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)),lp=(a,b,k)=>a+(b-a)*k;

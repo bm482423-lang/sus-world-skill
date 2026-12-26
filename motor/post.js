@@ -18,7 +18,7 @@ window.init=async()=>{
   gl=document.createElement('canvas');R=new T.WebGLRenderer({canvas:gl,antialias:true,alpha:true,preserveDrawingBuffer:true});R.setPixelRatio(1);R.setSize(W,H,false);R.shadowMap.enabled=true;R.shadowMap.type=T.PCFShadowMap;
   scene=new T.Scene();cam=new T.PerspectiveCamera(36,W/H,.1,90);
   sun=new T.DirectionalLight('#fff',2);sun.castShadow=true;sun.shadow.mapSize.set(2048,2048);Object.assign(sun.shadow.camera,{left:-10,right:10,top:13,bottom:-9,near:1,far:50});sun.shadow.bias=-.0008;sun.shadow.normalBias=.03;scene.add(sun,sun.target);
-  hemi=new T.HemisphereLight('#fff3e2','#d8c4b0',1.7);scene.add(hemi);PL=mirrorSet(scene);
+  hemi=new T.HemisphereLight('#fff3e2','#d8c4b0',1.7);scene.add(hemi);await loadSculta(...GLB);PL=mirrorSet(scene);
   skyW=skyTex([[0,'#3f9be8'],[.45,'#8fd0f5'],[.75,'#d9f0fb'],[1,'#fff0cf']]);
   out=document.createElement('canvas');out.width=W;out.height=H;o2=out.getContext('2d');return 1;};
 const tmp=document.createElement('canvas');tmp.width=W/6;tmp.height=H/6;const tg=tmp.getContext('2d');

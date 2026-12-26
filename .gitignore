@@ -9,3 +9,6 @@ st/
 l
 .env
 __pycache__/
+*.glb
+motor/sculta/*.png
+motor/sculta/*.log

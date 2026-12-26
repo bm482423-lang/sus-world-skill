@@ -4,7 +4,7 @@ description: Fazer um vídeo do canal Sus World (YouTube, Instagram, TikTok), do
 ---
 # Vídeos do Sus World
 
-Vídeo vertical 1080x1920, 30 fps, 55–65 s. Personagens 2D de cabeça redonda num mundo 3D, histórias "Y si…" / "Y quién…" narradas em espanhol latino. Faz-se tudo na cloud, sem PC nem GPU. Falar com o Bruno em português europeu.
+Vídeo vertical 1080x1920, 30 fps, 70–75 s. Personagens 2D de cabeça redonda num mundo 3D, histórias "Y si…" / "Y quién…" narradas em espanhol latino. Faz-se tudo na cloud, sem PC nem GPU. Falar com o Bruno em português europeu.
 
 **Quem manda, se houver conflito:** o que o Bruno disser agora, depois a memória do projeto, se for mais recente, e depois esta skill.
 
@@ -15,20 +15,20 @@ Ler [resultados](referencias/resultados.md), [história](referencias/historia.md
 1. **Data primeiro.** Encontrar a próxima meia-noite livre (00:00 de Lisboa, um vídeo por dia), vendo o Metricool e o Buffer. O tema tem de ser da época dessa data, não do dia em que o vídeo é feito.
 2. **Resultados.** Ler os números recentes, atualizar `referencias/resultados.md` e usar o que resultou.
 3. **Tema e título.** Ver as regras de rotação em `temas.md`. Escrever 3 títulos e escolher o mais irresistível.
-4. **Enredo e guião.** Escrever 5 enredos, eliminar os que se adivinham e só depois escrever as frases (150–190 palavras). **Antes de gastar créditos na voz, passar o teste "tem de fazer sentido"** e a lista de verificação de `historia.md`. A clareza vem antes do espanto.
+4. **Enredo e guião.** Escrever 5 enredos, eliminar os que se adivinham e só depois escrever as frases (170–205 palavras; o tempo a mais serve para a história se perceber melhor, não para mais enredo). **Antes de gastar créditos na voz, passar o teste "tem de fazer sentido"** e a lista de verificação de `historia.md`. A clareza vem antes do espanto.
 5. **Voz.** Gerar com o conector ElevenLabs (`creative_generate_speech`): uma só take, voz diferente da do vídeo anterior. Descarregar para `a/voice.mp3`. Transcrever com `creative_transcribe_audio` para ter o início e o fim de cada palavra e pô-los em `W`, no `voice.py`. O script corta as pausas, acelera um pouco e cria `words.json`. Ver [imagem e som](referencias/imagem-e-som.md).
 6. **Música e efeitos.** Música nova para `a/music.mp3`. Efeitos: primeiro os de `motor/a/`, gerar só os que faltarem. Marcar os tempos em `mix2.py`.
 7. **Imagem.** Copiar `motor/` para uma pasta de trabalho e mudar história, cenário, câmara e legendas, seguindo os tempos de `words.json`. Ver [motor/README.md](motor/README.md).
 8. **Stills.** Ver o meio de cada plano, o frame 0 e o último. Corrigir até estarem limpos.
 9. **Render e montagem.** 4 processos em paralelo, em segundo plano; depois `mix2.py` e `enc.sh`. A capa é o frame 0, guardado como `capa.png`.
-10. **Verificar o mp4.** Duração 55–65 s, som a −14 LUFS, `voicecheck` com OK nas três linhas (voz acima da música, do ambiente e de tudo), frame 0 igual à capa, loop sem salto, nenhum frame vazio.
+10. **Verificar o mp4.** Duração 70–75 s, som a −14 LUFS, `voicecheck` com OK nas três linhas (voz acima da música, do ambiente e de tudo), frame 0 igual à capa, loop sem salto, nenhum frame vazio.
 11. **Guardar** mp4, `capa.png` e `motor/` (sem frames) em `/mnt/project-files/sus-world/<data>-<slug>/`.
 12. **Publicar.** Enviar mp4 e capa para `sus-world-media` e agendar: YouTube e Instagram pelo Metricool, TikTok pelo Buffer. Não é preciso perguntar ao Bruno. Confirmar nos dois calendários. Ver [publicação](referencias/publicacao.md).
 13. **Registar o que se aprendeu** (abaixo) e dizer ao Bruno o título, a data e a história em duas frases, com o vídeo e a capa.
 
 ## Registar, sempre, no fim de cada vídeo
 Atualizar neste repositório, com commit e push para `main`:
-- `referencias/temas.md`: linha nova com [categoria · mecanismo · sítio], voz e opções da pergunta.
+- `referencias/temas.md`: linha nova com [categoria · mecanismo · sítio], voz, pergunta pessoal e frase de envio.
 - `referencias/resultados.md`: linha nova, ainda sem números. Anotar o que o Bruno disser que resultou, com a data.
 - `referencias/guioes.md`: o guião, se for um bom exemplo.
 - `motor/`: cenários, personagens e efeitos novos que sirvam para outros vídeos. Sem frames, vozes, músicas nem mp4.

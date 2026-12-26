@@ -33,5 +33,9 @@ Precisa de `google-chrome`, `ffmpeg`, Node e Python com numpy. Os frames vão pa
 
 `a/voice.mp3` e `a/music.mp3` não estão no repositório: criam-se para cada vídeo.
 
+## Final do vídeo
+O `post.js` daqui e os de `cenarios-extra/` ainda mostram duas opções em grande. Nos vídeos novos, trocar por: pergunta pessoal em 2–3 linhas e, depois, a frase de envio. Tapar as legendas enquanto estão no ecrã.
+
 ## Mudar o número de frames
+Vídeo novo: 70–75 s, ou seja, 2100–2250 frames.
 O total aparece em `build.py` (NF), `render.mjs`, `mix2.py` (D) e `enc.sh` (-t). Mudar nos quatro.

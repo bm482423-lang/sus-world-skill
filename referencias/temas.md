@@ -10,7 +10,7 @@
 1–26 dez Natal · 27 dez–1 jan passagem de ano · 2–6 jan Reis · perto de 14 fev São Valentim · Carnaval · Páscoa · Dia da Mãe e do Pai · verão e férias · regresso às aulas · 24 out–2 nov Halloween e Dia de Mortos. Fora disto, a estação do ano ou um tema normal.
 
 ## Já feitos (mais recente primeiro)
-| Data | Vídeo | [categoria · mecanismo · sítio] | Voz | Pergunta |
+| Data | Vídeo | [categoria · mecanismo · sítio] | Voz | Pergunta e frase de envio |
 |---|---|---|---|---|
 | sai a 2027-01-06 | Y si de tu regalo de Reyes saliera una MANO | desconhecida, a Mar do farol · o herói não recebeu o presente, ele ERA o presente: a carta dela pedia um amigo · passeio marítimo, quarto no farol e ilha | David C - Viral Storytelling (`qRUgOhnxGASxirG4fKjv`) | ENTRAR o CERRARLA |
 | sai a 2027-01-04 | Y si tus ZAPATOS se fueran sin ti | vizinho, o sapateiro rabugento don Chema · os sapatos não fugiam: foram encher a janela vazia dele, porque cortou os seus sapatos vermelhos para remendar os de todos · rua das janelas e oficina na noite de Reis | Ruva - Narrador mexicano natural (`BgSuJ0Hy2FCBCixYWq4c`) | DEJARLOS o LLEVÁRTELOS |

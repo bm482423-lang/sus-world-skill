@@ -1,6 +1,6 @@
 # Guiões completos
 
-Exemplos de ritmo, reviravoltas, pergunta e ponte do loop.
+Exemplos de ritmo, reviravoltas e ponte do loop. **Não copiar o final nem a duração:** todos são anteriores a 2026-12-26 e acabam com duas opções e "Comenta una palabra.". Agora usa-se uma pergunta pessoal e uma frase de envio, em 70–75 s (ver [historia.md](historia.md)).
 
 ## Y si de tu regalo de Reyes saliera una MANO
 64,0 s. Uma só regra ("Lo que entra en esta caja… sale por OTRA"), mostrada com a gorra e a rosca antes de ser dita. Pistas: a gorra volta molhada e com uma estrela-do-mar, ouvem-se ondas, a luz dentro da caixa pisca ao mesmo tempo que o farol ao fundo, e o papel "No te VAYAS". A decisão com custo é entrar numa caixa que se desfaz. A reviravolta vira o título: o presente era ele. O loop liga "Porque esa mañana…" a "Tomi abre su regalo de Reyes…". Falta a opinião do Bruno.

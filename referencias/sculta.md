@@ -10,15 +10,14 @@ O [Sculta](https://github.com/wrong-nebula/sculta) (npm `sculta-3d`, versão 0.5
 | Tudo o que está perto da ação ou se vê de perto: objeto da história, móveis, portas, montras, candeeiros, muros, árvores, veículos, o edifício onde a cena acontece | Sculta |
 | Fundo distante: casas ao longe, montes, mar, nuvens, céu | Peças simples de `world.js` |
 | Chão liso, luzes, brilhos, fumo, água, letras, papéis escritos | Motor |
-| Personagens e o que têm na mão | 2D (`chars.js`), até o Bruno decidir outra coisa |
+| Personagens e o que têm na mão | 2D (`chars.js`). O Bruno viu o Tomi em 3D e escolheu manter o 2D (2026-12-26) |
 
 ## Quem escreve os objetos
-Um modelo mais barato: **Sonnet**, com a ferramenta Agent (`model: "sonnet"`). Testado a 2026-12-26 com o mesmo farol: ficou ao nível do modelo atual. O Haiku ficou claramente mais simples (caixas, poucos pormenores), por isso não se usa. A história, os cenários montados e o resto do vídeo ficam no modelo da conversa.
+O **Opus**, na própria conversa do vídeo, sem passar o trabalho a outro modelo. Decisão do Bruno (2026-12-26): "vamos usar o opus e os personagens continuam em 2d". Só se a conversa estiver noutro modelo é que se pede ao Opus, com a ferramenta Agent (`model: "opus"`), juntando os objetos todos num pedido.
 
-- Juntar os objetos em 1 ou 2 pedidos, cada um com 3 a 6 objetos. Cada pedido gasta à volta de 100 mil tokens, por isso não abrir um por objeto.
-- Texto do pedido: "Read <pasta>/sculta/BRIEF.md and do that task in <pasta>." mais a lista de objetos com nome, medidas, cores, peças que mexem ou acendem e o que se vê de perto.
+- Seguir as regras e os passos de `motor/sculta/BRIEF.md`.
+- Antes de começar, listar os objetos do plano principal com medidas, cores, peças que mexem ou acendem e o que se vê de perto.
 - Reutilizar primeiro os `.sculta` que já existem em `motor/sculta/` e em `cenarios-extra/`.
-- Se a ferramenta Agent não existir ou o modelo falhar, escrever os objetos na própria conversa. O vídeo não para por isso.
 
 ## Pôr no motor
 1. `npm i --ignore-scripts` e `bash objetos.sh`: cria os `.glb` (menos de 1 s cada).

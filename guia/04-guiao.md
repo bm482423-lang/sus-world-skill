@@ -4,7 +4,7 @@ Só se começa com a folha do enredo preenchida e as duas frases a passar. Escre
 
 ## O tamanho
 
-**150 a 175 palavras**, com pergunta, envio e ponte, em 70 a 75 s. Conta-se com `wc -w guiao.txt`, tirando antes as indicações entre parênteses retos.
+**150 a 175 palavras**, com envio e ponte, em 70 a 75 s. Conta-se com `wc -w guiao.txt`, tirando antes as indicações entre parênteses retos.
 
 Como se reparte, mais ou menos:
 
@@ -15,8 +15,8 @@ Como se reparte, mais ou menos:
 | Corre mal | 30 a 40 |
 | Aproxima-se | 35 a 45 |
 | Revelação | 3 a 10 |
-| O que muda | 20 a 30 |
-| Pergunta, envio e ponte | 18 a 25 |
+| O que muda | 25 a 40 |
+| Envio e ponte | 10 a 15 |
 
 A 3 palavras por segundo, 170 palavras são uns 57 segundos de voz. Os outros 14 são silêncio, e **o silêncio faz parte do guião**. Marca-se logo ao escrever, com `(1 s)`.
 
@@ -58,21 +58,16 @@ A voz lê-as e não as diz. Põem-se em inglês antes da frase, como no SANTA: `
 
 ## O final do guião
 
-### Pergunta pessoal
+### Sem pergunta a quem vê
 
-Leva a história para a vida de quem vê. Cinco condições:
+O Bruno pediu a 2026-12-27 para tirar a pergunta do final. Vale para os vídeos feitos a partir daí; os que já estavam feitos ficam como estão.
 
-1. até 10 palavras;
-2. fala de uma pessoa ou de uma memória, e não da história;
-3. pode fazer-se em voz alta a quem está ao lado no sofá: mais de metade do tempo de visualização do canal é na televisão;
-4. responde-se sem contar nada íntimo ou triste;
-5. não tem duas opções nem pede "uma palavra".
-
-| Fraca | Porquê | Melhor |
-|---|---|---|
-| "¿Y tú qué harías: ABRIR o ESCONDERTE?" | Duas opções. 12 vídeos assim tiveram 6 comentários | "¿Quién de tu casa abriría la puerta sin preguntar?" |
-| "¿Qué te pareció la historia?" | Não é sobre a pessoa | "¿Quién de tu casa cocina peor que don Ramón?" |
-| "¿Cuál es tu mayor miedo?" | Íntima | "¿Quién de tu casa revisa la puerta tres veces?" |
+- **Fazer:** acabar a história e passar logo à frase de envio e à ponte. Os segundos que sobram vão para o que muda depois da revelação, ou para silêncio.
+- **Não fazer:** perguntar alguma coisa ao público, na voz, no ecrã ou no texto da publicação. Nem pessoal, nem de duas opções, nem "Comenta una palabra".
+- **Certo:** "Y la de don Ramón: 'Usted… ya NO cocine.' Mándaselo al que siempre pide más sal."
+- **Errado:** "¿Quién de tu casa cocina peor que don Ramón? Mándaselo al que siempre pide más sal."
+- **Continua a poder haver perguntas dentro da história:** a que o gancho abre, ou a de uma personagem.
+- **Passa se:** depois da última cena não há nenhum "¿".
 
 ### Frase de envio
 
@@ -102,7 +97,7 @@ Se a primeira frase começa por "En este pueblo…", a ponte tem de aguentar iss
 | Y si hubiera un pueblo MISTERIOSO | Não: não diz o quê |
 | Y quién TOCA tu puerta cada NOCHE | Não: duas palavras em maiúsculas |
 
-O texto da publicação é o título, a pergunta e a frase de envio.
+O texto da publicação é o título e a frase de envio.
 
 ## Rever, por esta ordem
 

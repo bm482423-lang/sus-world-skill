@@ -1,13 +1,13 @@
 # Rua à noite com neve e cozinha do Tomi ("Y si un monstruo probara tu SOPA")
 
-Primeiro vídeo feito com o guia novo (`guia/`) e os quatro pontos do Bruno. **Partir deste nos próximos vídeos:** ritmo calmo, câmara que desliza, só dois sítios, final com pergunta e frase de envio.
+Primeiro vídeo feito com o guia novo (`guia/`) e os quatro pontos do Bruno. **Partir deste nos próximos vídeos:** ritmo calmo, câmara que desliza, só dois sítios, final com frase de envio. A pergunta que vem antes dela no `post.js` já não se usa: tirar (Bruno, 2026-12-27).
 
 Para usar: copiar `motor/` para uma pasta de trabalho e depois estes ficheiros por cima. Correr `npm i --ignore-scripts`, `bash kits.sh` e `bash objetos.sh`. São 2238 frames (74,6 s): mudar em `render.mjs` e em `enc.sh`. Criar a página com `sed 's/BUNDLE/main.b.js/' page.html > main.html`.
 
 - `sopa.js`: `sopaSet(scene)` e `stepSopa(A,t,ST,cam)`. Rua com a casa aberta do Tomi (x=0) e as casas do Nacho (`NX`), de um vizinho (`MX`) e do don Ramón (`RX`). A cozinha é a mesma casa, vista por dentro. `PT` são as tigelas à porta, `MESA` e `OLLA` a mesa e a panela.
   `ST`: `sky` (`[de, para, 0..1]` com `a` fim da tarde, `n` noite, `m` manhã, `i` e `in` interior), `int`/`inn`/`luz` (luz de dentro), `nev` (neve), `door` (porta 0..1), `fondo` (0 tira a parede do fundo), `bowls` (`{nome:{p,full,rx,rz,s}}`), `pata` (`{p,a,dark,up,s}`: braço em `p` a apontar para `a`), `sal`, `cu` (saleiro e colher), `vap` (vapor), `gr` (sal a cair), `notas` (bilhetes nas portas), `charco` (sopa entornada).
 - `monstruo.js`: `drawMonst(c,s,t)`, monstro 2D. `sil` 1 é só silhueta com olhos acesos (`glow`), 0 mostra-o de cor inteira; `eyes`, `mouth`, `brow`, `lx`/`ly` (para onde olha), `bob`.
-- `post.js`: luzes de cada hora, título, painéis, pergunta e frase de envio com letras grandes, legendas em `capY=1610`.
+- `post.js`: luzes de cada hora, título, painéis, pergunta (já não se usa) e frase de envio com letras grandes, legendas em `capY=1610`.
 - `mix2.py`: música que segue a história, nivelada antes; um segundo de silêncio total antes da revelação; volume final com um ganho fixo.
 - Objetos em `motor/sculta/`: `casat` (casa aberta com porta), `vecina`, `fondoc` (parede da cozinha), `estufa`, `olla`, `mesa`, `plato` (tigela, cheia ou vazia), `cuchara`, `salero`, `pata` (braço do monstro), `farola`.
 - `chars.js`: objetos na mão `sopa`, `sopa0` (vazia), `cazo` (concha), `salv` (saleiro vazio), `salb`, `zana`, `papa`, `dulce`, `nota`.

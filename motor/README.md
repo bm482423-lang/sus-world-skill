@@ -78,7 +78,7 @@ Escalas que ficaram bem ao lado das personagens: prédios `kaykit-city` 2.45, ca
 `post.js`, `head0.js` ou `world.js` copiados de `cenarios-extra/` não têm isto: manter os da pasta `motor/`.
 
 ## Final do vídeo
-Partir do `post.js` de `cenarios-extra/sopa/`: já tem a pergunta pessoal em 2–3 linhas e, depois, a frase de envio, com as legendas tapadas. Nos vídeos novos, as linhas da pergunta e do envio têm tamanho 130 ou mais (Bruno, 2026-12-27). O `post.js` daqui e os dos outros cenários ainda mostram duas opções em grande.
+Partir do `post.js` de `cenarios-extra/sopa/`: já tem a frase de envio em 2–3 linhas, com as legendas tapadas. **Tirar o bloco da pergunta** que vem antes dela: os vídeos novos não têm pergunta no fim (Bruno, 2026-12-27). As linhas do envio têm tamanho 130 ou mais. O `post.js` daqui e os dos outros cenários ainda mostram duas opções em grande.
 
 ## Mudar o número de frames
 Vídeo novo: 70–75 s, ou seja, 2100–2250 frames.

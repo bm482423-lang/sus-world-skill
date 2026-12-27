@@ -143,7 +143,7 @@ Os exemplos vêm do SANTA (publicado), de outros vídeos nossos e da SOPA, a his
 
 ## R11. 150 a 175 palavras, com pausas, sem acelerar (obrigatória)
 
-- **Fazer:** contar as palavras do guião todo, com a pergunta, a frase de envio e a ponte. Vídeo de 70 a 75 s. Deixar 1 a 2 s sem voz depois do gancho, antes e depois da revelação, e onde a imagem conta sozinha.
+- **Fazer:** contar as palavras do guião todo, com a frase de envio e a ponte. Vídeo de 70 a 75 s. Deixar 1 a 2 s sem voz depois do gancho, antes e depois da revelação, e onde a imagem conta sozinha.
 - **Não fazer:** acelerar a voz para caber (`SP` maior do que 1). Narrar o que já se está a ver.
 - **Certo:** "Esa noche… pasos." e fica-se a olhar para a rua vazia.
 - **Errado:** "Esa noche se escuchan los pasos del monstruo, que viene caminando por la calle hacia las casas."
@@ -158,8 +158,8 @@ Cada linha é sim ou não.
 | O quê | Exatamente | Certo | Errado |
 |---|---|---|---|
 | Gancho | O estranho está no ecrã antes de 0,5 s. A primeira frase di-lo. Aos 3 s há uma pergunta aberta | "En este pueblo todos dejan SOPA en la puerta…" | "Hola, hoy les cuento la historia de…" |
-| Pergunta pessoal | No fim, até 10 palavras. Pode fazer-se em voz alta a quem está no sofá. Nada íntimo | "¿Quién de tu casa cocina peor que don Ramón?" | "¿ENTRAR o HUIR? Comenta una palabra." |
-| Frase de envio | Logo a seguir. Até 8 palavras. Diz a quem. Diferente em cada vídeo | "Mándaselo al que siempre pide más sal." | "Comparte con tus amigos." |
+| Sem pergunta no fim | Nenhuma pergunta a quem vê, nem na voz, nem no ecrã, nem no texto da publicação (Bruno, 2026-12-27) | Da última cena passa-se logo à frase de envio | "¿Quién de tu casa cocina peor que don Ramón?" ou "¿ENTRAR o HUIR?" |
+| Frase de envio | Logo a seguir à última cena. Até 8 palavras. Diz a quem. Diferente em cada vídeo | "Mándaselo al que siempre pide más sal." | "Comparte con tus amigos." |
 | Ponte do loop | 3 a 7 palavras finais que ligam à primeira frase | "Y esta noche, no lo olvides…" | "Fin." |
 | Título | "Y si…" ou "Y quién…", uma palavra em MAIÚSCULAS, menos de 60 caracteres, sem emojis nem hashtags, sem denunciar o final | "Y si un monstruo probara tu SOPA" | "El monstruo que solo quería SAL 😱" |
 | Estilo | Alterna com o último vídeo feito: A, uma pessoa estranha; B, um lugar estranho | O último foi A, este é B | Dois A seguidos |
@@ -218,7 +218,7 @@ Usar **só quando a história pede**, no máximo duas ou três por vídeo. Antes
 
 ## T9. Acabar a subir
 - **Quando:** a revelação é triste ou assustadora.
-- **Como:** a última imagem nova é de reencontro, espanto, riso ou orgulho. Entra durante a pergunta ou a frase de envio, para o vídeo não ficar parado.
+- **Como:** a última imagem nova é de reencontro, espanto, riso ou orgulho. Entra durante a frase de envio, para o vídeo não ficar parado.
 - **Quando não:** o arrepio é o melhor final. Um final assustador é permitido; só pena, não.
 
 ---

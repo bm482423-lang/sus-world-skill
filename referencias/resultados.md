@@ -31,7 +31,7 @@ Com menos de ~14 vídeos, um padrão é uma **pista**, não uma prova. Não muda
 | 12-27 | OLVIDARA (primeiro com o teste "tem de fazer sentido") | – | | | | | |
 | 12-28 | MALETA | – | | | | | |
 | 12-29 | UVA | – | | | | | |
-| 12-30 | FOTO | – | | | | | |
+| 12-30 | FOTO (62 s; primeiro a sair com o começo e o final novos: comparar os segundos 4 a 12, os comentários e os envios) | – | | | | | |
 | 12-31 | LLAMA (final cómico, ecrã dividido) | – | | | | | |
 | 01-01 | MUÑECO (boneco de palha que acorda, gatinho escondido) | – | | | | | |
 | 01-02 | REYES (uma carta com uma mentira pesa; a mentira era da Lu) | – | | | | | |

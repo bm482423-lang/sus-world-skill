@@ -1,12 +1,12 @@
 let SC=1,QM=1;
-const END=DUR,LOOP=64.02;
+const END=DUR,LOOP=64.52;
 const inR=(t,a,b)=>t>=a&&t<b;
 const PCAM={p:[0,2.5,7.4],l:[0,1.3,0],f:55};
 const CC=(sc,...a)=>{SC=sc;C(...a);SC=1;};
 const K=.94,M=1.12; // kids, mum
 const FL=[4.72,11.86,53.1,59.72]; // camera flashes
 // full-screen 2D segments: nothing of the 3D world is visible, so it is not drawn
-const FULL=[[1.02,4.1],[12.22,12.96],[16.45,18.49],[23.8,29.28],[37.28,42.45],[46.2,50.86],[51.39,52.62],[63.14,DUR]];
+const FULL=[[1.02,4.1],[12.22,12.96],[16.45,18.49],[23.8,29.28],[37.28,42.45],[46.2,50.86],[51.39,52.62],[63.64,DUR]];
 const isFull=t=>FULL.some(([a,b])=>t>=a&&t<b);
 const FUT=t=>inR(t,52.62,53.71)||t>=53.71;
 const NAC=[-1.0,0,0],LUX=[1.0,0,0],RAM=[1.75,0,-.75],ROS=[-1.75,0,-.75],MID=[0,0,.1];
@@ -38,7 +38,9 @@ function acts(t){
   if(t<1.02){ // cover: Tomi with the photo where he is missing
     T_([-.34,0,1.6],{eyes:'huge',mouth:'O',brow:'up',lx:.75,ly:.5,sweat:1,aL:[-150,330],aR:[157,562,.3]});return;}
   if(t<5.23){const u=t>FL[0]+.1;group(t);T_(MID.map((v,i)=>i===2?.3:v),{eyes:'happy',mouth:'grin',brow:'up',blush:1,aL:[-165,270],aR:[165,270],sq:.05*Math.sin(t*9)});return;}
-  if(t<8.57){group(t,{nacho:{aR:[150,300+Math.sin(t*10)*16]},lup:{aL:[-150,300+Math.sin(t*11)*16]}});T_([0,0,.3],{eyes:'happy',mouth:t<7.2?'grin':'smile',brow:'up',blush:1,aL:[-60,480,.8],aR:[60,480,.8]});return;}
+  if(t<6.08){MA([0,0,7.2],{eyes:'happy',mouth:'grin',brow:'up',blush:1,...camUp(.12),aL:[-60,470,.6]});return;}
+  if(t<8.57){const q=Math.sin(t*55)*.012;group(t);T_([-.12+q,0,2.3],{eyes:'huge',mouth:t<6.9?'O':'wavy',brow:'sad',sweat:1,lx:.35,ly:-.6,tilt:q*2,aL:[-150,330],aR:[150,330]});return;}
+  if(t<8.58){group(t,{nacho:{aR:[150,300+Math.sin(t*10)*16]},lup:{aL:[-150,300+Math.sin(t*11)*16]}});T_([0,0,.3],{eyes:'happy',mouth:t<7.2?'grin':'smile',brow:'up',blush:1,aL:[-60,480,.8],aR:[60,480,.8]});return;}
   if(t<10.36){const k=ss(t,9.0,9.35);MA([0,0,7.2],{eyes:'happy',mouth:'grin',brow:'up',blush:1,...camUp(.12+.1*Math.sin(t*5)*(k)),aL:[-60,470,.6]});return;}
   if(t<12.22){const k=ss(t,10.87,11.5),j=cl((t-10.87)/.63);group(t);T_([0,Math.abs(Math.sin(j*Math.PI*2))*.22,lp(.3,2.2,k)],{eyes:t>11.4?'happy':'dot',mouth:t>11.4?'grin':'smirk',brow:'up',blush:1,walk:j>0&&j<1?t*22:0,aL:[-lp(112,175,ss(t,11.4,11.6)),lp(560,300,ss(t,11.4,11.6))],aR:[lp(112,175,ss(t,11.4,11.6)),lp(560,300,ss(t,11.4,11.6))]});return;}
   if(t<14.31){CC(K,'lu','lu',.85,0,.6,{eyes:t<13.55?'dot':'wide',mouth:t<13.55?'flat':'o',brow:t<13.55?'skew':'up',lx:t<13.55?-.6:-.3,ly:t<13.55?.7:-1,aL:[-70,470,.5,'foto'],aR:[t<13.55?112:165,t<13.55?560:230]},0);
@@ -65,7 +67,7 @@ function acts(t){
   if(t<58.45){const g=ss(t,56.6,56.95),n=t>57.24;MA([.72,0,7.2],{eyes:t>57.9?'wet':'wide',mouth:t>57.9?'o':'smile',brow:t>57.9?'sad':'up',lx:-.8,ly:.3,...(g<.5?camUp(.05):{aL:t>57.9?[-30,440,.6]:[-130,440],aR:t>57.9?[30,440,.6]:[118,560]})});
     T_([-.6,0,7.2],{eyes:'happy',mouth:t<58.35&&n?'talk':'grin',brow:'up',blush:1,lx:.8,ly:-.4,aL:g>.5?[-70,470,.6]:[-112,560],aR:g>.5?[60,470,.6,'cam']:[lp(112,190,g*2),lp(560,440,g*2)]});return;}
   if(t<60.23){sceneFutLive(t);return;}
-  if(t<63.14){const b=t*8;const B=(o)=>-Math.abs(Math.sin(b+o))*8;group(t,{f:1,nacho:{bob:B(0),aL:[-165,280]},lup:{bob:B(1),aR:[165,280]},ramon:{bob:B(2)},rosa:{bob:B(3)}});
+  if(t<63.64){const b=t*8;const B=(o)=>-Math.abs(Math.sin(b+o))*8;group(t,{f:1,nacho:{bob:B(0),aL:[-165,280]},lup:{bob:B(1),aR:[165,280]},ramon:{bob:B(2)},rosa:{bob:B(3)}});
     MA([.34,0,.3],{eyes:'happy',mouth:'grin',brow:'up',tear:1,blush:1,bob:B(1.5),lx:-.5,aL:[-90,430,.5],aR:[112,560]});T_([-.36,0,.6],{eyes:'happy',mouth:'grin',brow:'up',blush:1,bob:B(.6),lx:.5,aL:[-160,300],aR:[80,440,.5]});}
 }
 function sceneFutLive(t){group(t,{f:1});CC(M,'mama','ma',...MID,t<58.77?{eyes:'wet',mouth:'smile',brow:'sad',aL:[-lp(90,24,ss(t,58.5,58.75)),lp(540,470,ss(t,58.5,58.75)),.7],aR:[lp(90,24,ss(t,58.5,58.75)),lp(540,470,ss(t,58.5,58.75)),.7]}:CRY,0);}
@@ -74,7 +76,8 @@ const SH=[
  {t:-1,p:[-.02,1.32,6.35],l:[-.02,1.32,0],p2:[0,1.34,6.0],l2:[0,1.34,0]},
  {t:1.02,cut:1,...PCAM},
  {t:4.1,cut:1,p:[0,1.7,7.6],l:[0,1.3,0],p2:[0,1.55,6.6],l2:[0,1.25,0],f:38},
- {t:5.23,cut:1,p:[-1.5,3.3,12],l:[0,1.7,-1],p2:[0,2.1,9],l2:[0,1.15,0],f:40},
+ {t:5.23,cut:1,p:[0,1.35,2.6],l:[0,1.55,7.2],p2:[0,1.42,3.1],l2:[0,1.5,7.2],f:38},
+ {t:6.08,cut:1,p:[0,1.55,7.7],l:[0,1.5,0],p2:[0,1.55,7.2],l2:[0,1.5,0],f:38},
  {t:8.57,cut:1,p:[0,1.35,2.6],l:[0,1.55,7.2],p2:[0,1.42,3.3],l2:[0,1.5,7.2],f:38},
  {t:10.36,cut:1,p:[0,1.9,8.6],l:[0,1.4,0],p2:[0,1.7,7.6],l2:[0,1.25,1],f:40},
  {t:12.22,cut:1,...PCAM},
@@ -100,5 +103,5 @@ const SH=[
  {t:56.39,cut:1,p:[.05,1.45,1.4],l:[.05,1.4,7.2],p2:[.05,1.45,1.8]},
  {t:58.45,cut:1,p:[0,1.7,4.6],l:[0,1.45,0],p2:PCAM.p,l2:PCAM.l,f:40,f2:55,hold:59.4},
  {t:60.23,cut:1,p:[0,1.9,7.6],l:[0,2.35,0],p2:[0,1.8,8.6],l2:[0,2.6,0],f:42},
- {t:63.14,cut:1,...PCAM},
+ {t:63.64,cut:1,...PCAM},
 ];

@@ -1,0 +1,11 @@
+# Trail gate closed with boards, 2.6 wide between posts, bars up to 1.35; sign board 1.5 x 0.52 at z 1.72 (text in the engine, front y=-0.17)
+_px = [-1.35,1.35]
+postes = union([cyl(0.15,2.35,segs=20,z0=0) | bevel("top_rim",0.05) | move(x,0,0) for x in _px]) | mat("poste", color=(0.50,0.28,0.15))
+aros = union([torus(0.155,0.03,segs=24,rings=8,at=(x,0,z)) for x in _px for z in [0.45,1.95]]) | mat("aro", color=(0.24,0.26,0.36))
+def _tb(z,a,l) = box(l,0.09,0.20,at=(0,-0.02,z),rot=(0,a,0)) | bevel("all",0.02)
+tablas = union([_tb(0.35,2,2.9), _tb(0.80,-3,2.9), _tb(1.22,2,2.9)]) | mat("tabla", color=(0.86,0.56,0.28))
+cruz = union([box(3.0,0.08,0.18,at=(0,-0.10,0.78),rot=(0,a,0)) | bevel("all",0.02) for a in [20,-20]]) | mat("cruz", color=(0.72,0.42,0.20))
+clavos = union([sphere(0.035,segs=10,at=(x,-0.15,0.78+q*0.44)) for x in [-1.2,1.2] for q in [-1,1]] + [sphere(0.04,segs=10,at=(0,-0.16,0.78))]) | mat("clavo", color=(0.24,0.26,0.36))
+letrero = box(1.86,0.09,0.62,at=(0,-0.11,1.78)) | bevel("all",0.04,2) | mat("letrero", color=(0.86,0.16,0.16))
+soporte = box(2.8,0.07,0.12,at=(0,0,1.80)) | mat("soporte", color=(0.50,0.28,0.15))
+nieve = union([sphere(1.0,segs=18) | scale(rx,0.13,0.10) | move(x,-0.10,2.11) for (x,rx) in [(-0.55,0.42),(0.05,0.48),(0.62,0.36)]] + [sphere(0.21,segs=18) | scale(1,1,0.7) | move(x,0,2.40) for x in _px] + [sphere(1.0,segs=18) | scale(0.52,0.42,0.20) | move(x,0,0.02) for x in _px] + [sphere(1.0,segs=16) | scale(0.40,0.08,0.06) | move(x,-0.02,1.34) for x in [-0.9,0.1,0.85]]) | mat("nieve", color=(0.96,0.98,1.0))

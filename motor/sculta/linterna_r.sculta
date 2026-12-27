@@ -1,0 +1,9 @@
+# The same lantern, broken: dented top, jagged glass, name plate at the front (text in the engine). 0.62 tall
+base = union([cyl(0.17,0.07,segs=32,z0=0) | bevel("top_rim",0.02), cone(0.15,0.11,0.07,segs=32,at=(0,0,0.105))]) | mat("base", color=(0.72,0.40,0.18))
+def _pico(a,h,w) = extrude2d([(-w,0),(w,0),(w*0.3,h)],0,0.014) | rot(90,0,0) | move(0,-0.115,0.14) | rot(0,0,a)
+vidrio = union([_pico(a,h,w) for (a,h,w) in [(0,0.10,0.035),(38,0.20,0.04),(80,0.12,0.045),(130,0.24,0.045),(180,0.15,0.04),(230,0.22,0.045),(285,0.11,0.04),(325,0.18,0.035)]]) | mat("vidrio", color=(0.70,0.88,0.96))
+tapa = union([cone(0.15,0.07,0.09,segs=32,at=(0,0,0.445)), cyl(0.06,0.05,segs=24,at=(0,0,0.51)), sphere(0.045,segs=14,at=(0,0,0.55))]) | rot(0,16,0) | move(-0.10,0,0.0) | mat("tapa", color=(0.72,0.40,0.18))
+thin_jaula = union([tube([(0.155*cos(a*pi/180),0.155*sin(a*pi/180),0.06),(0.185*cos(a*pi/180),0.185*sin(a*pi/180),0.24),(0.14*cos(a*pi/180)+0.02,0.13*sin(a*pi/180),0.41)],r=0.012) for a in [45,135,225,315]]) | mat("jaula", color=(0.24,0.26,0.36))
+thin_asa = tube([(0.17*cos(i*pi/10),0,0.17*sin(i*pi/10)) for i in range(11)], r=0.014) | rot(0,38,0) | move(-0.02,0,0.43) | mat("asa", color=(0.24,0.26,0.36))
+mecha = union([cyl(0.03,0.08,segs=12,at=(0,0,0.17)), box(0.03,0.01,0.06,at=(0,0,0.23))]) | mat("mecha", color=(0.20,0.14,0.14))
+trozos = union([extrude2d([(0,0),(0.09,0.02),(0.04,0.10)],0,0.014) | rot(r,0,r*2) | move(x,y,0.02) for (x,y,r) in [(-0.30,-0.10,10),(0.28,-0.16,-14),(0.40,0.02,20),(-0.22,-0.26,-8)]]) | mat("trozo", color=(0.70,0.88,0.96))

@@ -1,0 +1,18 @@
+# Snowy cabin, 3.4 wide, 2.6 deep, ridge at 3.6 plus snow; gable faces the viewer
+_w = 1.7
+_gab = [(-_w,0),(_w,0),(_w,1.9),(0,3.35),(-_w,1.9)]
+_cuerpo = extrude2d(_gab, 2.4) | rot(90,0,0) | move(0,1.2,0)
+_vanos = union([box(0.78,0.5,0.80, at=(x,-1.2,1.18)) for x in [0.85]] + [box(0.86,0.5,1.62, at=(-0.72,-1.2,0.81)), cyl(0.26,0.5,segs=32,axis=y,at=(0,-1.2,2.42))])
+muro = _cuerpo | cut(_vanos) | mat("muro", color=(0.90,0.52,0.28))
+troncos = union([cyl(0.05,2*(_w if z<1.9 else _w*(3.35-z)/1.45)-0.1,segs=12,axis=x,at=(0,-1.2,z)) for z in [0.12,1.92,2.86]]) | mat("tronco", color=(0.62,0.32,0.15))
+esquinas = union([box(0.20,0.20,1.95,at=(x,-1.17,0.97)) | bevel("all",0.03) for x in [-1.66,1.66]]) | mat("esquina", color=(0.62,0.32,0.15))
+glass_v = union([box(0.74,0.06,0.76,at=(0.85,-1.08,1.18)), cyl(0.24,0.06,segs=32,axis=y,at=(0,-1.08,2.42))]) | mat("vidrio", color=(1.0,0.82,0.36))
+marcos = union([box(0.94,0.10,0.10,at=(0.85,-1.24,z)) | bevel("all",0.02) for z in [0.74,1.62]] + [box(0.10,0.10,0.92,at=(x,-1.24,1.18)) | bevel("all",0.02) for x in [0.43,1.27]] + [box(0.05,0.06,0.80,at=(0.85,-1.20,1.18)), box(0.80,0.06,0.05,at=(0.85,-1.20,1.18)), torus(0.27,0.05,segs=32,rings=10,at=(0,-1.23,2.42),rot=(90,0,0))]) | mat("marco", color=(1.0,0.96,0.86))
+puerta = box(0.82,0.08,1.58,at=(-0.72,-1.12,0.80)) | mat("puerta", color=(0.16,0.50,0.62))
+thin_puerta = union([box(0.06,0.04,1.5,at=(-0.72+dx,-1.17,0.80)) for dx in [-0.2,0.0,0.2]] + [sphere(0.05,segs=12,at=(-0.42,-1.20,0.80))]) | mat("herraje", color=(1.0,0.80,0.20))
+_ang = 40.5
+def _ala(s,t,l,d,up) = box(l,d,t) | move(0,0,up) | rot(0,s*_ang,0) | move(s*0.93,-0.05,2.66)
+techo = union([_ala(1,0.14,2.60,2.95,0), _ala(-1,0.14,2.60,2.95,0)]) | mat("techo", color=(0.48,0.24,0.14))
+nieve = union([_ala(s,0.26,2.50,3.05,0.18) | bevel("all",0.10,2) for s in [1,-1]] + [sphere(1.0,segs=18) | scale(0.30,1.50,0.20) | move(0,-0.05,3.78)] + [sphere(1.0,segs=18) | scale(0.9,0.42,0.22) | move(x,-1.45,0.02) for x in [-1.75,0.95,1.8]]) | mat("nieve", color=(0.96,0.98,1.0))
+chimenea = box(0.42,0.42,1.10,at=(0.95,0.35,3.45)) | bevel("all",0.03) | mat("chimenea", color=(0.62,0.40,0.42))
+nieve2 = box(0.54,0.54,0.16,at=(0.95,0.35,4.04)) | bevel("all",0.06,2) | mat("nieve2", color=(0.96,0.98,1.0))

@@ -5,6 +5,7 @@ three.js no Chrome sem janela, sem GPU. A versão que está aqui desenha "Y qui�
 ## Comandos (dentro da pasta copiada)
 ```bash
 npm i --ignore-scripts
+bash kits.sh                               # modelos prontos para o fundo -> kits/ (~60 MB, segundos)
 bash objetos.sh                            # sculta/*.sculta -> .glb e uma imagem .png de cada um
 sed 's/BUNDLE/main.b.js/' page.html > main.html
 bash sheet.sh folha.jpg 0 5.2 33 56.2      # monta e faz uma folha de stills nesses segundos
@@ -26,6 +27,9 @@ Precisa de `google-chrome`, `ffmpeg`, Node e Python com numpy. Os frames vão pa
 | `world.js` | Peças 3D simples (caixas, prédios, árvores, letreiros), para o fundo | Só para acrescentar |
 | `sculta.js`, `sculta/`, `objetos.sh` | Objetos e cenário do plano principal, feitos com o Sculta. Ver `../referencias/sculta.md` | Objetos novos |
 | `vivo.js` | Movimento automático das personagens (piscar, encolher/esticar, braços que balançam ao mudar de pose), `OPT` e `paint()` | Não |
+| `efectos.js` | Chuva, neve, relâmpago, fumo, faíscas e nuvem de aparecer | Só para acrescentar |
+| `kit.js`, `kits.sh` | Modelos 3D prontos (CC0) para o fundo e coisas secundárias | Não |
+| `pasos.js`, `pasos.json` | Passagens entre planos (gl-transitions, MIT) | Só para acrescentar |
 | `fx.js` | Luz: sombra de contacto (N8AO), fundo distante desfocado, cor | Não |
 | `voice.py` | Tempos de cada palavra `W` e pausas a manter `KEEP` | Sim |
 | `words.json` | Tempos finais das legendas | Gerado |
@@ -45,6 +49,31 @@ Escolha do Bruno (2026-12-27, cartão "Movimento e luz"): em todos os vídeos no
 - **Luz:** desenhar com `paint(c)` em vez de `R.render(scene,cam)`. Tudo o que está até 7 unidades atrás do ponto para onde a câmara olha fica nítido; o que está mais longe desfoca. Um texto ou pista longe tem de ter a câmara a olhar para ele.
 - **`post.js` ou `head0.js` copiado de `cenarios-extra/`:** ainda não têm isto. Copiar só o cenário e manter os da pasta `motor/`, ou juntar as mesmas linhas: em `draw3d`, `if(OPT.mov)past(t);` antes de `acts(t)` e `paint(c)` no fim.
 - Para ver sem os efeitos: `frame(i,.95,{fx:0,mov:0})`. Se o render não couber no tempo, desligar primeiro `fx`.
+
+## Efeitos, fundos prontos e passagens
+Escolha do Bruno (2026-12-27, cartão "Efeitos, passagens e fundos prontos"): usar **quando a história pedir**, não em todos os planos.
+
+**Efeitos.** Em `head0.js`: `import {lluvia,puf} from './efectos.js';`. Criar uma vez no cenário e chamar em `acts(t)` com `if(!DRY)`, para não os repetir quando o movimento volta atrás:
+```js
+A.ll=lluvia(g); A.pu=puf(g);                                  // no cenário
+if(!DRY){PL.ll(t,0,-1,inR(t,[12,18])?1:0); PL.pu(t-20.4,0,.5,.3,1);}   // em acts
+```
+| Efeito | Chamada |
+|---|---|
+| `lluvia`, `nieve` | `(t, x, z, força 0..1)` |
+| `humo` | `(t, x, y, z, {k,h,s,wind,v})` |
+| `chispas` | `(t, x, y, z, força)` |
+| `puf` (aparecer, desaparecer, cair) | `(segundos desde o impacto, x, y, z, escala)` |
+| `rayo` | `(t, [segundos], x, y, z)`; devolve a luz a somar em `env(t)`: `sun.intensity+=f*3` |
+
+Chamar sempre, também com força 0, senão o efeito fica no ecrã. Chuva contínua conta como ambiente no `voicecheck`.
+
+**Fundos prontos.** Só para o fundo e coisas secundárias; o plano principal continua a ser Sculta. `bash kits.sh find car taxi` procura e dá as medidas em metros. Em `story.js`, `const KITS=['kenney-cars/taxi','kaykit-city/building-f'];` e no cenário, com `import {kit} from './kit.js';`: `kit(g,'kaykit-city/building-f',0,0,-9,{s:2.45,ry:0})`.
+Escalas que ficaram bem ao lado das personagens: prédios `kaykit-city` 2.45, candeeiro, banco e boca de incêndio da mesma coleção 4, carros `kenney-cars` 0.92, móveis `tiny-treats` 1.2 a 1.35. Os `building-*` já trazem passeio: descê-los 0,2.
+
+**Passagens.** No plano que começa: `{t:25.1,cut:1,tr:'PaperTear',td:.7,...}`. Há `ComicPanels`, `PaperTear`, `ImpactFrames`, `BurnThrough`, `SplatterWipe` e `Shatter`. Usar poucas, em mudanças de sítio, de tempo ou no golpe da história, e com um motivo (queimar numa fogueira, partir num vidro). Tirar o flash branco desse corte. A passagem começa no corte e tapa os primeiros `td` segundos do plano: nada importante aí. Para juntar outras, copiar do pacote npm `gl-transitions` (501) para `pasos.json`.
+
+`post.js`, `head0.js` ou `world.js` copiados de `cenarios-extra/` não têm isto: manter os da pasta `motor/`.
 
 ## Final do vídeo
 O `post.js` daqui e os de `cenarios-extra/` ainda mostram duas opções em grande. Nos vídeos novos, trocar por: pergunta pessoal em 2–3 linhas e, depois, a frase de envio. Tapar as legendas enquanto estão no ecrã.

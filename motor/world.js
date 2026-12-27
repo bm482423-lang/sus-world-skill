@@ -122,4 +122,4 @@ export function street(scene){const g=new T.Group();g.position.set(-80,0,0);scen
   // clouds
   A.clouds=[];for(let i=0;i<5;i++){const c=new T.Group();for(let j=0;j<4;j++){const s=mk(c,geo('cl'+j,()=>new T.IcosahedronGeometry(1+(j%2)*.5,3)),new T.MeshBasicMaterial({color:'#fff'}),j*1.3-2,(j%2)*.4,0,{w:0,cast:false});}c.position.set(-18+i*9,13+(i%2)*2,-22);g.add(c);A.clouds.push(c);}
   return A;}
-export {building,tree,smooth,geo,COL};
+export {outMat,building,tree,smooth,geo,COL};

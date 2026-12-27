@@ -1,3 +1,4 @@
+const KITS=[]; // ready-made models for the background, from kits.sh: ['kaykit-city/bench']
 const GLB=[]; // objects made with Sculta, loaded before the set is built: ['sculta/faro.glb']
 // ---------- time
 const CRAC=15.72,SKY=16.86,HOLE=22.36,PUSH=28.36,LAND=29.72,FB=[33.36,38.3],FB2=[43.35,46.12],BOOM=50.32,END=DUR,LOOP=54.98;

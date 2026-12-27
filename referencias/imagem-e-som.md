@@ -7,6 +7,7 @@ Tomi (boné verde, camisola amarela), Nacho (afro, camisola vermelha 10), Lu (do
 - Pelo menos um cenário novo por vídeo.
 - Objetos e cenário do plano principal feitos com o Sculta; o fundo distante fica simples. Ver [sculta](sculta.md).
 - Movimento vivo e luz sempre ligados (Bruno, 2026-12-27): ver "Movimento e luz" em `motor/README.md`.
+- Chuva, neve, fumo, relâmpago, nuvem de aparecer, passagens e fundos prontos quando a história pedir (Bruno, 2026-12-27): ver "Efeitos, fundos prontos e passagens" em `motor/README.md`.
 - Uma ação e um movimento de câmara por frase. A câmara nunca para.
 - As personagens nunca ficam dentro de objetos nem tapadas por eles. Nada atravessa nada.
 - Se o segredo é um objeto do cenário, escondê-lo até à revelação (no vídeo da estrela, o cerro e o poste só aparecem quando se afasta o plano). Ver o frame 0 com esta pergunta: já se percebe o final?

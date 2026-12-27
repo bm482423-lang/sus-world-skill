@@ -11,6 +11,9 @@ Com menos de ~14 vídeos, um padrão é uma **pista**, não uma prova. Não muda
 - 2026-12-24, "Y quién llora dentro de la bola de NIEVE": "o plot ficou meio sem sentido, espero que melhores no proximo". Regras a mais e coisas por explicar. Ver o exemplo em [historia.md](historia.md).
 - 2026-12-27: os vídeos são "mt corridos e n fazem mt sentido"; o do SANTA "é mais calmo e fixa muito mais as pessoas". Aprovou os quatro pontos do topo de [historia.md](historia.md).
 
+## O que o Bruno acha que funciona melhor, por confirmar nos números
+- 2026-12-27: histórias estranhas e meio assustadoras (a cidade onde todos andam de costas, o gigante adormecido). Ver o topo de [temas.md](temas.md). Marcar na tabela os vídeos deste tipo e comparar.
+
 ## Números (lidos a 2026-12-24; SANTA no YouTube e MERIENDA a 2026-12-25; SANTA no Instagram e TikTok, TODOS, NIEVE e Compilação a 2026-12-26)
 "–" quer dizer sem dados. "Saltaram" é quem saiu nos primeiros 3 s no Instagram.
 

@@ -48,6 +48,18 @@ O Bruno escolheu as quatro a 2026-12-27, para os vídeos novos. Vêm das skills 
 
 Exemplo das quatro juntas (só texto, nunca produzido): os sapatos repetem o que o dono fez nesse dia. O Tomi persegue os seus e parece ter medo de ficar sem presente, mas eles vão até ao caixote onde ele escondeu os do Nacho. "Fui YO." Depois os do Nacho andam até à carta que ele roubou ao Tomi. Queriam os dois a mesma bicicleta.
 
+## Os primeiros 20 segundos
+O Bruno pediu melhor retenção no início e escolheu estas quatro regras a 2026-12-27, para os vídeos novos. Substituem a decisão de 2026-12-26 de não mexer nos inícios. O gancho dos primeiros 3 segundos fica como está; os lugares e o número de personagens ficam livres.
+
+1. **Não parar depois do gancho.** A data aparece na imagem (um cartaz, fogo de artifício) ou dentro de uma ação, nunca numa frase só para ela ("Es noche de Reyes."). 11 dos 14 primeiros guiões paravam assim entre os segundos 3 e 7, onde TODOS e NIEVE começaram a perder pessoas; o SANTA não parava. É uma pista, não uma prova.
+2. **Até ao segundo 8, saber o que se pode perder.** O gancho diz que algo é estranho; a frase seguinte diz porque importa.
+3. **Uma coisa nova para ver a cada 3 ou 4 segundos,** sempre sobre a mesma pergunta e cada uma pior ou mais estranha.
+4. **Perto do segundo 20, uma resposta pequena que abre uma pergunta maior.**
+
+A regra fantástica vê-se até ao segundo 15 e pode ser dita até ao 25.
+
+Exemplo (início do MUÑECO reescrito, nunca produzido): "El muñeco de Año Viejo abre los ojos… ¡y sale CORRIENDO! ¿Y por qué se tapa la PANZA? ¡El pueblo lo quiere QUEMAR! Se mete en un puesto… ¡y se roba la LECHE! ¿Para qué quiere LECHE un muñeco de paja? Cruza la fuente… y se moja todo. Menos la panza. Tomi lo rellenó esa mañana. Ahí solo había PAJA. Y ahora… algo se MUEVE."
+
 ## O que a história precisa
 - **Ponto de partida:** uma situação do dia a dia onde acontece logo uma coisa que parece impossível. No máximo um elemento fantástico, com uma regra clara.
 - **Abertura:** a coisa impossível está no ecrã antes de 0,5 s, a primeira frase di-la e aos 3 s já há uma segunda pergunta aberta. Não apresentar o sítio antes.
@@ -64,7 +76,8 @@ Os 10 s a mais são para mostrar a regra, o porquê das ações e a revelação 
 | Segundos | O que acontece |
 |---|---|
 | 0–5 | Imagem impossível |
-| 5–22 | Duas pistas, a segunda pior do que a primeira |
+| 5–8 | O que se pode perder, sem parar para a data |
+| 8–22 | Duas pistas, a segunda pior do que a primeira; perto dos 20, uma resposta pequena que abre uma pergunta maior |
 | 22–34 | Primeira reviravolta, que muda o objetivo |
 | 34–50 | Decisão com custo; tudo piora |
 | 50–61 | Grande revelação, que muda o significado de tudo desde o início |
@@ -99,6 +112,10 @@ Em espanhol, "Y si…" ou "Y quién…", exatamente uma palavra em MAIÚSCULAS, 
 - [ ] A última frase foi escrita primeiro
 - [ ] Tema da época da data de publicação
 - [ ] Mistério claro até aos 3 s
+- [ ] Nenhuma frase só para a data, a hora ou a tradição nos primeiros 20 s
+- [ ] Até aos 8 s sabe-se o que se pode perder
+- [ ] Algo novo para ver a cada 3 ou 4 s, até aos 20 s
+- [ ] Perto dos 20 s, uma resposta pequena abre uma pergunta maior
 - [ ] 3 pistas
 - [ ] Reviravolta aos 22–34 s
 - [ ] Decisão com custo

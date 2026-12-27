@@ -15,6 +15,7 @@ Estranha e meio assustadora (Bruno, 2026-12-27): um lugar com uma regra que toda
 ## Já feitos (mais recente primeiro)
 | Data | Vídeo | [categoria · mecanismo · sítio] | Voz | Pergunta e frase de envio |
 |---|---|---|---|---|
+| sai a 2027-01-10 | Y si un monstruo probara tu SOPA | aldeia/monstro · não vinha comer o Tomi, vinha trazer o sal que faltava à sopa · rua à noite com neve e cozinha | Roberto - Natural, Deep (`kv8mm0O10LmmJ1KUHP4L`) | ¿Quién de tu casa cocina peor que don Ramón? · Mándaselo al que siempre pide más sal. |
 | sai a 2027-01-09 | Y si una MALETA te quitara diez años | casal de vizinhos (don Ramón e doña Rosa) · cada volta era mais uma década a pedir-lhe que fosse com ela · esquina com a loja | SANDMOR, Latin Spanish Narrator (`NNyuU2PGU4uwmrHysPYW`) | VIAJAR o ESPERAR |
 | sai a 2027-01-08 | Y quién necesita un PARAGUAS en pleno sol | pessoa da cidade, a doña Meche que ajuda as crianças a atravessar · o guarda-chuva não a protegia do que estava por cima: tapava-a porque era quem mais precisava (tristeza escondida, último dia de trabalho, trocada por um semáforo) · esquina da escola | Camilo - Spanish Friendly Narrator (`VDgmHvDX3FGlfm5y206M`) | ¿A quién deberías preguntarle hoy cómo está? · Mándaselo a quien siempre te hace reír. |
 | sai a 2027-01-06 | Y si de tu regalo de Reyes saliera una MANO | desconhecida, a Mar do farol · o herói não recebeu o presente, ele ERA o presente: a carta dela pedia um amigo · passeio marítimo, quarto no farol e ilha | David C - Viral Storytelling (`qRUgOhnxGASxirG4fKjv`) | ENTRAR o CERRARLA |

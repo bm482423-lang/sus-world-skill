@@ -1,0 +1,5 @@
+# Street lamp 2.9 tall; glass_luz glows
+poste = union([cyl(0.17,0.12,segs=24,z0=0), cone(0.10,0.05,0.30,segs=20,at=(0,0,0.27)), cyl(0.05,2.0,segs=16,at=(0,0,1.35)), torus(0.07,0.025,segs=20,rings=8,at=(0,0,1.6)), cyl(0.16,0.05,segs=24,at=(0,0,2.36))]) | mat("poste", color=(0.24,0.28,0.44))
+glass_luz = loft([(2.38,regpoly2d(6,0.12)),(2.70,regpoly2d(6,0.19))]) | mat("luz", color=(1.0,0.86,0.42))
+tapa = union([cone(0.27,0.05,0.18,segs=24,at=(0,0,2.80)), sphere(0.05,segs=12,at=(0,0,2.92))]) | mat("tapa", color=(0.24,0.28,0.44))
+nieve = sphere(1.0,segs=20) | scale(0.22,0.22,0.09) | move(0,0,2.88) | mat("nieve", color=(0.96,0.98,1.0))

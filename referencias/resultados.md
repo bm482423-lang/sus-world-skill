@@ -45,6 +45,7 @@ Com menos de ~14 vídeos, um padrão é uma **pista**, não uma prova. Não muda
 | 01-06 | MANO (sai uma mão do presente; o presente era ele) | – | | | | | |
 | 01-08 | PARAGUAS (tapa a quem mais precisa; primeiro com pergunta pessoal, frase de envio, 72,8 s, chuva e passagens) | – | | | | | |
 | 01-09 | MALETA | – | | | | | |
+| 01-10 | SOPA (o monstro só queria sal; primeiro com o guia novo e o ritmo calmo, 74,6 s: comparar a retenção com o SANTA e a MONTAÑA) | – | | | | | |
 
 ## Pistas até agora
 - **SANTA:** o vídeo mais visto do canal no YouTube (6480 views, 115 gostos; o melhor antes era a PIZZA, com 4359), mais de 3 vezes o melhor TikTok anterior e o maior tempo médio. No Instagram tem também o maior tempo médio até agora (32,2 s, contra 30,6 s da Ruleta), mas ainda só com 171 views. Mudaram várias coisas ao mesmo tempo (época, personagem conhecida, título no primeiro frame, alguém que sabe o teu segredo), por isso não se sabe qual contou.
@@ -61,6 +62,7 @@ Com menos de ~14 vídeos, um padrão é uma **pista**, não uma prova. Não muda
 | TODOS | 33 | 3,2 | 69,8% |
 | NIEVE | 30 | 2,6 | 57,2% |
 | MONTAÑA | 32 | 3,8 | ainda não saiu |
+| SOPA | 6 | 4,1 | ainda não saiu |
 
 Pista, com só 3 vídeos publicados: o melhor é o mais calmo na imagem e o que mais varia no som. Não prova a causa. O tema de Natal também pode ter ajudado o SANTA. O SANTA não tem menos palavras por segundo do que os outros (cerca de 195 em 59 s): a calma dele está na imagem. Também não tem planos mais compridos: são 35 em 59 s, mas nenhum corte, porque a câmara desliza (TODOS 20 cortes em 45 planos, MONTAÑA 33 em 42). Todos os que saem até 2027-01-09 já estavam feitos com o ritmo antigo; os quatro pontos entram nos seguintes: comparar os segundos 4 a 12, a retenção e o tempo médio.
 

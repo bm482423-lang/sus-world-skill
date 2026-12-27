@@ -48,40 +48,107 @@ O Bruno escolheu as quatro a 2026-12-27, para os vídeos novos. Vêm das skills 
 
 Exemplo das quatro juntas (só texto, nunca produzido): os sapatos repetem o que o dono fez nesse dia. O Tomi persegue os seus e parece ter medo de ficar sem presente, mas eles vão até ao caixote onde ele escondeu os do Nacho. "Fui YO." Depois os do Nacho andam até à carta que ele roubou ao Tomi. Queriam os dois a mesma bicicleta.
 
-## Os primeiros 20 segundos
-O Bruno pediu melhor retenção no início e escolheu estas quatro regras a 2026-12-27, para os vídeos novos. Substituem a decisão de 2026-12-26 de não mexer nos inícios. O gancho dos primeiros 3 segundos fica como está; os lugares e o número de personagens ficam livres.
+## A história, do primeiro ao último segundo
+O Bruno pediu a 2026-12-27 para isto ficar bem desenvolvido, "para quando leres novamente para fazeres o video n falhares em nenhuma parte". Ler tudo antes de escrever e voltar a cada parte com o guião à frente. Cada parte diz o que fazer, porquê, como se faz, um exemplo nosso e como verificar. Os exemplos mostram a técnica: não copiar enredos.
 
-1. **Não parar depois do gancho.** A data aparece na imagem (um cartaz, fogo de artifício) ou dentro de uma ação, nunca numa frase só para ela ("Es noche de Reyes."). 11 dos 14 primeiros guiões paravam assim entre os segundos 3 e 7, onde TODOS e NIEVE começaram a perder pessoas; o SANTA não parava. É uma pista, não uma prova.
-2. **Até ao segundo 8, saber o que se pode perder.** O gancho diz que algo é estranho; a frase seguinte diz porque importa.
-3. **Uma coisa nova para ver a cada 3 ou 4 segundos,** sempre sobre a mesma pergunta e cada uma pior ou mais estranha.
-4. **Perto do segundo 20, uma resposta pequena que abre uma pergunta maior.**
+Duração: cerca de 72 s. Os 10 s a mais em relação aos vídeos antigos são para mostrar a regra, o porquê das ações e a revelação com calma. Não são para mais personagens, regras ou reviravoltas.
 
-A regra fantástica vê-se até ao segundo 15 e pode ser dita até ao 25.
+| Segundos | O que acontece | Parte |
+|---|---|---|
+| 0–5 | Imagem impossível e segunda pergunta | 1 |
+| 5–8 | O que se pode perder, sem parar para a data | 2 |
+| 8–22 | Duas pistas, a segunda pior do que a primeira; perto dos 20, uma resposta pequena que abre uma pergunta maior | 3, 4 e 5 |
+| 22–34 | Primeira reviravolta, que muda o objetivo | 6 |
+| 34–50 | Decisão com custo; tudo piora | 7 |
+| 50–61 | Grande revelação, que muda o significado de tudo desde o início | 8 |
+| 61–72 | Golpe final, pergunta pessoal, frase de envio e ponte do loop | 9 e 10 |
+
+As quatro regras dos primeiros 20 segundos (partes 2, 3 e 5) foram escolhidas pelo Bruno a 2026-12-27, para os vídeos novos. Substituem a decisão de 2026-12-26 de não mexer nos inícios. O gancho dos primeiros 3 segundos fica como está; os lugares e o número de personagens ficam livres, até ao máximo de 3 com nome.
+
+### 0. Antes de escrever: a base
+- **Ponto de partida:** uma situação do dia a dia onde acontece logo uma coisa que parece impossível.
+- **No máximo um elemento fantástico,** com uma regra que cabe numa frase curta.
+- **No máximo 3 personagens com nome e um só mistério,** que só se resolve no fim.
+- **O que cada um quer.** Escrever para cada personagem "quer X, mas Y". O que quer para si tem de chocar com o que o Tomi quer. Se alguém só existe para ajudar, explicar ou ensinar, dar-lhe um desejo ou tirá-lo.
+- **A última frase primeiro.** Decidir o fim e a ponte do loop e só depois construir o meio até lá.
+- **Alguém a quem enviar.** Dizer numa frase que pessoa da vida de quem vê é que a história faz lembrar.
+
+### 1. Gancho (0–5 s)
+- **Fazer:** a coisa impossível está no ecrã antes de 0,5 s, a primeira frase di-la e aos 3 s já há uma segunda pergunta aberta. Começar pelo nome ou pela ação da personagem.
+- **Porquê:** quem vê decide se fica antes de saber quem são as personagens. Tem de haver logo algo que não encaixa.
+- **Não fazer:** apresentar o sítio, cumprimentar ou explicar a época antes.
+- **Exemplo:** FOTO, "Mamá toma la foto… ¡y Tomi no SALE!". Vê-se o impossível e percebe-se sem contexto.
+- **Verificar:** tapar o resto do guião. Só com a primeira frase e a primeira imagem, percebe-se o que é estranho? Que pergunta fica aberta?
+
+### 2. O que se pode perder (5–8 s)
+- **Fazer:** o gancho diz que algo é estranho; a frase seguinte diz porque importa. Até ao segundo 8 sabe-se o que se pode perder.
+- **A aposta é alta:** um amigo, uma segunda oportunidade, alguém de quem se gosta. Uma multa ou uma vergonha não chegam.
+- **Não parar para a data.** A época aparece na imagem (um cartaz, fogo de artifício) ou dentro de uma ação, nunca numa frase só para ela ("Es noche de Reyes."). 11 dos 14 primeiros guiões paravam assim entre os segundos 3 e 7, onde TODOS e NIEVE começaram a perder pessoas; o SANTA não parava. É uma pista, não uma prova.
+- **Exemplo:** FOTO, "¿Y si la cámara nueva lo BORRA para SIEMPRE?".
+- **Verificar:** completar "se isto correr mal, o Tomi perde…" com palavras que estão no guião antes do segundo 8.
+
+### 3. Manter quem ficou (8–20 s)
+- **Fazer:** uma coisa nova para ver a cada 3 ou 4 segundos, sempre sobre a mesma pergunta e cada uma pior ou mais estranha.
+- **Porquê:** em TODOS e NIEVE, as pessoas saíram entre os segundos 4 e 12, depois do gancho.
+- **Não fazer:** mudar de assunto, abrir um segundo mistério, saltar de sítio sem razão ou apresentar vários nomes seguidos.
+- **A regra fantástica** vê-se a acontecer até ao segundo 15 e pode ser dita até ao 25. Mostrar primeiro, dizer depois ou ao mesmo tempo. Um bom modo é prová-la com uma piada: em CARTA, don Ramón escreve "Tengo mucho PELO" e o globo cai.
+- **Verificar:** escrever ao lado do guião, dos 0 aos 20 s, a imagem nova de cada 3 ou 4 s. Uma linha vazia ou repetida é um buraco.
 
 Exemplo (início do MUÑECO reescrito, nunca produzido): "El muñeco de Año Viejo abre los ojos… ¡y sale CORRIENDO! ¿Y por qué se tapa la PANZA? ¡El pueblo lo quiere QUEMAR! Se mete en un puesto… ¡y se roba la LECHE! ¿Para qué quiere LECHE un muñeco de paja? Cruza la fuente… y se moja todo. Menos la panza. Tomi lo rellenó esa mañana. Ahí solo había PAJA. Y ahora… algo se MUEVE."
 
-## O que a história precisa
-- **Ponto de partida:** uma situação do dia a dia onde acontece logo uma coisa que parece impossível. No máximo um elemento fantástico, com uma regra clara.
-- **Abertura:** a coisa impossível está no ecrã antes de 0,5 s, a primeira frase di-la e aos 3 s já há uma segunda pergunta aberta. Não apresentar o sítio antes.
-- **Aposta alta:** a personagem pode perder algo que importa (um amigo, uma segunda oportunidade). Uma multa ou uma vergonha não chegam.
-- **Causa e efeito:** as cenas ligam-se por "por isso" ou "mas", nunca por "e depois".
-- **Pistas justas:** pelo menos 3 antes da revelação, que parecem ter outra explicação. Voltam em flashes de até 1 s.
-- **Imagem de espanto:** um momento visual grande que se percebe sem som.
-- **Emoção:** a revelação faz sentir arrepio, ternura, culpa ou medo. Sem sangue nem morte mostrada.
-- **Clareza:** no máximo 3 personagens com nome e um só mistério, que só se resolve no fim.
+### 4. Pistas justas
+- **Fazer:** pelo menos 3 antes da revelação. Cada uma parece ter outra explicação quando aparece.
+- **Porquê:** sem pistas, o final parece batota. Com elas, quem vê sente que podia ter percebido.
+- **Como:** escrever primeiro a revelação e depois perguntar que sinais ela deixaria no mundo. Ligar cada pista a algo que a personagem faz, veste ou diz.
+- **Na revelação,** voltam em flashes de até 1 s.
+- **Exemplo:** ESPEJO, os letreiros, o relógio e a camisola estavam ao contrário desde o início.
+- **Verificar:** para cada pista, escrever as duas explicações: a que parece e a verdadeira. Se só houver uma, não é pista: ou denuncia o final ou não serve.
 
-## Estrutura (~72 s)
-Os 10 s a mais são para mostrar a regra, o porquê das ações e a revelação com calma. Não são para mais personagens, regras ou reviravoltas.
+### 5. A pequena resposta (perto do segundo 20)
+- **Fazer:** responder a uma parte da pergunta e, com isso, abrir uma maior.
+- **Porquê:** quem vê precisa de sentir que avança. Só perguntas cansa; resposta completa dá licença para sair.
+- **Exemplo:** FOTO, "Toma la del PRÓXIMO año" explica porque é que ele não aparece e assusta mais: "¿Y en un año… Tomi ya no ESTÁ?".
+- **Verificar:** escrever a pergunta antes e a pergunta depois do segundo 20. A segunda tem de ser mais grave.
 
-| Segundos | O que acontece |
-|---|---|
-| 0–5 | Imagem impossível |
-| 5–8 | O que se pode perder, sem parar para a data |
-| 8–22 | Duas pistas, a segunda pior do que a primeira; perto dos 20, uma resposta pequena que abre uma pergunta maior |
-| 22–34 | Primeira reviravolta, que muda o objetivo |
-| 34–50 | Decisão com custo; tudo piora |
-| 50–61 | Grande revelação, que muda o significado de tudo desde o início |
-| 61–72 | Golpe final, pergunta pessoal, frase de envio e ponte do loop |
+### 6. Primeira reviravolta (22–34 s)
+- **Fazer:** algo que se descobre muda o objetivo da personagem, e não só a informação.
+- **Exemplo:** ROSCA, a pergunta "¿quién tiene el del año PASADO?" transforma uma brincadeira num resgate.
+- **Causa e efeito:** daqui até ao fim, as cenas ligam-se por "por isso" ou "mas", nunca por "e depois". Em FOTO: "Si no hay cámara… no hay foto. Así que la agarra…".
+- **Verificar:** completar "antes queria…, agora quer…". Depois ler as cenas e pôr entre cada duas "por isso" ou "mas". Onde só couber "e depois", cortar ou reescrever.
+
+### 7. Decisão com custo (34–50 s)
+- **Fazer:** a personagem escolhe e paga por isso. Tudo piora até ela decidir.
+- **Porquê:** é a decisão que causa o final. Se o final chega de fora, a história não é dela.
+- **Exemplos:** ZAPATOS, deixa os sapatos e fica sem presente. CARTA, apaga a bicicleta para a amiga poder escrever. MANO, entra na caixa que se desfaz.
+- **Não fazer:** uma escolha em que não se perde nada, ou alguém que aparece e resolve.
+- **Verificar:** dizer o que ganha e o que perde. Se só ganha, não há decisão.
+
+### 8. Grande revelação (50–61 s)
+- **Fazer:** uma imagem e uma frase curta, a mais curta do vídeo, depois de "...". Dar 1 a 2 s de imagem para assentar antes da frase seguinte.
+- **Muda o significado de tudo desde o início** e responde à pergunta dos primeiros 3 s.
+- **Emoção:** arrepio, ternura, culpa, riso, orgulho, susto ou medo, diferente da dos últimos 5 vídeos. Sem sangue nem morte mostrada.
+- **Imagem de espanto:** um momento visual grande, que se percebe sem som. Pode ser este.
+- **Não fazer:** explicar duas vezes nem usar "No era X… era Y".
+- **Exemplo:** ZAPATOS, uns sapatos vermelhos cortados aos pedaços na mesa, da cor dos remendos de todos. Percebe-se antes de o narrador falar.
+- **Verificar:** tirar a frase. A imagem chega? Rever as 3 pistas: mudaram de sentido?
+
+### 9. Golpe final
+- **Fazer:** uma última consequência, curta, que nasce da decisão da personagem.
+- **Exemplo:** ZAPATOS, o presente do Tomi são uns sapatos vermelhos. SANTA, a janela já estava partida.
+- **Não fazer:** abrir uma regra ou um mistério novo.
+- **Verificar:** se for cortado, o final perde força? Se não perder, cortar.
+
+### 10. Fecho e loop
+- **Ordem:** pergunta pessoal, frase de envio, ponte do loop. Os pormenores estão em "Guião", mais abaixo.
+- **Ponte:** 3 a 7 palavras que continuam para a primeira frase. Em CARTA, "Me porté MUY bien…" liga ao globo que cai como pedra.
+- **Verificar:** ler a última frase e a primeira seguidas, em voz alta. Têm de soar a uma só.
+
+### Quando duas regras parecem chocar
+- **Pistas justas, mas um final que ninguém adivinha.** Antes da revelação ninguém deve adivinhar; depois, qualquer pessoa encontra as provas.
+- **A revelação responde à pergunta do início, mas há uma resposta aos 20 s.** A dos 20 s é só uma parte. A completa fica para o fim.
+- **Algo novo a cada 3 ou 4 s, mas uma só regra e um só mistério.** O novo é uma imagem ou um perigo sobre a mesma pergunta, nunca outro poder.
+- **Emoção nova, mas clareza primeiro.** Se a emoção pedir uma explicação longa, trocar de enredo.
+- Em qualquer outro caso, ganha a clareza.
 
 ## Proibido como revelação principal
 Amigo disfarçado, sonho, partida ou câmara oculta, "já estava partido", coincidência pura, ou algo que o espectador não podia suspeitar.
@@ -106,6 +173,8 @@ Amigo disfarçado, sonho, partida ou câmara oculta, "já estava partido", coinc
 Em espanhol, "Y si…" ou "Y quién…", exatamente uma palavra em MAIÚSCULAS, menos de 60 caracteres, sem hashtags nem emojis, sem revelar a reviravolta.
 
 ## Verificar antes de gravar a voz
+Esta lista só confirma. Não substitui a leitura das partes 0 a 10: em cada parte há um "Verificar" para fazer com o guião à frente.
+
 - [ ] Passou o teste "tem de fazer sentido", com uma frase do guião a provar cada resposta
 - [ ] A revelação provoca uma emoção diferente das últimas 5
 - [ ] Cada personagem quer algo para si

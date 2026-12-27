@@ -9,6 +9,7 @@ Com menos de ~14 vídeos, um padrão é uma **pista**, não uma prova. Não muda
 
 ## O que o Bruno disse que não funcionou
 - 2026-12-24, "Y quién llora dentro de la bola de NIEVE": "o plot ficou meio sem sentido, espero que melhores no proximo". Regras a mais e coisas por explicar. Ver o exemplo em [historia.md](historia.md).
+- 2026-12-27: os vídeos são "mt corridos e n fazem mt sentido"; o do SANTA "é mais calmo e fixa muito mais as pessoas". Aprovou os quatro pontos do topo de [historia.md](historia.md).
 
 ## Números (lidos a 2026-12-24; SANTA no YouTube e MERIENDA a 2026-12-25; SANTA no Instagram e TikTok, TODOS, NIEVE e Compilação a 2026-12-26)
 "–" quer dizer sem dados. "Saltaram" é quem saiu nos primeiros 3 s no Instagram.
@@ -58,7 +59,7 @@ Com menos de ~14 vídeos, um padrão é uma **pista**, não uma prova. Não muda
 | NIEVE | 30 | 2,6 | 57,2% |
 | MONTAÑA | 32 | 3,8 | ainda não saiu |
 
-Pista, com só 3 vídeos publicados: o melhor é o mais calmo na imagem e o que mais varia no som. Não prova a causa. As regras de "Mais dopamina" entram nos vídeos feitos a partir de 2026-12-27: comparar os segundos 4 a 12, a retenção e o tempo médio.
+Pista, com só 3 vídeos publicados: o melhor é o mais calmo na imagem e o que mais varia no som. Não prova a causa. O tema de Natal também pode ter ajudado o SANTA. O SANTA não tem menos palavras por segundo do que os outros (cerca de 195 em 59 s): a calma dele está na imagem. MONTAÑA é o último vídeo com o ritmo antigo; os quatro pontos entram nos feitos depois de 2026-12-27: comparar os segundos 4 a 12, a retenção e o tempo médio.
 
 ## Como ler os números
 - Metricool, `getAnalyticsDataByMetrics`, brandId 8420812.

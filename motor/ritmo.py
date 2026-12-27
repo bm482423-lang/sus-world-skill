@@ -1,6 +1,7 @@
 """Mede o ritmo de um mp4: mudanças bruscas de imagem e variação do volume.
 Uso: python3 ritmo.py video.mp4
 Referência (2026-12-27): SANTA 10 mudanças e LRA 5,8; TODOS 33 e 3,2; NIEVE 30 e 2,6; MONTAÑA 32 e 3,8.
+Alvo nos vídeos novos: 10 a 12 mudanças (Bruno, 2026-12-27).
 Conta cortes, clarões e câmara muito rápida. Serve para comparar vídeos nossos, não é uma nota."""
 import re, subprocess, sys
 

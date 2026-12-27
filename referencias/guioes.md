@@ -1,5 +1,7 @@
 # Guiões completos
 
+**Atenção ao ritmo (2026-12-27):** quase todos têm mais texto e mais cenas do que o Bruno quer agora. O modelo de calma é o do SANTA, no fim. Os vídeos novos têm 150 a 175 palavras e seguem os quatro pontos do topo de [historia.md](historia.md).
+
 Exemplos de ritmo, reviravoltas e ponte do loop. **Não copiar o final nem a duração, a não ser da MONTAÑA e do PARAGUAS:** os outros (menos a FOTO, refeita a 2026-12-27, e a MONTAÑA) são anteriores a 2026-12-26 e acabam com duas opções e "Comenta una palabra.". Agora usa-se uma pergunta pessoal e uma frase de envio, em 70–75 s (ver [historia.md](historia.md)). Todos, menos a MONTAÑA, são anteriores às regras de plot twist de 2026-12-27: em vários, o narrador aponta para as pistas. Não copiar isso.
 
 ## Y quién pide AYUDA desde la montaña

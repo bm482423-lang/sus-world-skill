@@ -1,6 +1,38 @@
 # Regras das histórias
 
-O Bruno pediu, a 2026-12-23, enredos mais desenvolvidos e mais espantosos, porque o do Pai Natal era demasiado simples. A 2026-12-24 disse que esse vídeo resultou muito bem, mas que estas alterações se mantêm. Usá-lo como referência sem voltar ao enredo simples. O pormenor das regras foi escrito pelo Claude para cumprir esse pedido.
+O Bruno pediu, a 2026-12-23, enredos mais desenvolvidos e mais espantosos, porque o do Pai Natal era demasiado simples. A 2026-12-24 disse que esse vídeo resultou muito bem, mas que estas alterações se mantêm. A 2026-12-27 pediu vídeos mais calmos e claros, com o SANTA como modelo de ritmo: um só twist, bem feito, dentro de uma história simples de seguir. O pormenor das regras foi escrito pelo Claude para cumprir esse pedido.
+
+## Os quatro pontos que mandam (Bruno, 2026-12-27)
+O Bruno achou os vídeos "mt corridos" e sem muito sentido, e disse que o do SANTA é mais calmo e prende muito mais. Aprovou estes quatro pontos para os vídeos novos; os já agendados ficam como estão. **Ganham a qualquer outra regra desta skill.** Os números de palavras, planos e lugares são a tradução do Claude.
+
+1. **Calma na imagem: 10 a 12 mudanças bruscas no vídeo todo,** medidas com `motor/ritmo.py`, com cenas longas e pausas.
+   - O SANTA tem 10: a primeira só aos 9,9 s, e nenhuma entre os 33,6 e os 53,5 s. TODOS tem 33, NIEVE 30 e MONTAÑA 32.
+   - Contar no plano, antes do render: cortes, clarões, passagens e câmara muito rápida contam todos. Um flash com três pistas gasta três ou mais.
+   - Dentro de uma cena, o que muda é a cara, o gesto e a câmara devagar. Só se corta quando a história muda de sítio, de tempo ou de assunto.
+   - Depois de cada coisa importante, 1 a 2 s de imagem sem voz.
+2. **Uma história simples: uma ideia, 1 ou 2 lugares, 2 ou 3 personagens e um só twist.** O twist é a grande revelação. Uma regressão curta ao passado é possível, se não trouxer outra ideia. O golpe final só entra se se perceber sem explicação nova.
+3. **Menos texto: 150 a 175 palavras em 70 a 75 s,** contando com o final. A voz não se acelera para caber: se passar do tempo, cortam-se frases que a imagem já mostra.
+4. **Só três coisas são obrigatórias na história:**
+   - **Perceber-se à primeira.** Quem vê uma vez, sem voltar atrás, sabe quem é a personagem, o que quer, o que correu mal e porque acabou assim.
+   - **Gostar da personagem.** Um gesto, até ao segundo 12, põe-nos do lado dela.
+   - **Não denunciar o final.** Ninguém o adivinha, mas quando chega entende-se logo.
+
+**Teste das duas frases, antes de gravar a voz:** contar a história toda, com o final, em duas frases simples. SANTA: "O Tomi pede uma bicicleta ao Santa, que sabe que foi ele quem partiu o vidro, e acaba por confessar. O Santa é o Nacho, o amigo que levou a culpa e trabalha para o pagar." Se não couber, tirar coisas à história, não apertar as frases.
+
+### O que é obrigatório e o que é opcional
+As regras que o Bruno escolheu antes continuam aqui, mas só são obrigatórias as que servem os três pontos acima. As outras são ferramentas: usar **só quando a história pedir**, uma ou duas por vídeo, e nunca para cumprir a lista. Cada parte tem a sua etiqueta.
+
+| Serve para | Obrigatório |
+|---|---|
+| Perceber-se à primeira | "Primeiro, tem de fazer sentido" e o seu teste; cenas ligadas por "por isso" ou "mas" (parte 6); revelação numa imagem e numa frase curta, com tempo para assentar (parte 8); cada plano com uma só coisa importante |
+| Gostar da personagem | O gesto que cria apego (parte 3) |
+| Não denunciar o final | História falsa e ninguém solto (parte 0); não apontar para as pistas e a explicação falsa antes da pista (parte 4); emoção diferente das últimas 5 revelações e o teste de adivinhar aos 22 e aos 48 s (Método) |
+
+**Opcional:** o perigo dito até ao segundo 8 e não parar para a data (parte 2), a resposta falsa aos 20 s (5), a primeira reviravolta (6), a decisão com custo e o momento leve (7), o final que dá mais do que prometeu (8), o golpe final e acabar a subir (9), cada um querer algo que choca com o Tomi, escrever primeiro a última frase, e as regras 1, 2, 3 e 6 de "Mais dopamina".
+
+**Já não se usa:** algo novo para ver a cada 3 ou 4 segundos, e a emoção a mudar 6 a 8 vezes.
+
+**Não muda:** o gancho dos primeiros 3 segundos, a pergunta pessoal, a frase de envio, a ponte do loop, o título, a voz e a lista do que é proibido como revelação.
 
 ## Pedido do Bruno de 2026-12-26
 "aplica o 1 e o 2 e acho que aumentar um pouco a duraçao do video seria bom e mais entuitivo e com mais sentido". O 1 é trocar "Comenta una palabra" por uma pergunta pessoal; o 2 é fazer histórias que dê vontade de enviar a alguém. Vale para os vídeos novos; os que já estavam agendados ficam como estão. Os 70–75 s e os pormenores abaixo foram escolhidos pelo Claude: o Bruno não deu um número.
@@ -38,7 +70,7 @@ Tomi vê um encapuzado a chorar numa bola de neve; ele tem a praça de Tomi nas 
 
 Mais simples: a bola só mostra, em direto, a pessoa de quem se tem saudades. Tomi vê alguém a chorar, percebe pela terceira caneca que é o pai, e tem de escolher entre guardar a bola ou dá-la.
 
-## Quatro regras contra histórias previsíveis
+## Quatro regras contra histórias previsíveis [1 e 3 obrigatórias, 2 e 4 opcionais]
 O Bruno escolheu as quatro a 2026-12-27, para os vídeos novos. Vêm das skills de clichés e de finais de [jwynia/agent-skills](https://github.com/jwynia/agent-skills) e da skill de storytelling de [artemnovitckii/content-skills](https://github.com/artemnovitckii/content-skills). Não substituem o teste "tem de fazer sentido": se chocarem com a clareza, ganha a clareza.
 
 1. **Fugir às nossas últimas revelações.** Antes de escolher o enredo, listar as revelações dos últimos 5 vídeos (tabela em [temas.md](temas.md)). A nova tem de provocar outra emoção: culpa, riso, susto, orgulho. Em 13 dos 14 guiões guardados até esta data, o que parecia mau era carinho, ajuda ou tristeza escondida.
@@ -53,23 +85,24 @@ O Bruno pediu a 2026-12-27 para isto ficar bem desenvolvido, "para quando leres 
 
 Duração: cerca de 72 s. Os 10 s a mais em relação aos vídeos antigos são para mostrar a regra, o porquê das ações e a revelação com calma. Não são para mais personagens, regras ou reviravoltas.
 
+A tabela é um mapa, não uma lista a cumprir: as linhas opcionais podem faltar, e o tempo delas fica para as cenas respirarem.
+
 | Segundos | O que acontece | Parte |
 |---|---|---|
 | 0–5 | Imagem impossível e segunda pergunta | 1 |
-| 5–8 | O que se pode perder, sem parar para a data; o gesto que cria apego chega até aos 12 | 2 e 3 |
-| 8–22 | Duas pistas, a segunda pior do que a primeira; perto dos 20, uma resposta convincente e falsa que abre uma pergunta maior | 3, 4 e 5 |
-| 22–34 | Primeira reviravolta, que muda o objetivo | 6 |
-| 34–50 | Um momento leve, depois tudo piora; decisão com custo | 7 |
-| 50–61 | Grande revelação, que muda o significado de tudo desde o início | 8 |
-| 61–72 | Golpe final com uma emoção que sobe, pergunta pessoal, frase de envio e ponte do loop | 9 e 10 |
+| 5–12 | Quem é a personagem e o que quer; o gesto que cria apego; o que se pode perder (opcional) | 2 e 3 |
+| 12–34 | O problema cresce, com as pistas dentro das ações; opcional: resposta falsa perto dos 20 e mudança de objetivo | 3, 4, 5 e 6 |
+| 34–50 | Tudo leva à personagem fazer alguma coisa; opcional: momento leve e decisão com custo | 7 |
+| 50–61 | Grande revelação, o único twist, que muda o significado de tudo desde o início | 8 |
+| 61–72 | Opcional: golpe final e emoção que sobe. Sempre: pergunta pessoal, frase de envio e ponte do loop | 9 e 10 |
 
 **Sete regras de plot twist, escolhidas pelo Bruno a 2026-12-27 ("As sete"), para os vídeos novos.** Vêm do estudo [Como funcionam as histórias com plot twist](https://claude.ai/artifact/7BegwRYJhG7A8C4FaAXjyF), onde estão as fontes: história falsa (parte 0), apego com um gesto (partes 2 e 3), não apontar para a pista (parte 4), resposta falsa aos 20 s (parte 5), momento leve antes do pior (parte 7), acabar a subir (parte 9) e adivinhar também aos 48 s (Método). A ideia que as une: um bom twist não esconde a verdade, dá ao público uma história falsa tão convincente que ninguém procura outra. Quase tudo foi estudado em filmes, livros, contos e anúncios: ver nos nossos números se resulta.
 
 **Mais três, escolhidas pelo Bruno a 2026-12-27 ("As três"), para os vídeos novos.** Vêm da segunda pesquisa do mesmo estudo: ninguém fica solto (parte 0), a explicação falsa chega antes da pista (parte 4) e o final dá mais do que prometeu (parte 8).
 
-As quatro regras dos primeiros 20 segundos (partes 2, 3 e 5) foram escolhidas pelo Bruno a 2026-12-27, para os vídeos novos. Substituem a decisão de 2026-12-26 de não mexer nos inícios. O gancho dos primeiros 3 segundos fica como está; os lugares e o número de personagens ficam livres, até ao máximo de 3 com nome.
+As quatro regras dos primeiros 20 segundos (partes 2, 3 e 5) foram escolhidas pelo Bruno a 2026-12-27, para os vídeos novos; horas depois aprovou os quatro pontos do topo, que retiraram a de mostrar algo novo a cada 3 ou 4 s e tornaram opcionais as que não servem os três pontos obrigatórios. Substituem a decisão de 2026-12-26 de não mexer nos inícios. O gancho dos primeiros 3 segundos fica como está; os lugares e o número de personagens ficam livres, até ao máximo de 3 com nome.
 
-### 0. Antes de escrever: a base
+### 0. Antes de escrever: a base [obrigatória, menos o desejo que choca e a última frase primeiro]
 - **Ponto de partida:** uma situação do dia a dia onde acontece logo uma coisa que parece impossível.
 - **No máximo um elemento fantástico,** com uma regra que cabe numa frase curta.
 - **No máximo 3 personagens com nome e um só mistério,** que só se resolve no fim.
@@ -92,26 +125,26 @@ As quatro regras dos primeiros 20 segundos (partes 2, 3 e 5) foram escolhidas pe
 - **Exemplo:** SANTA, o Nacho já tem o papel de vítima. Por isso ninguém o procura.
 - **Verificar:** tapar o final e dizer para que serve cada personagem e cada objeto em destaque. Quem não tiver resposta denuncia o twist: dar-lhe uma tarefa ou tirá-lo.
 
-### 1. Gancho (0–5 s)
+### 1. Gancho (0–5 s) [fica como está]
 - **Fazer:** a coisa impossível está no ecrã antes de 0,5 s, a primeira frase di-la e aos 3 s já há uma segunda pergunta aberta. Começar pelo nome ou pela ação da personagem.
 - **Porquê:** quem vê decide se fica antes de saber quem são as personagens. Tem de haver logo algo que não encaixa.
 - **Não fazer:** apresentar o sítio, cumprimentar ou explicar a época antes.
 - **Exemplo:** FOTO, "Mamá toma la foto… ¡y Tomi no SALE!". Vê-se o impossível e percebe-se sem contexto.
 - **Verificar:** tapar o resto do guião. Só com a primeira frase e a primeira imagem, percebe-se o que é estranho? Que pergunta fica aberta?
 
-### 2. O que se pode perder (5–8 s)
+### 2. O que se pode perder (5–8 s) [opcional]
 - **Fazer:** o gancho diz que algo é estranho; a frase seguinte diz porque importa. Até ao segundo 8 sabe-se o que se pode perder.
 - **A aposta é alta:** um amigo, uma segunda oportunidade, alguém de quem se gosta. Uma multa ou uma vergonha não chegam.
 - **Não parar para a data.** A época aparece na imagem (um cartaz, fogo de artifício) ou dentro de uma ação, nunca numa frase só para ela ("Es noche de Reyes."). 11 dos 14 primeiros guiões paravam assim entre os segundos 3 e 7, onde TODOS e NIEVE começaram a perder pessoas; o SANTA não parava. É uma pista, não uma prova.
 - **Exemplo:** FOTO, "¿Y si la cámara nueva lo BORRA para SIEMPRE?".
 - **Verificar:** completar "se isto correr mal, o Tomi perde…" com palavras que estão no guião antes do segundo 8.
 
-### 3. Manter quem ficou (8–20 s)
-- **Fazer:** uma coisa nova para ver a cada 3 ou 4 segundos, sempre sobre a mesma pergunta e cada uma pior ou mais estranha.
+### 3. Manter quem ficou (8–20 s) [obrigatória]
+- **Fazer:** ficar na mesma cena e na mesma pergunta, e deixá-la crescer devagar. O SANTA passa os primeiros 9,9 s sem nenhuma mudança brusca: um menino, uma cadeira, um segredo ao ouvido.
 - **Porquê:** em TODOS e NIEVE, as pessoas saíram entre os segundos 4 e 12, depois do gancho.
 - **Não fazer:** mudar de assunto, abrir um segundo mistério, saltar de sítio sem razão ou apresentar vários nomes seguidos.
 - **A regra fantástica** vê-se a acontecer até ao segundo 15 e pode ser dita até ao 25. Mostrar primeiro, dizer depois ou ao mesmo tempo. Um bom modo é prová-la com uma piada: em CARTA, don Ramón escreve "Tengo mucho PELO" e o globo cai.
-- **Verificar:** escrever ao lado do guião, dos 0 aos 20 s, a imagem nova de cada 3 ou 4 s. Uma linha vazia ou repetida é um buraco.
+- **Verificar:** contar os sítios e as perguntas dos 0 aos 20 s. Mais de uma pergunta, ou um salto de sítio que a história não precisa, é para cortar.
 
 **Criar apego com um gesto, até ao segundo 12.**
 - **Fazer:** a personagem principal faz ou sofre algo que nos põe do lado dela. Antes da revelação, a pessoa que está no centro dela também tem o seu momento.
@@ -123,11 +156,11 @@ As quatro regras dos primeiros 20 segundos (partes 2, 3 e 5) foram escolhidas pe
 
 Exemplo dos primeiros 20 segundos (MUÑECO reescrito, nunca produzido): "El muñeco de Año Viejo abre los ojos… ¡y sale CORRIENDO! ¡El pueblo lo quiere QUEMAR! Tomi lo hizo con sus propias manos… y ahora corre detrás de él. El muñeco se mete en un puesto… ¡y se roba la leche! Nacho grita: '¡Es para no ARDER!' Se mete en la fuente… y Nacho: '¡Le tiene MIEDO al fuego!' Pero ya viene todo el pueblo… con ANTORCHAS." A verdade é um gatinho escondido na palha. O boneco corre encolhido e a barriga fica seca, mas isso só se vê na imagem. O medo do fogo explica o leite, a fonte e a fuga. Quem se engana é o Nacho, não o narrador, e "leche" não vai em MAIÚSCULAS.
 
-### 4. Pistas justas
-- **Fazer:** pelo menos 3 antes da revelação. Cada uma parece ter outra explicação quando aparece.
+### 4. Pistas justas [obrigatória]
+- **Fazer:** 1 a 3 antes da revelação, só as que a história já traz. Cada uma parece ter outra explicação quando aparece.
 - **Porquê:** sem pistas, o final parece batota. Com elas, quem vê sente que podia ter percebido.
 - **Como:** escrever primeiro a revelação e depois perguntar que sinais ela deixaria no mundo. Ligar cada pista a algo que a personagem faz, veste ou diz.
-- **Na revelação,** voltam em flashes de até 1 s.
+- **Na revelação,** podem voltar em flashes, se couberem nas 10 a 12 mudanças. Quase sempre chega uma, ou nenhuma.
 - **Nunca apontar para a pista.** Ela aparece uma vez, dentro de uma ação que interessa por outra razão. O que se destaca é lembrado: se o narrador pergunta por uma coisa, o público percebe que ela é importante.
 - **Três maneiras seguras de a esconder à vista:** vê-se na imagem enquanto a voz fala de outra coisa da mesma cena; uma personagem dá-lhe logo uma explicação errada; ou vem no meio de outras coisas, ao lado de uma mais vistosa.
 - **Não fazer:** perguntar por ela, pô-la em MAIÚSCULAS na legenda, aproximar a câmara, repeti-la antes da revelação ou dar-lhe um som próprio. Vale também para o título e para a capa.
@@ -136,7 +169,7 @@ Exemplo dos primeiros 20 segundos (MUÑECO reescrito, nunca produzido): "El muñ
 - **Exemplo:** ESPEJO, os letreiros, o relógio e a camisola estavam ao contrário desde o início.
 - **Verificar:** para cada pista, escrever as duas explicações: a que parece e a verdadeira. Se só houver uma, não é pista: ou denuncia o final ou não serve. Depois sublinhar no guião todas as perguntas e palavras gritadas: nenhuma pode ser sobre uma pista verdadeira. Em cada pista, apontar a frase ou a imagem anterior que já a explica; se não houver, trocar a ordem. E confirmar nos stills que a pista se vê bem, para não parecer batota depois.
 
-### 5. A pequena resposta é falsa (perto do segundo 20)
+### 5. A pequena resposta é falsa (perto do segundo 20) [opcional]
 - **Fazer:** dar uma resposta convincente e errada, que abre uma pergunta maior.
 - **Porquê:** quem vê precisa de sentir que avança. Só perguntas cansa. Ao achar que já percebeu, baixa a guarda.
 - **Como:** a resposta é a história falsa da parte 0, dita por alguém que tem razões para acreditar nela, ou tirada pelo próprio público do que vê. A personagem age logo a partir dela, e isso cria a primeira reviravolta.
@@ -145,13 +178,15 @@ Exemplo dos primeiros 20 segundos (MUÑECO reescrito, nunca produzido): "El muñ
 - **Exemplos:** SANTA, "¿¡Pero cómo sabe eso!?" e "Santa lo sabe TODO". FOTO, "Toma la del PRÓXIMO año" é verdade, mas leva a pensar o pior: "¿Y en un año… Tomi ya no ESTÁ?".
 - **Verificar:** depois desta frase, o que é que o público acha que sabe? E de que tem medo agora? A pergunta nova tem de ser mais grave do que a anterior.
 
-### 6. Primeira reviravolta (22–34 s)
+### 6. Primeira reviravolta (22–34 s) [opcional; "causa e efeito" é obrigatória]
+Se existir, é uma mudança de objetivo que se percebe logo, e não um segundo twist.
 - **Fazer:** algo que se descobre muda o objetivo da personagem, e não só a informação.
 - **Exemplo:** ROSCA, a pergunta "¿quién tiene el del año PASADO?" transforma uma brincadeira num resgate.
 - **Causa e efeito:** daqui até ao fim, as cenas ligam-se por "por isso" ou "mas", nunca por "e depois". Em FOTO: "Si no hay cámara… no hay foto. Así que la agarra…".
 - **Verificar:** completar "antes queria…, agora quer…". Depois ler as cenas e pôr entre cada duas "por isso" ou "mas". Onde só couber "e depois", cortar ou reescrever.
 
-### 7. Decisão com custo (34–50 s)
+### 7. Decisão com custo (34–50 s) [opcional]
+Mesmo sem custo, o final tem de nascer do que a personagem fez.
 - **Fazer:** a personagem escolhe e paga por isso. Tudo piora até ela decidir.
 - **Porquê:** é a decisão que causa o final. Se o final chega de fora, a história não é dela.
 - **Exemplos:** ZAPATOS, deixa os sapatos e fica sem presente. CARTA, apaga a bicicleta para a amiga poder escrever. MANO, entra na caixa que se desfaz.
@@ -166,16 +201,16 @@ Exemplo dos primeiros 20 segundos (MUÑECO reescrito, nunca produzido): "El muñ
 - **Exemplo do tipo de piada:** OLVIDARA, don Ramón queima "la final que perdimos" e pergunta: "¿Cuál final?". Faz rir e ensina a regra.
 - **Verificar:** desenhar a emoção ao longo do vídeo. Contar as mudanças como diz "Mais dopamina", mais abaixo.
 
-### 8. Grande revelação (50–61 s)
+### 8. Grande revelação (50–61 s) [obrigatória]
 - **Fazer:** uma imagem e uma frase curta, a mais curta do vídeo, depois de "...". Dar 1 a 2 s de imagem para assentar antes da frase seguinte.
 - **Muda o significado de tudo desde o início** e responde à pergunta dos primeiros 3 s.
 - **Emoção:** arrepio, ternura, culpa, riso, orgulho, susto ou medo, diferente da dos últimos 5 vídeos. Sem sangue nem morte mostrada.
 - **Imagem de espanto:** um momento visual grande, que se percebe sem som. Pode ser este.
 - **Não fazer:** explicar duas vezes nem usar "No era X… era Y".
 - **Exemplo:** ZAPATOS, uns sapatos vermelhos cortados aos pedaços na mesa, da cor dos remendos de todos. Percebe-se antes de o narrador falar.
-- **Verificar:** tirar a frase. A imagem chega? Rever as 3 pistas: mudaram de sentido?
+- **Verificar:** tirar a frase. A imagem chega? Rever as pistas: mudaram de sentido?
 
-**O final dá mais do que prometeu.**
+**O final dá mais do que prometeu.** [opcional]
 - **Fazer:** a revelação entrega o que o público queria e mais alguma coisa, ou fá-lo querer algo melhor pelo caminho.
 - **Porquê:** um mau twist promete um carrinho e dá meias. Surpreende, mas quem vê sente que perdeu.
 - **Como:** escrever o que o início promete (salvar, encontrar, descobrir) e o que a história entrega. Se a personagem não recebe o que queria, o público tem de ver, antes do fim, que outra coisa vale mais.
@@ -183,7 +218,7 @@ Exemplo dos primeiros 20 segundos (MUÑECO reescrito, nunca produzido): "El muñ
 - **Exemplo:** ZAPATOS, o Tomi fica sem o presente e recebe uns sapatos vermelhos que valem mais.
 - **Verificar:** escrever o final que o público deseja aos 48 s. Se preferirmos esse ao nosso, mudar o nosso.
 
-### 9. Golpe final
+### 9. Golpe final [opcional]
 - **Fazer:** uma última consequência, curta, que nasce da decisão da personagem.
 - **Exemplo:** ZAPATOS, o presente do Tomi são uns sapatos vermelhos. SANTA, a janela já estava partida.
 - **Não fazer:** abrir uma regra ou um mistério novo.
@@ -197,54 +232,55 @@ Exemplo dos primeiros 20 segundos (MUÑECO reescrito, nunca produzido): "El muñ
 - **Exemplo:** MANO, no dia seguinte a barca chega cheia de gente ao farol da menina que vivia sozinha.
 - **Verificar:** dizer numa palavra a emoção da última imagem. Se for "pena", falta um passo.
 
-### 10. Fecho e loop
+### 10. Fecho e loop [fica como está]
 - **Ordem:** pergunta pessoal, frase de envio, ponte do loop. Os pormenores estão em "Guião", mais abaixo.
 - **Ponte:** 3 a 7 palavras que continuam para a primeira frase. Em CARTA, "Me porté MUY bien…" liga ao globo que cai como pedra.
 - **Verificar:** ler a última frase e a primeira seguidas, em voz alta. Têm de soar a uma só.
 
 ### Quando duas regras parecem chocar
+- **Qualquer regra contra os quatro pontos do topo:** ganham os quatro pontos.
 - **Pistas justas, mas um final que ninguém adivinha.** Antes da revelação ninguém deve adivinhar; depois, qualquer pessoa encontra as provas.
 - **A revelação responde à pergunta do início, mas há uma resposta aos 20 s.** A dos 20 s é a falsa. A verdadeira só chega no fim.
 - **A explicação falsa vem antes da pista, mas a resposta falsa só chega perto dos 20 s.** A ideia falsa começa com o perigo, até ao segundo 8, e já chega para explicar as primeiras pistas. Aos 20 s alguém di-la ou confirma-a.
 - **O final dá o que o público quer, mas não se adivinha.** O público pode desejar esse final; não pode é prever como chega nem o que traz a mais.
-- **Algo novo a cada 3 ou 4 s, mas uma só regra e um só mistério.** O novo é uma imagem ou um perigo sobre a mesma pergunta, nunca outro poder.
 - **Cada pista pior do que a anterior, mas sem chamar a atenção.** O que cresce é o perigo, não o destaque da pista.
 - **Esconder a pista, mas perceber-se à primeira.** O que tem de ser claro logo é a regra, o perigo e o porquê das ações. O verdadeiro sentido da pista só tem de ser claro na revelação.
 - **Emoção nova, mas clareza primeiro.** Se a emoção pedir uma explicação longa, trocar de enredo.
 - Em qualquer outro caso, ganha a clareza.
 
-## Mais dopamina: seis regras de ritmo
+## Mais dopamina: seis regras de ritmo [4 e 5 obrigatórias, as outras opcionais]
 O Bruno pediu a 2026-12-27: "quero que os videos tenham mais dopamina, pesquisa como fazer isso". Valem para os vídeos novos. Estudo e fontes, todas de 2026: https://claude.ai/artifact/9bDfyMnbdhzXY9xvawfJPA. As regras são a tradução do Claude para o nosso formato; os números de segundos também. Se chocarem com a clareza, ganha a clareza.
 
 A ideia: dopamina aqui quer dizer vontade de saber o que vem a seguir. Vem de esperar, receber e voltar a esperar, e não de mais cortes, mais luzes ou mais barulho.
 
-1. **A emoção muda de direção a cada 8 a 10 s.** Escrever ao lado de cada frase + (alívio, riso, ternura, esperança) ou − (medo, culpa, tristeza, perda). Num vídeo de 72 s, 6 a 8 mudanças de sinal, e nenhum bloco de mais de 12 s com o mesmo sinal. Na mudança, mudam juntos a indicação de emoção da voz, a música e a cara da personagem.
+1. **A emoção muda de direção, sem pressa** (opcional). Escrever ao lado de cada cena + (alívio, riso, ternura, esperança) ou − (medo, culpa, tristeza, perda). Não há número a cumprir: chegam poucas mudanças, desde que se sintam. Na mudança, mudam juntos a indicação de emoção da voz, a música e a cara da personagem.
    - Porquê: em 33 598 episódios de podcast e 3 381 palestras TED, mais altos e baixos andaram com mais interação; duas experiências confirmaram. Mudanças a mais cansam, dizem os autores.
-2. **Cada pergunta é paga depressa e abre outra.** Até 15 s depois de abrir uma pergunta pequena, dar uma resposta visível, que abre a seguinte. Só o mistério principal espera pelo fim. Isto continua depois do segundo 20.
+2. **Cada pergunta é paga depressa e abre outra** (opcional; nunca abrir perguntas só para as pagar). Até 15 s depois de abrir uma pergunta pequena, dar uma resposta visível, que abre a seguinte. Só o mistério principal espera pelo fim. Isto continua depois do segundo 20.
    - Verificar: lista "pergunta · segundo em que abre · segundo em que é paga". Uma linha sem pagamento é um buraco. A resposta falsa da parte 5 conta como pagamento.
-3. **Um "por um triz".** Uma vez, de preferência entre os 34 e os 50 s, a personagem quase consegue, e vê-se o que faltou. Não vale se for coincidência.
-4. **Três golpes fortes, o resto respira.** Só o gancho, a primeira reviravolta e a grande revelação levam tudo ao máximo (som forte, tremor, clarão). Antes da revelação, 0,4 a 0,8 s quase em silêncio. Nos outros momentos, um só destes de cada vez.
+3. **Um "por um triz"** (opcional). Uma vez, de preferência entre os 34 e os 50 s, a personagem quase consegue, e vê-se o que faltou. Não vale se for coincidência.
+4. **No máximo três golpes fortes, o resto respira.** Só o gancho, a primeira reviravolta e a grande revelação levam tudo ao máximo (som forte, tremor, clarão). Antes da revelação, 0,4 a 0,8 s quase em silêncio. Nos outros momentos, um só destes de cada vez.
    - Cortar só quando a imagem nova traz informação nova. Se não traz, mexer a câmara.
    - Porquê: em 14 492 vídeos, o estímulo médio teve mais interação do que o pouco e o muito. E o SANTA, o nosso melhor, tem um terço das mudanças bruscas e quase o dobro da variação de volume dos outros.
 5. **Cada plano percebe-se em menos de 1 s.** Uma só coisa importante, grande e perto do centro, com o fundo calmo atrás. A legenda não a tapa. A pista verdadeira continua escondida como diz a parte 4: a coisa importante é a que a história falsa destaca.
-6. **Acabar no pico.** A última imagem nova e mais feliz entra durante a frase de envio, e não antes da pergunta. A pergunta e o envio nunca ficam sobre uma imagem parada.
+6. **Acabar no pico** (opcional). A última imagem nova e mais feliz entra durante a frase de envio, e não antes da pergunta. A pergunta e o envio nunca ficam sobre uma imagem parada.
 
-**Mapa a fazer com o guião, antes da voz:** uma linha por frase, com segundo, sinal da emoção, pergunta aberta ou paga, e imagem nova. As regras 1, 2, 3 e 6 veem-se todas nesse mapa.
+**Mapa a fazer com o guião, antes da voz:** uma linha por cena, com o segundo em que começa e acaba, o sítio, o que se passa e quantas mudanças bruscas gasta. A soma tem de dar 10 a 12.
 
-**Depois do render:** `python3 ritmo.py video.mp4`, e anotar os dois números em `resultados.md` para comparar com a retenção.
+**Depois do render:** `python3 ritmo.py video.mp4`, e anotar os dois números em `resultados.md` para comparar com a retenção. Se der mais de 12 mudanças, juntar planos antes de agendar.
 
 ## Proibido como revelação principal
 Amigo disfarçado, sonho, partida ou câmara oculta, "já estava partido", coincidência pura, ou algo que o espectador não podia suspeitar.
 
 ## Método
-1. Listar as revelações dos últimos 5 vídeos e a emoção de cada uma. Depois escrever 5 enredos com outra emoção, cada um em 3 frases: começo, primeira reviravolta e grande revelação.
+1. Listar as revelações dos últimos 5 vídeos e a emoção de cada uma. Depois escrever 5 enredos com outra emoção, cada um em 3 frases: começo, o que corre mal e grande revelação.
 2. Para cada um, escrever os 3 finais que alguém adivinharia aos 22 s. Se a revelação for um deles, deitar fora ou virar outra vez. Com o guião escrito, repetir lendo só até aos 22 s e depois só até aos 48 s, como quem não sabe nada. "Afinal era bondade" conta sempre como um dos palpites, porque foi o que mais usámos. Se falhar, mudar primeiro a pista que denunciou o final, depois a revelação e, à terceira, o enredo.
 3. Dar nota de 1 a 5 a espanto, clareza, emoção e imagem. Só avança um com 5 em clareza e 4 ou mais no resto.
-4. Resumir numa frase, como quem conta a um amigo. Se for preciso explicar a regra duas vezes, simplificar.
+4. Resumir numa frase, como quem conta a um amigo. Se for preciso explicar a regra duas vezes, simplificar. Com o guião escrito, fazer o teste das duas frases do topo.
 
 ## Guião
 - Espanhol latino neutro, a começar pelo nome ou ação da personagem.
-- Cada reviravolta é a frase mais curta, depois de "...".
+- 150 a 175 palavras, com frases que respiram.
+- A reviravolta é a frase mais curta, depois de "...".
 - Nunca pedir likes nem follows.
 - **Acabar com uma pergunta pessoal**, que se responde com uma história ou uma opinião e não com uma palavra: "¿A quién le ocultaste algo así?". Curta (até 10 palavras), ligada ao que a personagem viveu, fácil de responder sem contar nada íntimo. Nunca duas opções nem "Comenta una palabra.".
 - **A pergunta também tem de servir para quem vê junto na televisão** (escolha do Bruno, 2026-12-27): deve poder fazer-se em voz alta a quem está ao lado, por exemplo "¿Quién de tu casa haría esto?". 58% do tempo de visualização do canal é na TV, com 1,5 pessoas em média. Não copiar o exemplo: ligar à história.
@@ -256,39 +292,35 @@ Amigo disfarçado, sonho, partida ou câmara oculta, "já estava partido", coinc
 Em espanhol, "Y si…" ou "Y quién…", exatamente uma palavra em MAIÚSCULAS, menos de 60 caracteres, sem hashtags nem emojis, sem revelar a reviravolta.
 
 ## Verificar antes de gravar a voz
-Esta lista só confirma. Não substitui a leitura das partes 0 a 10: em cada parte há um "Verificar" para fazer com o guião à frente.
+Esta lista só confirma. Não substitui a leitura das partes obrigatórias, com o "Verificar" de cada uma.
 
+**Calma e simplicidade**
+- [ ] O mapa das cenas soma 10 a 12 mudanças bruscas
+- [ ] Uma ideia, 1 ou 2 lugares, 2 ou 3 personagens e um só twist
+- [ ] 150 a 175 palavras, com pausas depois do que é importante
+
+**Perceber-se à primeira**
+- [ ] A história toda, com o final, cabe em duas frases simples
 - [ ] Passou o teste "tem de fazer sentido", com uma frase do guião a provar cada resposta
-- [ ] A revelação provoca uma emoção diferente das últimas 5
-- [ ] Cada personagem quer algo para si
-- [ ] A história falsa está escrita numa frase e explica todas as pistas
+- [ ] Percebe-se só pelas imagens, com uma coisa importante por plano
+- [ ] As cenas ligam-se por "por isso" ou "mas"
+- [ ] A revelação é uma imagem e uma frase curta, sem "No era X… era Y", e tem tempo para assentar
+
+**Gostar da personagem**
+- [ ] Um gesto cria apego até aos 12 s
+
+**Não denunciar o final**
+- [ ] A história falsa está escrita numa frase e explica todas as pistas, e cada uma já tem explicação quando aparece
 - [ ] Cada personagem e cada objeto em destaque tem uma tarefa na história falsa
-- [ ] Cada pista já tem uma explicação quando aparece
-- [ ] Um gesto cria apego até aos 12 s, e outro para quem está no centro da revelação
-- [ ] A revelação é uma imagem e uma frase curta, sem "No era X… era Y"
-- [ ] O final dá mais do que o início prometeu
-- [ ] A última frase foi escrita primeiro
-- [ ] Tema da época da data de publicação
-- [ ] Mistério claro até aos 3 s
-- [ ] Nenhuma frase só para a data, a hora ou a tradição nos primeiros 20 s
-- [ ] Até aos 8 s sabe-se o que se pode perder
-- [ ] Algo novo para ver a cada 3 ou 4 s, até aos 20 s
-- [ ] Perto dos 20 s, uma resposta convincente e falsa abre uma pergunta maior
-- [ ] 3 pistas, dentro de ações
 - [ ] Nenhuma pergunta, palavra gritada ou plano aproximado aponta para uma pista verdadeira
 - [ ] O final não está nos 3 palpites aos 22 s nem aos 48 s
-- [ ] Reviravolta aos 22–34 s
-- [ ] Um momento leve antes do pior
-- [ ] Decisão com custo
-- [ ] Grande revelação aos 50–61 s, com tempo para assentar
-- [ ] Golpe final e imagem de espanto
-- [ ] A última emoção sobe
-- [ ] Percebe-se só pelas imagens
-- [ ] Pergunta pessoal, sem duas opções nem "Comenta una palabra."
-- [ ] A pergunta pode fazer-se em voz alta a quem está ao lado no sofá
+- [ ] A revelação provoca uma emoção diferente das últimas 5 e não é das proibidas
+
+**Formato**
+- [ ] Tema da época da data de publicação
+- [ ] Mistério claro até aos 3 s
+- [ ] Pergunta pessoal, sem duas opções nem "Comenta una palabra.", que se pode fazer em voz alta no sofá
 - [ ] Frase de envio que diz a quem
-- [ ] Mapa feito: 6 a 8 mudanças de emoção e nenhum bloco igual com mais de 12 s
-- [ ] Cada pergunta pequena é paga em 15 s, no máximo, e abre outra
-- [ ] Um "por um triz" que não é coincidência
-- [ ] A última imagem nova entra durante a frase de envio
 - [ ] A ponte liga à primeira frase
+
+**Opcionais:** escrever quais se usaram e porque é que esta história as pedia. Se a resposta for "porque está na lista", tirar.

@@ -29,7 +29,7 @@ export function montanaSet(scene){const A={};
   for(const q of[-1.05,-.35,.35,1.05])mk(g,new T.PlaneGeometry(.1,26),'#c9d9f2',q*1.5,.012,2,{r:[-Math.PI/2,0,0],w:0,cast:false});
   for(const[x,z,a,b,c]of[[-5.6,-5.4,1.6,.5,.9],[5.3,-7.6,1.8,.6,1],[-3.6,-9,1.7,.5,.8],[3.8,-10,2,.6,1],[8.6,-4.5,1.6,.55,.9],[-13,-4,2,.7,1.1],[-3.7,-2.4,.8,.26,.5],[3.4,-1.8,.7,.22,.45]])loma(g,x,z,a,b,c);
   A.monte=monte(g,...[PICO[0],-.6,PICO[2]],17,14.4,3);monte(g,-19,-.6,-44,13,9.5,5);monte(g,18,-.6,-45,14,10.5,8);
-  const ar=sculta(g,S('arco'),0,0,-6);A.ar=ar.g;A.b27=cartel(ar.g,'CARRERA 2027',4.6,.76,0,3.45,.08,{bg:'#1f5cb8'});A.b26=cartel(ar.g,'CARRERA 2026',4.6,.76,0,3.45,.081,{bg:'#1f5cb8'});
+  const ar=sculta(g,S('arco'),0,0,-6);A.ar=ar.g;A.b27=cartel(ar.g,'CARRERA 2026',4.6,.76,0,3.45,.08,{bg:'#1f5cb8'});A.b26=cartel(ar.g,'CARRERA 2025',4.6,.76,0,3.45,.081,{bg:'#1f5cb8'});
   sculta(g,S('puesto'),4.9,0,-3.4,{r:[0,-.28,0]});cartel(g,'CHOCOLATE',1.9,.34,4.78,.5,-2.86,{bg:'#8f2230',fg:'#fff6da'}).rotation.y=-.28;
   for(const[x,z,ry,w,d]of[[-6.2,-12,.16,'#e8854a','#2a8096'],[6.6,-13,-.16,'#5b9bd1','#e2303a'],[-12.4,-11,.3,'#e4b04a','#7a48c8'],[12.6,-11,-.3,'#c65f74','#1f8a50']]){const q=sculta(g,S('cabana'),x,0,z,{r:[0,ry,0],s:1.15});q.part.muro.material=mat(w);q.part.puerta.material=mat(d);}
   for(const[x,z,s]of[[-3.7,-13,1.25],[3.4,-14.5,1.3],[-9.2,-13.5,1.4],[9.8,-14,1.5],[-15.5,-9,1.4],[16,-9,1.4],[8.2,-8.5,1.1],[-13.6,-6.4,1.2]])pino(g,x,0,z,s);

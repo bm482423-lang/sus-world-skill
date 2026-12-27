@@ -29,7 +29,7 @@ Com menos de ~14 vídeos, um padrão é uma **pista**, não uma prova. Não muda
 | 12-25 | TODOS (36 h, ainda a crescer) | 1329 | 1542 | 291 | 23,9 s | 11,1 s | 24,2% |
 | 12-26 | NIEVE (11 h, ainda a crescer; o Bruno achou-o confuso) | – | 339 | 125 | 17,1 s | 10,7 s | 29,4% |
 | 12-27 | OLVIDARA (primeiro com o teste "tem de fazer sentido") | – | | | | | |
-| 12-28 | MALETA | – | | | | | |
+| 12-28 | MONTAÑA (a montanha responde um ano tarde; primeiro com todas as regras da história e com a voz do Roberto fixa, 72,4 s) | – | | | | | |
 | 12-29 | UVA | – | | | | | |
 | 12-30 | FOTO (62 s; primeiro a sair com o começo e o final novos: comparar os segundos 4 a 12, os comentários e os envios) | – | | | | | |
 | 12-31 | LLAMA (final cómico, ecrã dividido) | – | | | | | |
@@ -40,7 +40,7 @@ Com menos de ~14 vídeos, um padrão é uma **pista**, não uma prova. Não muda
 | 01-05 | ROSCA (quem esconde o bonequinho desaparece; a Lu invisível há um ano) | – | | | | | |
 | 01-06 | MANO (sai uma mão do presente; o presente era ele) | – | | | | | |
 | 01-08 | PARAGUAS (tapa a quem mais precisa; primeiro com pergunta pessoal, frase de envio, 72,8 s, chuva e passagens) | – | | | | | |
-| 01-09 | MONTAÑA (a montanha responde um ano tarde; primeiro com todas as regras da história e com a voz do Roberto fixa, 72,4 s) | – | | | | | |
+| 01-09 | MALETA | – | | | | | |
 
 ## Pistas até agora
 - **SANTA:** o vídeo mais visto do canal no YouTube (6480 views, 115 gostos; o melhor antes era a PIZZA, com 4359), mais de 3 vezes o melhor TikTok anterior e o maior tempo médio. No Instagram tem também o maior tempo médio até agora (32,2 s, contra 30,6 s da Ruleta), mas ainda só com 171 views. Mudaram várias coisas ao mesmo tempo (época, personagem conhecida, título no primeiro frame, alguém que sabe o teu segredo), por isso não se sabe qual contou.

@@ -56,12 +56,14 @@ Duração: cerca de 72 s. Os 10 s a mais em relação aos vídeos antigos são p
 | Segundos | O que acontece | Parte |
 |---|---|---|
 | 0–5 | Imagem impossível e segunda pergunta | 1 |
-| 5–8 | O que se pode perder, sem parar para a data | 2 |
-| 8–22 | Duas pistas, a segunda pior do que a primeira; perto dos 20, uma resposta pequena que abre uma pergunta maior | 3, 4 e 5 |
+| 5–8 | O que se pode perder, sem parar para a data; o gesto que cria apego chega até aos 12 | 2 e 3 |
+| 8–22 | Duas pistas, a segunda pior do que a primeira; perto dos 20, uma resposta convincente e falsa que abre uma pergunta maior | 3, 4 e 5 |
 | 22–34 | Primeira reviravolta, que muda o objetivo | 6 |
-| 34–50 | Decisão com custo; tudo piora | 7 |
+| 34–50 | Um momento leve, depois tudo piora; decisão com custo | 7 |
 | 50–61 | Grande revelação, que muda o significado de tudo desde o início | 8 |
-| 61–72 | Golpe final, pergunta pessoal, frase de envio e ponte do loop | 9 e 10 |
+| 61–72 | Golpe final com uma emoção que sobe, pergunta pessoal, frase de envio e ponte do loop | 9 e 10 |
+
+**Sete regras de plot twist, escolhidas pelo Bruno a 2026-12-27 ("As sete"), para os vídeos novos.** Vêm do estudo [Como funcionam as histórias com plot twist](https://claude.ai/artifact/7BegwRYJhG7A8C4FaAXjyF), onde estão as fontes: história falsa (parte 0), apego com um gesto (partes 2 e 3), não apontar para a pista (parte 4), resposta falsa aos 20 s (parte 5), momento leve antes do pior (parte 7), acabar a subir (parte 9) e adivinhar também aos 48 s (Método). A ideia que as une: um bom twist não esconde a verdade, dá ao público uma história falsa tão convincente que ninguém procura outra. Quase tudo foi estudado em filmes, livros, contos e anúncios: ver nos nossos números se resulta.
 
 As quatro regras dos primeiros 20 segundos (partes 2, 3 e 5) foram escolhidas pelo Bruno a 2026-12-27, para os vídeos novos. Substituem a decisão de 2026-12-26 de não mexer nos inícios. O gancho dos primeiros 3 segundos fica como está; os lugares e o número de personagens ficam livres, até ao máximo de 3 com nome.
 
@@ -72,6 +74,13 @@ As quatro regras dos primeiros 20 segundos (partes 2, 3 e 5) foram escolhidas pe
 - **O que cada um quer.** Escrever para cada personagem "quer X, mas Y". O que quer para si tem de chocar com o que o Tomi quer. Se alguém só existe para ajudar, explicar ou ensinar, dar-lhe um desejo ou tirá-lo.
 - **A última frase primeiro.** Decidir o fim e a ponte do loop e só depois construir o meio até lá.
 - **Alguém a quem enviar.** Dizer numa frase que pessoa da vida de quem vê é que a história faz lembrar.
+
+**A história falsa.** É a base de tudo o que vem a seguir.
+- **Fazer:** escrever numa frase o que o público vai acreditar até à revelação, por exemplo "o boneco foge porque tem medo de arder".
+- **Porquê:** quem já tem uma explicação deixa de procurar outra. Num truque de cartas, 87,5% descobriram o segredo; quando o mágico sugeriu primeiro uma explicação errada, só 60%.
+- **Como:** começar pela revelação e listar as pistas que ela deixa. Depois procurar uma segunda explicação, simples e provável, que sirva para todas. A história falsa também tem de ter perigo, senão ninguém a segue.
+- **Não fazer:** uma história falsa que só o narrador defende. As imagens também a apoiam. As personagens podem enganar-se, mas o narrador nunca mente.
+- **Verificar:** pôr cada pista ao lado da frase falsa. Se alguma não couber, mudar a pista ou a frase.
 
 ### 1. Gancho (0–5 s)
 - **Fazer:** a coisa impossível está no ecrã antes de 0,5 s, a primeira frase di-la e aos 3 s já há uma segunda pergunta aberta. Começar pelo nome ou pela ação da personagem.
@@ -94,21 +103,36 @@ As quatro regras dos primeiros 20 segundos (partes 2, 3 e 5) foram escolhidas pe
 - **A regra fantástica** vê-se a acontecer até ao segundo 15 e pode ser dita até ao 25. Mostrar primeiro, dizer depois ou ao mesmo tempo. Um bom modo é prová-la com uma piada: em CARTA, don Ramón escreve "Tengo mucho PELO" e o globo cai.
 - **Verificar:** escrever ao lado do guião, dos 0 aos 20 s, a imagem nova de cada 3 ou 4 s. Uma linha vazia ou repetida é um buraco.
 
-Exemplo (início do MUÑECO reescrito, nunca produzido): "El muñeco de Año Viejo abre los ojos… ¡y sale CORRIENDO! ¿Y por qué se tapa la PANZA? ¡El pueblo lo quiere QUEMAR! Se mete en un puesto… ¡y se roba la LECHE! ¿Para qué quiere LECHE un muñeco de paja? Cruza la fuente… y se moja todo. Menos la panza. Tomi lo rellenó esa mañana. Ahí solo había PAJA. Y ahora… algo se MUEVE."
+**Criar apego com um gesto, até ao segundo 12.**
+- **Fazer:** a personagem principal faz ou sofre algo que nos põe do lado dela. Antes da revelação, a pessoa que está no centro dela também tem o seu momento.
+- **Porquê:** sem apego não há medo por ninguém, e a revelação surpreende mas não comove.
+- **Como:** escolher uma só alavanca. Injustiça (outro leva a culpa), perigo (vê-se o que vai perder), bondade (divide a merenda), humor (uma mentira mal contada), defeito humano (tem vergonha e foge) ou desejo simples (está na fila por uma bicicleta). O gesto acontece dentro da ação que já está em curso, sem parar a história.
+- **Não fazer:** dizer "era muito bom amigo" em vez de o mostrar, nem dar tanto destaque à segunda pessoa que ela se torne suspeita. O gesto dela tem de servir a história falsa.
+- **Exemplo:** SANTA, o Nacho fica parado com a bola na mão e leva a culpa. Gostamos dele e pensamos que o seu papel acabou ali.
+- **Verificar:** dizer porque é que gostamos de cada um dos dois, apontando para uma imagem.
+
+Exemplo dos primeiros 20 segundos (MUÑECO reescrito, nunca produzido): "El muñeco de Año Viejo abre los ojos… ¡y sale CORRIENDO! ¡El pueblo lo quiere QUEMAR! Tomi lo hizo con sus propias manos… y ahora corre detrás de él. El muñeco se mete en un puesto… ¡y se roba la leche! Nacho grita: '¡Es para no ARDER!' Se mete en la fuente… y Nacho: '¡Le tiene MIEDO al fuego!' Pero ya viene todo el pueblo… con ANTORCHAS." A verdade é um gatinho escondido na palha. O boneco corre encolhido e a barriga fica seca, mas isso só se vê na imagem. O medo do fogo explica o leite, a fonte e a fuga. Quem se engana é o Nacho, não o narrador, e "leche" não vai em MAIÚSCULAS.
 
 ### 4. Pistas justas
 - **Fazer:** pelo menos 3 antes da revelação. Cada uma parece ter outra explicação quando aparece.
 - **Porquê:** sem pistas, o final parece batota. Com elas, quem vê sente que podia ter percebido.
 - **Como:** escrever primeiro a revelação e depois perguntar que sinais ela deixaria no mundo. Ligar cada pista a algo que a personagem faz, veste ou diz.
 - **Na revelação,** voltam em flashes de até 1 s.
+- **Nunca apontar para a pista.** Ela aparece uma vez, dentro de uma ação que interessa por outra razão. O que se destaca é lembrado: se o narrador pergunta por uma coisa, o público percebe que ela é importante.
+- **Três maneiras seguras de a esconder à vista:** vê-se na imagem enquanto a voz fala de outra coisa da mesma cena; uma personagem dá-lhe logo uma explicação errada; ou vem no meio de outras coisas, ao lado de uma mais vistosa.
+- **Não fazer:** perguntar por ela, pô-la em MAIÚSCULAS na legenda, aproximar a câmara, repeti-la antes da revelação ou dar-lhe um som próprio. Vale também para o título e para a capa.
+- **Contraexemplos nossos:** MUÑECO, "¿Y por qué se tapa la PANZA?" e "Menos la panza". OLVIDARA, "¿Suerte de qué?" e "una maleta… que no es de nadie".
 - **Exemplo:** ESPEJO, os letreiros, o relógio e a camisola estavam ao contrário desde o início.
-- **Verificar:** para cada pista, escrever as duas explicações: a que parece e a verdadeira. Se só houver uma, não é pista: ou denuncia o final ou não serve.
+- **Verificar:** para cada pista, escrever as duas explicações: a que parece e a verdadeira. Se só houver uma, não é pista: ou denuncia o final ou não serve. Depois sublinhar no guião todas as perguntas e palavras gritadas: nenhuma pode ser sobre uma pista verdadeira. E confirmar nos stills que a pista se vê bem, para não parecer batota depois.
 
-### 5. A pequena resposta (perto do segundo 20)
-- **Fazer:** responder a uma parte da pergunta e, com isso, abrir uma maior.
-- **Porquê:** quem vê precisa de sentir que avança. Só perguntas cansa; resposta completa dá licença para sair.
-- **Exemplo:** FOTO, "Toma la del PRÓXIMO año" explica porque é que ele não aparece e assusta mais: "¿Y en un año… Tomi ya no ESTÁ?".
-- **Verificar:** escrever a pergunta antes e a pergunta depois do segundo 20. A segunda tem de ser mais grave.
+### 5. A pequena resposta é falsa (perto do segundo 20)
+- **Fazer:** dar uma resposta convincente e errada, que abre uma pergunta maior.
+- **Porquê:** quem vê precisa de sentir que avança. Só perguntas cansa. Ao achar que já percebeu, baixa a guarda.
+- **Como:** a resposta é a história falsa da parte 0, dita por alguém que tem razões para acreditar nela, ou tirada pelo próprio público do que vê. A personagem age logo a partir dela, e isso cria a primeira reviravolta.
+- **O narrador não mente.** Pode dizer uma coisa verdadeira que leva a uma conclusão errada, ou fazer a pergunta que o Tomi faria.
+- **Não fazer:** uma resposta tão completa que a história parece acabada, ou tão fraca que ninguém acredita.
+- **Exemplos:** SANTA, "¿¡Pero cómo sabe eso!?" e "Santa lo sabe TODO". FOTO, "Toma la del PRÓXIMO año" é verdade, mas leva a pensar o pior: "¿Y en un año… Tomi ya no ESTÁ?".
+- **Verificar:** depois desta frase, o que é que o público acha que sabe? E de que tem medo agora? A pergunta nova tem de ser mais grave do que a anterior.
 
 ### 6. Primeira reviravolta (22–34 s)
 - **Fazer:** algo que se descobre muda o objetivo da personagem, e não só a informação.
@@ -122,6 +146,14 @@ Exemplo (início do MUÑECO reescrito, nunca produzido): "El muñeco de Año Vie
 - **Exemplos:** ZAPATOS, deixa os sapatos e fica sem presente. CARTA, apaga a bicicleta para a amiga poder escrever. MANO, entra na caixa que se desfaz.
 - **Não fazer:** uma escolha em que não se perde nada, ou alguém que aparece e resolve.
 - **Verificar:** dizer o que ganha e o que perde. Se só ganha, não há decisão.
+
+**Um momento leve antes do pior.**
+- **Fazer:** uma piada, uma vitória pequena ou um carinho, 1 a 3 segundos, antes da decisão difícil.
+- **Porquê:** a queda sente-se mais quando vem de cima. Num estudo com anúncios, a surpresa captou a atenção e a alegria segurou-a; vários momentos curtos funcionaram melhor do que um longo.
+- **Como:** usar a própria regra fantástica para fazer rir, ou deixar a personagem acreditar por um instante que resolveu tudo.
+- **Não fazer:** uma piada que não tem que ver com a história ou que quebra o perigo.
+- **Exemplo do tipo de piada:** OLVIDARA, don Ramón queima "la final que perdimos" e pergunta: "¿Cuál final?". Faz rir e ensina a regra.
+- **Verificar:** desenhar a emoção ao longo do vídeo. Tem de subir e descer pelo menos duas vezes.
 
 ### 8. Grande revelação (50–61 s)
 - **Fazer:** uma imagem e uma frase curta, a mais curta do vídeo, depois de "...". Dar 1 a 2 s de imagem para assentar antes da frase seguinte.
@@ -138,6 +170,14 @@ Exemplo (início do MUÑECO reescrito, nunca produzido): "El muñeco de Año Vie
 - **Não fazer:** abrir uma regra ou um mistério novo.
 - **Verificar:** se for cortado, o final perde força? Se não perder, cortar.
 
+**Acabar a subir.**
+- **Fazer:** a revelação pode ser triste, mas a última emoção é reencontro, espanto, orgulho ou riso.
+- **Porquê:** em quase 7 mil artigos de jornal, os que causavam espanto foram mais partilhados e os tristes menos. Uma aproximação súbita entre pessoas, como um reencontro, é das coisas que mais comovem.
+- **Como:** a decisão da personagem repara alguma coisa. Se alguém estava sozinho, deixa de estar.
+- **Não fazer:** um final feliz que cai do céu, ou apagar o custo da decisão. O que se perdeu continua perdido.
+- **Exemplo:** MANO, no dia seguinte a barca chega cheia de gente ao farol da menina que vivia sozinha.
+- **Verificar:** dizer numa palavra a emoção da última imagem. Se for "pena", falta um passo.
+
 ### 10. Fecho e loop
 - **Ordem:** pergunta pessoal, frase de envio, ponte do loop. Os pormenores estão em "Guião", mais abaixo.
 - **Ponte:** 3 a 7 palavras que continuam para a primeira frase. Em CARTA, "Me porté MUY bien…" liga ao globo que cai como pedra.
@@ -145,8 +185,10 @@ Exemplo (início do MUÑECO reescrito, nunca produzido): "El muñeco de Año Vie
 
 ### Quando duas regras parecem chocar
 - **Pistas justas, mas um final que ninguém adivinha.** Antes da revelação ninguém deve adivinhar; depois, qualquer pessoa encontra as provas.
-- **A revelação responde à pergunta do início, mas há uma resposta aos 20 s.** A dos 20 s é só uma parte. A completa fica para o fim.
+- **A revelação responde à pergunta do início, mas há uma resposta aos 20 s.** A dos 20 s é a falsa. A verdadeira só chega no fim.
 - **Algo novo a cada 3 ou 4 s, mas uma só regra e um só mistério.** O novo é uma imagem ou um perigo sobre a mesma pergunta, nunca outro poder.
+- **Cada pista pior do que a anterior, mas sem chamar a atenção.** O que cresce é o perigo, não o destaque da pista.
+- **Esconder a pista, mas perceber-se à primeira.** O que tem de ser claro logo é a regra, o perigo e o porquê das ações. O verdadeiro sentido da pista só tem de ser claro na revelação.
 - **Emoção nova, mas clareza primeiro.** Se a emoção pedir uma explicação longa, trocar de enredo.
 - Em qualquer outro caso, ganha a clareza.
 
@@ -155,7 +197,7 @@ Amigo disfarçado, sonho, partida ou câmara oculta, "já estava partido", coinc
 
 ## Método
 1. Listar as revelações dos últimos 5 vídeos e a emoção de cada uma. Depois escrever 5 enredos com outra emoção, cada um em 3 frases: começo, primeira reviravolta e grande revelação.
-2. Para cada um, escrever os 3 finais que alguém adivinharia aos 22 s. Se a revelação for um deles, deitar fora ou virar outra vez.
+2. Para cada um, escrever os 3 finais que alguém adivinharia aos 22 s. Se a revelação for um deles, deitar fora ou virar outra vez. Com o guião escrito, repetir lendo só até aos 22 s e depois só até aos 48 s, como quem não sabe nada. "Afinal era bondade" conta sempre como um dos palpites, porque foi o que mais usámos. Se falhar, mudar primeiro a pista que denunciou o final, depois a revelação e, à terceira, o enredo.
 3. Dar nota de 1 a 5 a espanto, clareza, emoção e imagem. Só avança um com 5 em clareza e 4 ou mais no resto.
 4. Resumir numa frase, como quem conta a um amigo. Se for preciso explicar a regra duas vezes, simplificar.
 
@@ -178,6 +220,8 @@ Esta lista só confirma. Não substitui a leitura das partes 0 a 10: em cada par
 - [ ] Passou o teste "tem de fazer sentido", com uma frase do guião a provar cada resposta
 - [ ] A revelação provoca uma emoção diferente das últimas 5
 - [ ] Cada personagem quer algo para si
+- [ ] A história falsa está escrita numa frase e explica todas as pistas
+- [ ] Um gesto cria apego até aos 12 s, e outro para quem está no centro da revelação
 - [ ] A revelação é uma imagem e uma frase curta, sem "No era X… era Y"
 - [ ] A última frase foi escrita primeiro
 - [ ] Tema da época da data de publicação
@@ -185,12 +229,16 @@ Esta lista só confirma. Não substitui a leitura das partes 0 a 10: em cada par
 - [ ] Nenhuma frase só para a data, a hora ou a tradição nos primeiros 20 s
 - [ ] Até aos 8 s sabe-se o que se pode perder
 - [ ] Algo novo para ver a cada 3 ou 4 s, até aos 20 s
-- [ ] Perto dos 20 s, uma resposta pequena abre uma pergunta maior
-- [ ] 3 pistas
+- [ ] Perto dos 20 s, uma resposta convincente e falsa abre uma pergunta maior
+- [ ] 3 pistas, dentro de ações
+- [ ] Nenhuma pergunta, palavra gritada ou plano aproximado aponta para uma pista verdadeira
+- [ ] O final não está nos 3 palpites aos 22 s nem aos 48 s
 - [ ] Reviravolta aos 22–34 s
+- [ ] Um momento leve antes do pior
 - [ ] Decisão com custo
 - [ ] Grande revelação aos 50–61 s, com tempo para assentar
 - [ ] Golpe final e imagem de espanto
+- [ ] A última emoção sobe
 - [ ] Percebe-se só pelas imagens
 - [ ] Pergunta pessoal, sem duas opções nem "Comenta una palabra."
 - [ ] A pergunta pode fazer-se em voz alta a quem está ao lado no sofá

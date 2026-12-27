@@ -143,7 +143,7 @@ Os exemplos vêm do SANTA (publicado), de outros vídeos nossos e da SOPA, a his
 
 ## R11. 150 a 175 palavras, com pausas, sem acelerar (obrigatória)
 
-- **Fazer:** contar as palavras do guião todo, com a frase de envio e a ponte. Vídeo de 70 a 75 s. Deixar 1 a 2 s sem voz depois do gancho, antes e depois da revelação, e onde a imagem conta sozinha.
+- **Fazer:** contar as palavras do guião todo, com a ponte. Vídeo de 70 a 75 s. Deixar 1 a 2 s sem voz depois do gancho, antes e depois da revelação, e onde a imagem conta sozinha.
 - **Não fazer:** acelerar a voz para caber (`SP` maior do que 1). Narrar o que já se está a ver.
 - **Certo:** "Esa noche… pasos." e fica-se a olhar para a rua vazia.
 - **Errado:** "Esa noche se escuchan los pasos del monstruo, que viene caminando por la calle hacia las casas."
@@ -158,14 +158,13 @@ Cada linha é sim ou não.
 | O quê | Exatamente | Certo | Errado |
 |---|---|---|---|
 | Gancho | O estranho está no ecrã antes de 0,5 s. A primeira frase di-lo. Aos 3 s há uma pergunta aberta | "En este pueblo todos dejan SOPA en la puerta…" | "Hola, hoy les cuento la historia de…" |
-| Sem pergunta no fim | Nenhuma pergunta a quem vê, nem na voz, nem no ecrã, nem no texto da publicação (Bruno, 2026-12-27) | Da última cena passa-se logo à frase de envio | "¿Quién de tu casa cocina peor que don Ramón?" ou "¿ENTRAR o HUIR?" |
-| Frase de envio | Logo a seguir à última cena. Até 8 palavras. Diz a quem. Diferente em cada vídeo | "Mándaselo al que siempre pide más sal." | "Comparte con tus amigos." |
+| Nada dirigido a quem vê no fim | Nem pergunta, nem frase a pedir para mandar o vídeo a alguém. Nem na voz, nem no ecrã, nem no texto da publicação (Bruno, 2026-12-27) | Da última cena passa-se logo à ponte do loop | "¿Quién de tu casa cocina peor que don Ramón?" ou "Mándaselo al que siempre pide más sal." |
 | Ponte do loop | 3 a 7 palavras finais que ligam à primeira frase | "Y esta noche, no lo olvides…" | "Fin." |
 | Título | "Y si…" ou "Y quién…", uma palavra em MAIÚSCULAS, menos de 60 caracteres, sem emojis nem hashtags, sem denunciar o final | "Y si un monstruo probara tu SOPA" | "El monstruo que solo quería SAL 😱" |
 | Estilo | Alterna com o último vídeo feito: A, uma pessoa estranha; B, um lugar estranho | O último foi A, este é B | Dois A seguidos |
 | Época | O tema serve para a data em que sai | Reis a 5 de janeiro | Natal a 10 de janeiro |
 | Limites | Sem sangue, violência gráfica nem morte mostrada. Sem pessoas reais ou famosas | Uma sombra atrás da porta | Uma arma usada contra alguém |
-| Pedidos | Nunca pedir likes nem follows | | "Dale like" |
+| Pedidos | Nunca pedir likes, follows nem partilhas | | "Dale like" |
 | Voz | Sempre Roberto, `kv8mm0O10LmmJ1KUHP4L`, `eleven_v4`, uma só take | | Outra voz porque está mais à mão |
 | Som | A voz ouve-se por cima de tudo: `voicecheck` com OK nas três linhas. −14 LUFS | | Baixar os limites do teste |
 | Imagem | Frame 0 é a capa e é igual ao último. Personagens em 2D. Plano principal em Sculta. Ninguém atravessa nada | | Capa só no fim |
@@ -218,7 +217,7 @@ Usar **só quando a história pede**, no máximo duas ou três por vídeo. Antes
 
 ## T9. Acabar a subir
 - **Quando:** a revelação é triste ou assustadora.
-- **Como:** a última imagem nova é de reencontro, espanto, riso ou orgulho. Entra durante a frase de envio, para o vídeo não ficar parado.
+- **Como:** a última imagem nova é de reencontro, espanto, riso ou orgulho. Fica no ecrã até à ponte, para o vídeo não ficar parado.
 - **Quando não:** o arrepio é o melhor final. Um final assustador é permitido; só pena, não.
 
 ---

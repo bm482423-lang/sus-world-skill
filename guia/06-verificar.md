@@ -52,8 +52,8 @@ Três momentos: antes da voz, antes do render e com o mp4 pronto. Cada um é mai
 ### 5. Formato
 
 - [ ] O estilo (A ou B) é diferente do último vídeo feito (R12)
-- [ ] Gancho, envio, ponte, título, época e limites: tudo "sim" na tabela da R12
-- [ ] Depois da última cena não há nenhuma pergunta a quem vê (R12)
+- [ ] Gancho, ponte, título, época e limites: tudo "sim" na tabela da R12
+- [ ] Depois da última cena não há nenhuma pergunta a quem vê nem pedido para mandar o vídeo (R12)
 
 **Opcionais usadas:** escrever quais e porquê. Se a razão for "está no guia", tirar.
 

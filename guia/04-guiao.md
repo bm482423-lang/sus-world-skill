@@ -4,7 +4,7 @@ Só se começa com a folha do enredo preenchida e as duas frases a passar. Escre
 
 ## O tamanho
 
-**150 a 175 palavras**, com envio e ponte, em 70 a 75 s. Conta-se com `wc -w guiao.txt`, tirando antes as indicações entre parênteses retos.
+**150 a 175 palavras**, com a ponte, em 70 a 75 s. Conta-se com `wc -w guiao.txt`, tirando antes as indicações entre parênteses retos.
 
 Como se reparte, mais ou menos:
 
@@ -15,8 +15,8 @@ Como se reparte, mais ou menos:
 | Corre mal | 30 a 40 |
 | Aproxima-se | 35 a 45 |
 | Revelação | 3 a 10 |
-| O que muda | 25 a 40 |
-| Envio e ponte | 10 a 15 |
+| O que muda | 30 a 45 |
+| Ponte | 3 a 7 |
 
 A 3 palavras por segundo, 170 palavras são uns 57 segundos de voz. Os outros 14 são silêncio, e **o silêncio faz parte do guião**. Marca-se logo ao escrever, com `(1 s)`.
 
@@ -58,20 +58,16 @@ A voz lê-as e não as diz. Põem-se em inglês antes da frase, como no SANTA: `
 
 ## O final do guião
 
-### Sem pergunta a quem vê
+### Nada dirigido a quem vê
 
-O Bruno pediu a 2026-12-27 para tirar a pergunta do final. Vale para os vídeos feitos a partir daí; os que já estavam feitos ficam como estão.
+O Bruno pediu a 2026-12-27 para tirar do final a pergunta e a frase de mandar o vídeo a alguém. Vale para os vídeos feitos a partir daí; os que já estavam feitos ficam como estão.
 
-- **Fazer:** acabar a história e passar logo à frase de envio e à ponte. Os segundos que sobram vão para o que muda depois da revelação, ou para silêncio.
-- **Não fazer:** perguntar alguma coisa ao público, na voz, no ecrã ou no texto da publicação. Nem pessoal, nem de duas opções, nem "Comenta una palabra".
-- **Certo:** "Y la de don Ramón: 'Usted… ya NO cocine.' Mándaselo al que siempre pide más sal."
+- **Fazer:** acabar a história e passar logo à ponte. Os segundos que sobram vão para o que muda depois da revelação, ou para silêncio.
+- **Não fazer:** perguntar ou pedir alguma coisa ao público, na voz, no ecrã ou no texto da publicação. Nem pergunta pessoal, nem duas opções, nem "Comenta una palabra", nem "Mándaselo a…", nem "Comparte".
+- **Certo:** "Y la de don Ramón: 'Usted… ya NO cocine.' Y esta noche, no lo olvides…"
 - **Errado:** "¿Quién de tu casa cocina peor que don Ramón? Mándaselo al que siempre pide más sal."
 - **Continua a poder haver perguntas dentro da história:** a que o gancho abre, ou a de uma personagem.
-- **Passa se:** depois da última cena não há nenhum "¿".
-
-### Frase de envio
-
-"Mándaselo a…" e a pessoa certa para esta história, em 8 palavras no máximo. Nova em cada vídeo. Descreve uma pessoa que toda a gente tem: "al que siempre pide más sal", "a quien te espera despierto".
+- **Passa se:** entre a última cena e a primeira frase só há a ponte.
 
 ### Ponte do loop
 
@@ -97,7 +93,7 @@ Se a primeira frase começa por "En este pueblo…", a ponte tem de aguentar iss
 | Y si hubiera un pueblo MISTERIOSO | Não: não diz o quê |
 | Y quién TOCA tu puerta cada NOCHE | Não: duas palavras em maiúsculas |
 
-O texto da publicação é o título e a frase de envio.
+O texto da publicação é só o título.
 
 ## Rever, por esta ordem
 

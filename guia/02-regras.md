@@ -57,6 +57,7 @@ Os exemplos vêm do SANTA (publicado), de outros vídeos nossos e da SOPA, a his
 - **Passa se:** a frase tem cerca de 12 palavras ou menos, há uma imagem dela até aos 15 s, e o final usa a mesma regra sem lhe acrescentar nada.
 - **Falha se:** é preciso um "também", um "exceto" ou um "mas só quando".
 - **Como se arranja:** escolher o efeito que o final precisa e apagar os outros.
+- **No estilo A,** a regra é o gesto da pessoa: "Este hombre mide a Tomi todas las mañanas."
 - **Se a história não tiver nada de fantástico,** a regra é a situação estranha: "o Santa sabe o segredo do Tomi".
 
 ## R4. Tudo tem uma razão (obrigatória)
@@ -110,11 +111,11 @@ Os exemplos vêm do SANTA (publicado), de outros vídeos nossos e da SOPA, a his
   1. Ler o guião só até aos **22 s** e escrever os 3 finais mais prováveis.
   2. Ler só até aos **48 s** e escrever outra vez 3.
   3. Comparar a emoção com a das nossas **últimas 5** revelações.
-  4. Procurar a ideia no YouTube, em inglês e em espanhol, e ver se o nosso twist já existe.
+  4. [Procurar cópias](01-que-historia.md#procurar-cópias-antes-de-escrever) no YouTube, em inglês e em espanhol, **da premissa** e do twist.
 - **Não fazer:** usar uma das [revelações proibidas](03-como-se-conta.md#revelações-proibidas). Contar com "ninguém vai pensar nisso".
-- **Certo (SOPA):** a ideia de deixar sopa à porta já existe, com um final triste. A nossa razão, um monstro que só é esquisito com a comida, não apareceu na pesquisa de 2026-12-27.
+- **Certo (MIDE):** toda a gente aposta num caixão. A fita que rouba altura não está nos palpites.
 - **Errado:** "o gigante acorda". É o primeiro palpite de toda a gente.
-- **Passa se:** o nosso final não está em nenhum dos 6 palpites, a emoção é diferente das últimas 5, e a pesquisa não mostra um vídeo com a mesma razão.
+- **Passa se:** o nosso final não está em nenhum dos 6 palpites, a emoção é diferente das últimas 5, há no máximo 2 vídeos com a mesma premissa e nenhum com a mesma razão, e a premissa não é um dos [moldes recusados](01-que-historia.md#moldes-que-o-bruno-recusou).
 - **Falha se:** está num dos palpites, mesmo por outras palavras. "Afinal era bondade" conta **sempre** como um dos palpites.
 - **Como se arranja:** primeiro mudar a pista que denunciou; depois a razão verdadeira; à terceira, trocar de ideia.
 
@@ -161,6 +162,7 @@ Cada linha é sim ou não.
 | Frase de envio | Logo a seguir. Até 8 palavras. Diz a quem. Diferente em cada vídeo | "Mándaselo al que siempre pide más sal." | "Comparte con tus amigos." |
 | Ponte do loop | 3 a 7 palavras finais que ligam à primeira frase | "Y esta noche, no lo olvides…" | "Fin." |
 | Título | "Y si…" ou "Y quién…", uma palavra em MAIÚSCULAS, menos de 60 caracteres, sem emojis nem hashtags, sem denunciar o final | "Y si un monstruo probara tu SOPA" | "El monstruo que solo quería SAL 😱" |
+| Estilo | Alterna com o último vídeo feito: A, uma pessoa estranha; B, um lugar estranho | O último foi A, este é B | Dois A seguidos |
 | Época | O tema serve para a data em que sai | Reis a 5 de janeiro | Natal a 10 de janeiro |
 | Limites | Sem sangue, violência gráfica nem morte mostrada. Sem pessoas reais ou famosas | Uma sombra atrás da porta | Uma arma usada contra alguém |
 | Pedidos | Nunca pedir likes nem follows | | "Dale like" |

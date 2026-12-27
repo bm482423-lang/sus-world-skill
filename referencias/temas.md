@@ -1,7 +1,7 @@
 # Temas
 
-## Tipo de história preferido
-Estranha e meio assustadora (Bruno, 2026-12-27): um lugar com uma regra que toda a gente cumpre, e o twist é a razão da regra. Como se escolhe, exemplos do Bruno e cuidados com a moda: [guia 01](../guia/01-que-historia.md). Ideias por usar: [guia 07](../guia/07-exemplos.md#4-ideias-por-usar).
+## Estilo: alternar A e B
+Pedido do Bruno, 2026-12-27. **A**, uma pessoa que faz uma coisa estranha; **B**, um lugar onde acontece uma coisa estranha. Os dois assustam, sem sangue. O vídeo novo tem o estilo contrário ao da primeira linha da tabela. Como se faz e que moldes estão recusados: [guia 01](../guia/01-que-historia.md). Ideias por usar: [guia 07](../guia/07-exemplos.md#4-ideias-por-usar).
 
 ## Rotação
 - Pelo menos 2 em cada 3 vídeos fora de casa, com amigos ou pessoas da cidade. Casa ou família nunca duas vezes seguidas.
@@ -12,11 +12,13 @@ Estranha e meio assustadora (Bruno, 2026-12-27): um lugar com uma regra que toda
 ## Épocas (público latino)
 1–26 dez Natal · 27 dez–1 jan passagem de ano · 2–6 jan Reis · perto de 14 fev São Valentim · Carnaval · Páscoa · Dia da Mãe e do Pai · verão e férias · regresso às aulas · 24 out–2 nov Halloween e Dia de Mortos. Fora disto, a estação do ano ou um tema normal.
 
-## Já feitos (mais recente primeiro)
-| Data | Vídeo | [categoria · mecanismo · sítio] | Voz | Pergunta e frase de envio |
+## Já feitos (o último feito primeiro)
+A linha nova entra sempre no topo, com o estilo a negrito.
+
+| Data | Vídeo | [estilo · categoria · mecanismo · sítio] | Voz | Pergunta e frase de envio |
 |---|---|---|---|---|
-| sai a 2027-01-10 | Y quién te MIDE cada mañana | estranho, homem alto que mede · não media para um caixão: a fita rouba altura ao Tomi e dá-a ao homem; o Tomi mede-o a ele e recupera-a · rua com nevoeiro e oficina de alfaiate à noite | Roberto - Natural, Deep (`kv8mm0O10LmmJ1KUHP4L`) | ¿Quién de tu casa ya es más alto que tú? · Mándaselo al más bajito de tu grupo. |
-| sai a 2026-12-27 (16:00) | Y si un monstruo probara tu SOPA | aldeia/monstro · não vinha comer o Tomi, vinha trazer o sal que faltava à sopa · rua à noite com neve e cozinha | Roberto - Natural, Deep (`kv8mm0O10LmmJ1KUHP4L`) | ¿Quién de tu casa cocina peor que don Ramón? · Mándaselo al que siempre pide más sal. |
+| sai a 2027-01-10 | Y quién te MIDE cada mañana | **A** · estranho, homem alto que mede · não media para um caixão: a fita rouba altura ao Tomi e dá-a ao homem; o Tomi mede-o a ele e recupera-a · rua com nevoeiro e oficina de alfaiate à noite | Roberto - Natural, Deep (`kv8mm0O10LmmJ1KUHP4L`) | ¿Quién de tu casa ya es más alto que tú? · Mándaselo al más bajito de tu grupo. |
+| sai a 2026-12-27 (16:00) | Y si un monstruo probara tu SOPA | **B** · aldeia/monstro · não vinha comer o Tomi, vinha trazer o sal que faltava à sopa · rua à noite com neve e cozinha | Roberto - Natural, Deep (`kv8mm0O10LmmJ1KUHP4L`) | ¿Quién de tu casa cocina peor que don Ramón? · Mándaselo al que siempre pide más sal. |
 | sai a 2027-01-09 | Y si una MALETA te quitara diez años | casal de vizinhos (don Ramón e doña Rosa) · cada volta era mais uma década a pedir-lhe que fosse com ela · esquina com a loja | SANDMOR, Latin Spanish Narrator (`NNyuU2PGU4uwmrHysPYW`) | VIAJAR o ESPERAR |
 | sai a 2027-01-08 | Y quién necesita un PARAGUAS en pleno sol | pessoa da cidade, a doña Meche que ajuda as crianças a atravessar · o guarda-chuva não a protegia do que estava por cima: tapava-a porque era quem mais precisava (tristeza escondida, último dia de trabalho, trocada por um semáforo) · esquina da escola | Camilo - Spanish Friendly Narrator (`VDgmHvDX3FGlfm5y206M`) | ¿A quién deberías preguntarle hoy cómo está? · Mándaselo a quien siempre te hace reír. |
 | sai a 2027-01-06 | Y si de tu regalo de Reyes saliera una MANO | desconhecida, a Mar do farol · o herói não recebeu o presente, ele ERA o presente: a carta dela pedia um amigo · passeio marítimo, quarto no farol e ilha | David C - Viral Storytelling (`qRUgOhnxGASxirG4fKjv`) | ENTRAR o CERRARLA |

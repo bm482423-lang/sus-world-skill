@@ -16,7 +16,7 @@ Ler [resultados](referencias/resultados.md), [temas](referencias/temas.md) e o *
 ## Passos
 1. **Data primeiro.** Encontrar a próxima meia-noite livre (00:00 de Lisboa, um vídeo por dia), vendo o Metricool e o Buffer. O tema tem de ser da época dessa data, não do dia em que o vídeo é feito.
 2. **Resultados.** Ler os números recentes, atualizar `referencias/resultados.md` e usar o que resultou.
-3. **Tema e título.** [Guia 01](guia/01-que-historia.md). De preferência uma história estranha e meio assustadora: um lugar com uma regra que toda a gente cumpre (Bruno, 2026-12-27). Cinco ideias, procurar no YouTube se já existem, escolher uma. Ver as regras de rotação em `temas.md`. Escrever 3 títulos e escolher o mais irresistível.
+3. **Tema e título.** [Guia 01](guia/01-que-historia.md). **Alternar dois estilos** (Bruno, 2026-12-27): A, uma pessoa que faz uma coisa estranha; B, um lugar onde acontece uma. Fazer o contrário do último feito (primeira linha da tabela de `temas.md`). Cinco ideias, procurar cópias da premissa no YouTube, escolher uma. Ver as regras de rotação em `temas.md`. Escrever 3 títulos e escolher o mais irresistível.
 4. **Enredo e guião.** [Guia 03](guia/03-como-se-conta.md): preencher a folha do enredo e contar a história em duas frases simples. [Guia 04](guia/04-guiao.md): escrever o guião, 150–175 palavras, com as pausas marcadas. [Guia 05](guia/05-ritmo.md): fazer o mapa das cenas. **Antes de gastar créditos na voz, passar a verificação A de [guia 06](guia/06-verificar.md), com a prova ao lado de cada resposta.** A clareza vem antes do espanto.
 5. **Voz.** Gerar com o conector ElevenLabs (`creative_generate_speech`): uma só take, **sempre com a voz do SANTA**, "Roberto - Natural, Deep" (`kv8mm0O10LmmJ1KUHP4L`), modelo `eleven_v4` (escolha do Bruno, 2026-12-27). Descarregar para `a/voice.mp3`. Transcrever com `creative_transcribe_audio` para ter o início e o fim de cada palavra e pô-los em `W`, no `voice.py`. O script ajusta as pausas e cria `words.json`: deixar 1 a 2 s depois do que é importante (`KEEP`) e não acelerar (`SP=1`); se não couber em 75 s, cortar frases. Ver [imagem e som](referencias/imagem-e-som.md).
 6. **Música e efeitos.** Música nova para `a/music.mp3`. Efeitos: primeiro os de `motor/a/`, gerar só os que faltarem. Marcar os tempos em `mix2.py`.
@@ -30,7 +30,7 @@ Ler [resultados](referencias/resultados.md), [temas](referencias/temas.md) e o *
 
 ## Registar, sempre, no fim de cada vídeo
 Atualizar neste repositório, com commit e push para `main`:
-- `referencias/temas.md`: linha nova com [categoria · mecanismo · sítio], voz, pergunta pessoal e frase de envio.
+- `referencias/temas.md`: linha nova no topo com [estilo A ou B · categoria · mecanismo · sítio], voz, pergunta pessoal e frase de envio.
 - `referencias/resultados.md`: linha nova, ainda sem números. Anotar o que o Bruno disser que resultou, com a data.
 - `referencias/guioes.md`: o guião, se for um bom exemplo.
 - `motor/`: cenários, personagens e efeitos novos que sirvam para outros vídeos. Sem frames, vozes, músicas nem mp4.

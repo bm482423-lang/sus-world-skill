@@ -12,6 +12,8 @@
 
 A folha do enredo está em [03](03-como-se-conta.md#a-folha-do-enredo).
 
+> Exemplo de **como se escreve**. A premissa (uma aldeia com uma regra, coisas à porta, um monstro de noite) é um [molde que o Bruno recusou](01-que-historia.md#moldes-que-o-bruno-recusou) depois de este vídeo ser feito: não repetir.
+
 ### As duas frases
 
 "Num povoado, todos deixam sopa à porta para o monstro não entrar, e uma noite ele não come a do Tomi. Entra mesmo em casa dele, mas é para lhe trazer sal."
@@ -166,14 +168,20 @@ A moda é conhecida por "In This Town". Mais sobre ela: [inthistown.io](https://
 
 ## 4. Ideias por usar
 
-Só a razão e a imagem. Nenhuma foi produzida e **nenhuma tem a pesquisa da R8 feita**. Todas têm de passar a verificação A do princípio.
+Nenhuma foi produzida. Os finais são nossos e estão por provar. Todas têm de passar a verificação A do princípio, com a procura de cópias refeita no dia.
 
-| Regra do lugar | Razão falsa | Razão verdadeira | Imagem da revelação | Emoção | Atenção |
-|---|---|---|---|---|---|
-| Ninguém abre a porta de noite | Há assassinos lá fora | A fechadura está do lado de fora: quem se protege são os outros, deles | Uma multidão com lanternas a recuar. "¡Se salió UNO!" | Arrepio | Explicar com uma só imagem porque é que têm medo do Tomi. Regra muito usada |
-| Todos andam de costas | Dá azar olhar em frente | O caminho em frente ainda não existe: vai aparecendo atrás deles | O Tomi vira-se, e à frente está tudo em branco | Espanto | Fazer ver que nasce chão a cada passo |
-| Todos falam em sussurros | Para não acordar o gigante | O gigante não dorme: está a fazer de morto, por causa de uma coisa maior | O gigante abre um olho, leva o dedo à boca, "Shhh", e o céu pisca | Susto e riso | O gigante adormecido está muito visto; a razão tem de chegar bem |
-| Todos gritam num buraco e recebem um animal | É um poço dos desejos | Do outro lado, os animais também gritam para receber uma pessoa | Uma fila de animais. Um cãozinho põe-lhe a trela: "¡Me tocó un NIÑO!" | Riso | É parecida com a MANO (sai a 2027-01-06): deixar passar mais de 5 vídeos |
-| Ninguém faz castelos na areia | O mar zanga-se | De noite vem alguém morar neles, e cobra ao dono | Uma luz acesa numa janelinha do castelo | Riso | Só no verão |
+### Estilo A
+
+Já passaram uma primeira pesquisa a 2026-12-27, com poucos títulos parecidos.
+
+| Coisa estranha | Razão falsa | Razão verdadeira e imagem | Atenção |
+|---|---|---|---|
+| Num concurso, ganha o carro quem não tirar a mão dele. Um homem ganhou, e não a tira | Tem medo que lho roubem | Está a segurar a mala fechada. Lá dentro, a voz do próprio Tomi pede para sair | Explicar com uma imagem quem é o Tomi cá fora |
+| Uma senhora cose às escondidas os bolsos dos casacos de todos | É maluca, ou rouba | O Tomi descose o dele, e já lá está uma mão | Parecida com a MANO (sai a 2027-01-06): deixar passar algumas semanas |
+| Uma senhora compra só luvas da mão esquerda | Perdeu a direita | Em casa tem alguém com as mãos todas esquerdas | Medo sem feridas nem mãos cortadas |
+
+### Estilo B
+
+Não há nenhuma pronta. As que estavam aqui (a porta à noite, a cidade de costas, os sussurros, o buraco, os castelos de areia) saíram a 2026-12-27, porque são moldes que o Bruno recusou. A única por estudar é a da piscina, em [01](01-que-historia.md#o-que-fica-então).
 
 Quando uma for usada, apagá-la daqui e pô-la em [temas.md](../referencias/temas.md).

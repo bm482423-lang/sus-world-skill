@@ -15,7 +15,7 @@ Três momentos: antes da voz, antes do render e com o mp4 pronto. Cada um é mai
 - [ ] A história toda, com o final, cabe em duas frases simples (R1)
 - [ ] Respondo a estas seis só com frases do guião ou imagens planeadas, e copio a prova ao lado:
   1. Quem é a personagem e o que quer?
-  2. Qual é a regra estranha?
+  2. Qual é a coisa estranha que acontece sempre?
   3. O que correu mal, e porquê?
   4. Porque é que cada um fez o que fez?
   5. O que se descobre no fim?
@@ -38,7 +38,8 @@ Três momentos: antes da voz, antes do render e com o mp4 pronto. Cada um é mai
 - [ ] O final não está nos 3 palpites aos 22 s (R8)
 - [ ] O final não está nos 3 palpites aos 48 s, ou logo antes da revelação, se for mais cedo (R8)
 - [ ] A emoção é diferente das últimas 5 revelações (R8)
-- [ ] Procurei no YouTube, em inglês e espanhol, e a nossa razão não existe (R8)
+- [ ] Procurei no YouTube, em inglês e espanhol: no máximo 2 com a mesma premissa e nenhum com a nossa razão (R8)
+- [ ] A premissa não é um dos moldes recusados (R8)
 - [ ] Não é uma revelação proibida (R8)
 - [ ] A revelação é uma imagem e uma frase até 8 palavras (R9)
 
@@ -50,6 +51,7 @@ Três momentos: antes da voz, antes do render e com o mp4 pronto. Cada um é mai
 
 ### 5. Formato
 
+- [ ] O estilo (A ou B) é diferente do último vídeo feito (R12)
 - [ ] Gancho, pergunta, envio, ponte, título, época e limites: tudo "sim" na tabela da R12
 
 **Opcionais usadas:** escrever quais e porquê. Se a razão for "está no guia", tirar.
@@ -92,7 +94,7 @@ Só se agenda com tudo certo. O que não consigo verificar é o som ao ouvido: m
 | Cena solta | Cortá-la | Fazê-la acontecer por causa da anterior | – |
 | Adivinha-se aos 22 s | Mudar a pista que denunciou | Reforçar a história falsa antes dela | Outra razão verdadeira |
 | Adivinha-se aos 48 s | Tirar a última pista | Outra razão verdadeira | Outra ideia |
-| Já existe no YouTube | Outra razão | Outra regra | – |
+| Já existe no YouTube | Outra premissa do mesmo estilo | Escrever mais 5 ideias | – |
 | Revelação que precisa de explicação | Outra imagem | Preparar melhor a regra no começo | Outra ideia |
 | Palavras a mais | Cortar o que a imagem mostra | Cortar uma cena | – |
 | Mudanças a mais no mapa | Juntar cenas no mesmo lugar | Mudar o dia com a luz | Tirar o segundo lugar |
@@ -106,7 +108,7 @@ Só se agenda com tudo certo. O que não consigo verificar é o som ao ouvido: m
 Anotar em [resultados.md](../referencias/resultados.md), para sabermos se este guia funciona:
 
 - mudanças bruscas, variação do volume e número de palavras;
-- se é do tipo estranho e meio assustador;
+- o estilo, A ou B;
 - quantos continuavam a ver aos 12 s, e a percentagem no fim;
 - comentários e partilhas;
 - o que o Bruno disse, com as palavras dele.

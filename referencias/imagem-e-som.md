@@ -20,9 +20,10 @@ Tomi (boné verde, camisola amarela), Nacho (afro, camisola vermelha 10), Lu (do
 - O último frame é igual ao frame 0: mesma pose, luz, câmara e título. Sem fade nem despedida.
 
 ## Voz
-- Conector ElevenLabs, narrador masculino natural em espanhol latino, diferente do vídeo anterior. Uma só take.
-- Já usadas: ver `temas.md`. Também disponível: "Roberto - Natural, Deep" (`kv8mm0O10LmmJ1KUHP4L`).
-- "El Faraon 2 - Abuelo Narrador De Historias" (`9TcPbUAhHnAV8mzFDAWU`) só quando o narrador é um velho.
+- **Sempre a mesma voz, a do vídeo do SANTA** (Bruno, 2026-12-27: "apartir de agr vais usar sempre a voz que foi usada no video de santa"): "Roberto - Natural, Deep" (`kv8mm0O10LmmJ1KUHP4L`), mexicana, pelo conector ElevenLabs. Uma só take. Já não se muda de voz de vídeo para vídeo.
+- Definições do SANTA, lidas no ElevenLabs: modelo `eleven_v4`, `mp3_44100_128`, sem mais nenhum ajuste. O texto levava indicações de emoção em inglês antes das frases: `[curious]`, `[whispers]`, `[nervous]`, `[shouting]`, `[softly]`, `[gasps]`, `[warmly]`. Fazer o mesmo.
+- Os vídeos já agendados a 2026-12-27 e o de 2027-01-08 ficam com a voz que têm (ver `temas.md`).
+- "El Faraon 2 - Abuelo Narrador De Historias" (`9TcPbUAhHnAV8mzFDAWU`) foi a da compilação 1. Não usar em vídeos novos, a não ser que o Bruno peça.
 - Evitar entoação plana, som metálico, ritmo artificial, sotaques misturados e nomes mal ditos. Dar à voz um pouco de eco do espaço.
 - Cortar pausas longas sem cortar palavras.
 - Se o download direto estiver bloqueado, usar o `fallback_download_url` (storage.googleapis.com).

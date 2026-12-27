@@ -8,7 +8,7 @@ Tomi (boné verde, camisola amarela), Nacho (afro, camisola vermelha 10), Lu (do
 - Objetos e cenário do plano principal feitos com o Sculta; o fundo distante fica simples. Ver [sculta](sculta.md).
 - Movimento vivo e luz sempre ligados (Bruno, 2026-12-27): ver "Movimento e luz" em `motor/README.md`.
 - Chuva, neve, fumo, relâmpago, nuvem de aparecer, passagens e fundos prontos quando a história pedir (Bruno, 2026-12-27): ver "Efeitos, fundos prontos e passagens" em `motor/README.md`.
-- **Cenas longas e calmas** (Bruno, 2026-12-27): 10 a 12 mudanças bruscas no vídeo todo, a contar cortes, clarões, passagens e câmara muito rápida. Uma cena aguenta várias frases, com um só movimento de câmara, lento. Dentro dela mexem-se as caras e os gestos.
+- **Imagem calma** (Bruno, 2026-12-27): no máximo 12 mudanças bruscas no vídeo todo, a contar cortes, clarões, passagens e câmara muito rápida. Dentro do mesmo lugar a câmara desliza de um plano para o outro, sem cortar. Como se faz: [guia 05](../guia/05-ritmo.md).
 - As personagens nunca ficam dentro de objetos nem tapadas por eles. Nada atravessa nada.
 - Se o segredo é um objeto do cenário, escondê-lo até à revelação (no vídeo da estrela, o cerro e o poste só aparecem quando se afasta o plano). Ver o frame 0 com esta pergunta: já se percebe o final?
 - Nos planos abertos as personagens ficam à altura das legendas (y 1480): descê-las para y 1740 com `capY` em `post.js`.
@@ -32,7 +32,7 @@ Tomi (boné verde, camisola amarela), Nacho (afro, camisola vermelha 10), Lu (do
 
 ## Música e efeitos
 - Música nova em cada vídeo, que acompanhe a emoção e possa dar a volta no loop.
-- Efeitos só para o que se vê acontecer, no frame certo, sempre abaixo da voz, sem número a cumprir. Quase todos discretos: os fortes ficam para os três golpes, no máximo, de "Mais dopamina", em [historia.md](historia.md). O ambiente muda com o sítio.
+- Efeitos só para o que se vê acontecer, no frame certo, sempre abaixo da voz, sem número a cumprir. Quase todos discretos: no máximo três fortes no vídeo todo ([guia 05](../guia/05-ritmo.md)). O ambiente muda com o sítio.
 - Procurar primeiro em `motor/a/` antes de gerar efeitos novos.
 - Volume final: −14 LUFS.
 - **A voz tem de se ouvir bem por cima de tudo.** `mix2.py` chama `voicecheck.check(voz, música, efeitos, ambiente)`, que mede de 600 a 5000 Hz só enquanto há voz e para a mistura se falhar. Não baixar os limites: baixar o que tapa a voz.

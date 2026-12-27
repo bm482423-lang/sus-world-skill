@@ -6,7 +6,8 @@ Tudo o que é preciso para fazer um vídeo do Sus World: regras, processo, motor
 |---|---|
 | [SKILL.md](SKILL.md) | O processo completo, passo a passo |
 | [referencias/resultados.md](referencias/resultados.md) | Números de cada vídeo e o que funcionou |
-| [referencias/historia.md](referencias/historia.md) | Regras das histórias |
+| [guia/](guia/00-comecar-aqui.md) | **Guia das histórias:** que história contar, regras, guião, ritmo, verificação e exemplos |
+| [arquivo/](arquivo/) | Versões antigas, que já não valem |
 | [referencias/temas.md](referencias/temas.md) | Temas já feitos, para não repetir |
 | [referencias/guioes.md](referencias/guioes.md) | Guiões completos, como exemplo |
 | [referencias/imagem-e-som.md](referencias/imagem-e-som.md) | Personagens, câmara, capa, voz e música |

@@ -8,8 +8,8 @@ Com menos de ~14 vídeos, um padrão é uma **pista**, não uma prova. Não muda
 - 2026-12-24: o vídeo do Pai Natal "deu muito certo". As regras novas das histórias mantêm-se.
 
 ## O que o Bruno disse que não funcionou
-- 2026-12-24, "Y quién llora dentro de la bola de NIEVE": "o plot ficou meio sem sentido, espero que melhores no proximo". Regras a mais e coisas por explicar. Ver o exemplo em [historia.md](historia.md).
-- 2026-12-27: os vídeos são "mt corridos e n fazem mt sentido"; o do SANTA "é mais calmo e fixa muito mais as pessoas". Aprovou os quatro pontos do topo de [historia.md](historia.md).
+- 2026-12-24, "Y quién llora dentro de la bola de NIEVE": "o plot ficou meio sem sentido, espero que melhores no proximo". Regras a mais e coisas por explicar. Ver [erros nossos](../guia/08-erros.md).
+- 2026-12-27: os vídeos são "mt corridos e n fazem mt sentido"; o do SANTA "é mais calmo e fixa muito mais as pessoas". Aprovou os quatro pontos, agora no [guia](../guia/00-comecar-aqui.md).
 
 ## O que o Bruno acha que funciona melhor, por confirmar nos números
 - 2026-12-27: histórias estranhas e meio assustadoras (a cidade onde todos andam de costas, o gigante adormecido). Ver o topo de [temas.md](temas.md). Marcar na tabela os vídeos deste tipo e comparar.
@@ -62,7 +62,7 @@ Com menos de ~14 vídeos, um padrão é uma **pista**, não uma prova. Não muda
 | NIEVE | 30 | 2,6 | 57,2% |
 | MONTAÑA | 32 | 3,8 | ainda não saiu |
 
-Pista, com só 3 vídeos publicados: o melhor é o mais calmo na imagem e o que mais varia no som. Não prova a causa. O tema de Natal também pode ter ajudado o SANTA. O SANTA não tem menos palavras por segundo do que os outros (cerca de 195 em 59 s): a calma dele está na imagem. Todos os que saem até 2027-01-09 já estavam feitos com o ritmo antigo; os quatro pontos entram nos seguintes: comparar os segundos 4 a 12, a retenção e o tempo médio.
+Pista, com só 3 vídeos publicados: o melhor é o mais calmo na imagem e o que mais varia no som. Não prova a causa. O tema de Natal também pode ter ajudado o SANTA. O SANTA não tem menos palavras por segundo do que os outros (cerca de 195 em 59 s): a calma dele está na imagem. Também não tem planos mais compridos: são 35 em 59 s, mas nenhum corte, porque a câmara desliza (TODOS 20 cortes em 45 planos, MONTAÑA 33 em 42). Todos os que saem até 2027-01-09 já estavam feitos com o ritmo antigo; os quatro pontos entram nos seguintes: comparar os segundos 4 a 12, a retenção e o tempo médio.
 
 ## Como ler os números
 - Metricool, `getAnalyticsDataByMetrics`, brandId 8420812.

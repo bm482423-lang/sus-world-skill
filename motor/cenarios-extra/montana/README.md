@@ -1,6 +1,6 @@
 # Aldeia na neve, subida, cume e descida de trenó ("Y quién pide AYUDA desde la montaña")
 
-Primeiro vídeo escrito com todas as regras de `referencias/historia.md`, incluindo as sete de plot twist, mas não as três escolhidas depois (ninguém solto, explicação antes da pista, final que dá mais). **Partir deste nos próximos vídeos, só para o motor:** o ritmo (32 mudanças bruscas) e a quantidade de história já não servem de modelo; ver os quatro pontos no topo de `referencias/historia.md`.
+Primeiro vídeo escrito com todas as regras do guia antigo (agora em `arquivo/`), incluindo as sete de plot twist, mas não as três escolhidas depois (ninguém solto, explicação antes da pista, final que dá mais). **Partir deste nos próximos vídeos, só para o motor:** o ritmo (32 mudanças bruscas) e a quantidade de história já não servem de modelo; ver `guia/00-comecar-aqui.md`.
 
 Para usar: copiar `motor/` para uma pasta de trabalho e depois estes ficheiros por cima. Correr `npm i --ignore-scripts`, `bash kits.sh` e `bash objetos.sh`. São 2172 frames (72,4 s): mudar em `render.mjs` e em `enc.sh`. Criar a página com `sed 's/BUNDLE/main.b.js/' page.html > main.html`.
 

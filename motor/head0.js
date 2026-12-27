@@ -2,6 +2,7 @@ import * as T from 'three';
 import {drawChar,drawProp,santaHat,beard,CW,CH,INK} from './chars.js';
 import {rnd} from './world.js';
 import {loadSculta,sculta} from './sculta.js';
+import {makeFx} from './fx.js';
 import {clockPlaza,stepPlaza} from './clock.js';
 const W=1080,H=1920,FPS=30,NF=1854,DUR=NF/FPS;
 const cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)),lp=(a,b,k)=>a+(b-a)*k;
@@ -17,7 +18,7 @@ const pool=new Map(),plane=new T.PlaneGeometry(CW/400,CH/400);plane.translate(0,
 function board(key){if(!pool.has(key)){const m=new T.MeshBasicMaterial({transparent:true,alphaTest:.04,toneMapped:false});const mesh=new T.Mesh(plane,m);mesh.castShadow=true;mesh.customDepthMaterial=new T.MeshDepthMaterial({depthPacking:T.RGBADepthPacking,alphaTest:.5});scene.add(mesh);
   const sh=new T.Mesh(new T.CircleGeometry(.42,24),new T.MeshBasicMaterial({color:'#1c1838',transparent:true,opacity:.28,depthWrite:false}));sh.rotation.x=-Math.PI/2;sh.scale.y=.5;scene.add(sh);
   pool.set(key,{mesh,sh,tex:{},sig:{},used:0});}return pool.get(key);}
-function put(key,x,y,z,draw,sig,o={}){const b=board(key);b.used=1;
+function put(key,x,y,z,draw,sig,o={}){if(DRY)return;const b=board(key);b.used=1;
   const d=Math.hypot(cam.position.x-x,cam.position.z-z),px=(H/(2*Math.tan(cam.fov*Math.PI/360)*d))/400*(o.s||1);
   const q=px<.45?.45:px<.8?.8:px<1.3?1.3:px<2?2:2.9;
   if(!b.tex[q]){const c=document.createElement('canvas');c.width=Math.round(CW*q);c.height=Math.round(CH*q);const t=new T.CanvasTexture(c);t.colorSpace=T.SRGBColorSpace;t.generateMipmaps=true;t.minFilter=T.LinearMipmapLinearFilter;t.anisotropy=4;b.tex[q]={c,t,g:c.getContext('2d')};}
@@ -29,6 +30,7 @@ function C(who,key,x,y,z,s,gy,tint){let h=0;for(const c of key)h=(h*31+c.charCod
   const bt=(NOW+h*.37)%(2.6+(h%5)*.3);const p={bob:Math.sin(NOW*4.2+h)*3.2,tilt:Math.sin(NOW*2.1+h)*.018,...s};if(bt<.12)p.blink=1;if(p.tiltAdd)p.tilt+=p.tiltAdd;
   // only animated parts redraw every frame
   const live=p.mouth==='talk'||p.mouth==='shout'||p.tear||p.sweat||JSON.stringify([s.aL,s.aR]).includes('bell');
+  if(DRY){(HIST[key]??=[]).push({t:NOW,p});return;}if(OPT.mov)alive(key,p);
   for(const k in p)if(typeof p[k]==='number')p[k]=Math.round(p[k]*500)/500;
   put(key,x,y,z,g=>drawChar(g,who,p,NOW),JSON.stringify(p)+(live?NOW.toFixed(3):''),{gy:gy??0,tint});}
 const item=(kind,x,y,z,rz,s=1)=>put('it_'+kind,x,y,z,g=>{g.clearRect(0,0,CW,CH);g.save();g.translate(320,660);g.lineJoin=g.lineCap='round';if(kind==='hat')santaHat(g,-20,120);if(kind==='beard')beard(g,0,-40);if(kind==='ball')drawProp(g,'ball',0,60,0);g.restore();},kind,{rz,s,cast:true});

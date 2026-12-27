@@ -26,7 +26,7 @@ function env(t){scene.background=skyW;const back=cam.getWorldDirection(new T.Vec
   sun.color.set('#ffe6b8').lerp(new T.Color('#b79aff'),d*.7);sun.intensity=lp(2.4,1.7,d);hemi.color.set('#fff3e2').lerp(new T.Color('#b9a6ff'),d*.6);hemi.intensity=lp(1.75,1.5,d);
   const s=back?-1:1;sun.position.set(6*s,11,8*s);sun.target.position.set(0,0,(cam.position.z>0?2.5:-4)*(back&&cam.position.z>-.3?1.8:1));sun.position.add(sun.target.position);sun.target.updateMatrixWorld();}
 function hideUnused(){for(const b of pool.values()){if(!b.used){b.mesh.visible=false;b.sh.visible=false;}b.used=0;}}
-function draw3d(t,g){NOW=t;const c=setCam(t);acts(t);env(t);hideUnused();R.render(scene,cam);g.drawImage(gl,0,0);return{c};}
+function draw3d(t,g){NOW=t;const c=setCam(t);if(OPT.mov)past(t);acts(t);env(t);hideUnused();paint(c);g.drawImage(gl,0,0);return{c};}
 const proj=(x,y,z)=>{const v=new T.Vector3(x,y,z).project(cam);return[(v.x+1)/2*W,(1-v.y)/2*H];};
 // ---------- overlays
 const txt=(g,s,x,y,sz,col,lw=.2,rot=0,sc=1)=>{g.save();g.translate(x,y);g.rotate(rot);g.scale(sc,sc);g.font=`${sz}px Lilita`;g.textAlign='center';g.textBaseline='middle';g.lineJoin='round';g.strokeStyle='#17121f';g.lineWidth=sz*lw;g.shadowColor='rgba(0,0,0,.45)';g.shadowOffsetY=sz*.05;g.shadowBlur=6;g.strokeText(s,0,0);g.shadowColor='transparent';g.fillStyle=col;g.fillText(s,0,0);g.restore();};
@@ -54,7 +54,7 @@ function overlay(g,t){
 }
 const sm=document.createElement('canvas');sm.width=W;sm.height=H;const sg=sm.getContext('2d');
 const glow=(g,src)=>{tg.globalAlpha=1;tg.filter='blur(5px) brightness(1.02)';tg.drawImage(src,0,0,tmp.width,tmp.height);tg.filter='none';g.save();g.globalCompositeOperation='screen';g.globalAlpha=.13;g.drawImage(tmp,0,0,W,H);g.restore();};
-window.frame=(i,q=.93)=>{const t=i/FPS,g=o2;g.globalAlpha=1;
+window.frame=(i,q=.93,opt)=>{if(opt)Object.assign(OPT,opt);const t=i/FPS,g=o2;g.globalAlpha=1;
   if(t>=LOOP&&!loopImg){draw3d(0,g);glow(g,out);loopImg=document.createElement('canvas');loopImg.width=W;loopImg.height=H;loopImg.getContext('2d').drawImage(out,0,0);}
   const I=draw3d(t,g);
   if(I.c.yaw){const a=camAt(t-.5/FPS).yaw,b=camAt(t+.5/FPS).yaw;let d=Math.min(700,Math.abs(b-a)*W/(2*Math.tan(18*Math.PI/180)*W/H)*.9);if(Math.abs(b-a)>1)d=700;for(let k=0;k<6;k++){d/=2;sg.globalAlpha=1;sg.drawImage(out,0,0);g.globalAlpha=.5;g.drawImage(sm,k%2?d:-d,0);g.globalAlpha=1;}}

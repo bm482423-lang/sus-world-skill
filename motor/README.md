@@ -8,7 +8,7 @@ npm i --ignore-scripts
 bash objetos.sh                            # sculta/*.sculta -> .glb e uma imagem .png de cada um
 sed 's/BUNDLE/main.b.js/' page.html > main.html
 bash sheet.sh folha.jpg 0 5.2 33 56.2      # monta e faz uma folha de stills nesses segundos
-for w in 0 1 2 3; do node render.mjs 820$w $w 4 & done; wait   # ~5 min; retoma se parar
+for w in 0 1 2 3; do node render.mjs 820$w $w 4 & done; wait   # ~16 min com luz e movimento (~5 sem); em segundo plano; retoma se parar
 python3 voice.py                           # corta a voz e escreve words.json
 python3 mix2.py                            # mistura para mix.wav a -14 LUFS
 bash enc.sh                                # v1.mp4
@@ -25,6 +25,8 @@ Precisa de `google-chrome`, `ffmpeg`, Node e Python com numpy. Os frames vão pa
 | `chars.js` | Personagens, expressões e objetos | Só para acrescentar |
 | `world.js` | Peças 3D simples (caixas, prédios, árvores, letreiros), para o fundo | Só para acrescentar |
 | `sculta.js`, `sculta/`, `objetos.sh` | Objetos e cenário do plano principal, feitos com o Sculta. Ver `../referencias/sculta.md` | Objetos novos |
+| `vivo.js` | Movimento automático das personagens (piscar, encolher/esticar, braços que balançam ao mudar de pose), `OPT` e `paint()` | Não |
+| `fx.js` | Luz: sombra de contacto (N8AO), fundo distante desfocado, cor | Não |
 | `voice.py` | Tempos de cada palavra `W` e pausas a manter `KEEP` | Sim |
 | `words.json` | Tempos finais das legendas | Gerado |
 | `mix2.py` | Efeitos, ambiente e música no tempo certo | Sim |
@@ -34,6 +36,15 @@ Precisa de `google-chrome`, `ffmpeg`, Node e Python com numpy. Os frames vão pa
 | `cenarios-extra/` | Praça com torre do relógio e o `main.js` que a usa; `fogueira/`, praça à noite com fogueira, contagem e fogo de artifício; `esquina/`, rua com a loja do don Ramón ao pôr do sol e miniatura do quarteirão; `azotea/`, terraço na passagem de ano com sino, bicicleta, bola e casa da árvore; `patio/`, pátio da vecindad com fotos de Ano Novo, sombras no chão e a mãe do Tomi; `playa/`, praia com cabina telefónica, relógio de rua, foguetão, ecrã dividido e rebobinar; `pueblo/`, praça colonial à noite com pira, banca, fonte, beco, boneco de palha e gatinho; `reyes/`, praça na noite de Reis com cartas em globos, cratera, loja de bicicletas e carta escrita à mão; `cerro/`, dunas com os Reis Magos em camelos, aldeia, três quartos e cerro com estrela de lata à manivela; `zapateria/`, rua com janelas abertas, oficina do sapateiro por dentro e por fora, sapatos que andam sozinhos e montanha de presentes; `faro/`, passeio marítimo com farol ao longe, quarto dentro do farol, ilha com cais, caixa de presente que se desfaz e mão que sai dela; `panaderia/`, mesa da rosca de Reyes em frente à padaria, com personagens que desaparecem e "o outro lado" | Consulta |
 
 `a/voice.mp3` e `a/music.mp3` não estão no repositório: criam-se para cada vídeo.
+
+## Movimento e luz
+Escolha do Bruno (2026-12-27, cartão "Movimento e luz"): em todos os vídeos novos. Vêm ligados em `vivo.js` (`OPT={mov:1,fx:1}`).
+
+- **Movimento:** não é preciso escrever nada na história. Quando uma pose salta, a personagem pisca, encolhe, estica e os braços balançam até parar. O que já se mexe aos poucos fica igual. Pose com a mão presa a um objeto que não pode balançar: juntar `fijo:1`.
+- `past(t)` volta a chamar `acts()` para os últimos 0,6 s sem desenhar. Por isso `acts()` só pode depender de `t`: nada de somar a variáveis de um frame para o outro. Recomeça em cada plano com `cut` ou `whip`.
+- **Luz:** desenhar com `paint(c)` em vez de `R.render(scene,cam)`. Tudo o que está até 7 unidades atrás do ponto para onde a câmara olha fica nítido; o que está mais longe desfoca. Um texto ou pista longe tem de ter a câmara a olhar para ele.
+- **`post.js` ou `head0.js` copiado de `cenarios-extra/`:** ainda não têm isto. Copiar só o cenário e manter os da pasta `motor/`, ou juntar as mesmas linhas: em `draw3d`, `if(OPT.mov)past(t);` antes de `acts(t)` e `paint(c)` no fim.
+- Para ver sem os efeitos: `frame(i,.95,{fx:0,mov:0})`. Se o render não couber no tempo, desligar primeiro `fx`.
 
 ## Final do vídeo
 O `post.js` daqui e os de `cenarios-extra/` ainda mostram duas opções em grande. Nos vídeos novos, trocar por: pergunta pessoal em 2–3 linhas e, depois, a frase de envio. Tapar as legendas enquanto estão no ecrã.

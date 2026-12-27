@@ -1,6 +1,6 @@
 # Guiões completos
 
-Exemplos de ritmo, reviravoltas e ponte do loop. **Não copiar o final nem a duração, a não ser do PARAGUAS:** os outros (menos a FOTO, refeita a 2026-12-27) são anteriores a 2026-12-26 e acabam com duas opções e "Comenta una palabra.". Agora usa-se uma pergunta pessoal e uma frase de envio, em 70–75 s (ver [historia.md](historia.md)).
+Exemplos de ritmo, reviravoltas e ponte do loop. **Não copiar o final nem a duração, a não ser do PARAGUAS:** os outros (menos a FOTO, refeita a 2026-12-27) são anteriores a 2026-12-26 e acabam com duas opções e "Comenta una palabra.". Agora usa-se uma pergunta pessoal e uma frase de envio, em 70–75 s (ver [historia.md](historia.md)). Todos são anteriores às sete regras de plot twist de 2026-12-27: em vários, o narrador aponta para as pistas. Não copiar isso.
 
 ## Y quién necesita un PARAGUAS en pleno sol
 72,8 s, 226 palavras. Primeiro guião com pergunta pessoal e frase de envio. Uma só regra ("Siempre tapa… al que MÁS lo necesita"), mostrada com o cão e o bebé antes de ser dita. Pistas: seca a cara e diz que é a chuva, ri-se sempre, o guarda-chuva segue-a mesmo ao sol. Pista falsa: o vulto tapado por cima dela. A decisão com custo é o Tomi ficar debaixo do que vai cair. A reviravolta responde ao título. O loop liga "Todo empezó así…" a "Hace sol…". Falta a opinião do Bruno.

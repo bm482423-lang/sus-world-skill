@@ -18,3 +18,4 @@ Para usar: copiar `motor/` para uma pasta de trabalho e depois estes ficheiros p
 - Um arco ou uma faixa em frente da montanha tapa-a: tirar com `noar` nos planos em que a montanha é o assunto.
 - `puf` com `n:0` dá só confetes; com nuvem, tapa a faixa do ano.
 - Quem cai com `rz` roda pelos pés: escolher o lado para o corpo ficar dentro da imagem.
+- **Anos:** o vídeo diz e mostra o ano (faixa da corrida, balão, placas). Se a data de saída mudar de ano, trocar em `montana.js` e `post.js` e gravar de novo só as duas frases. Foi o que aconteceu ao passar de 9 de janeiro para 28 de dezembro: `anos.py` cola as frases novas em `voice2.wav` e acerta `words.json`, sem mexer no resto dos tempos.

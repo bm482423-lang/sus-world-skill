@@ -72,7 +72,7 @@ def eco(a,b,k=1.):
     for r,(d,g) in enumerate(((.25,.42),(.52,.24),(.80,.13))):
         w=max(5,8+r*7);q2=np.stack([np.convolve(q[:,c],np.ones(w)/w,'same') for c in(0,1)],1);p=i+int(d*SR);e=min(N,p+len(q2));ECO[p:e]+=q2[:e-p]*g*k*np.array([1-.3*(r%2),.7+.3*(r%2)])
 ECO=np.zeros_like(v)
-for a_,b_,k_ in((.86,1.5,.6),(3.98,4.75,1),(14.48,16.95,.7),(35.7,36.98,.8),(43.02,43.8,1),(44.9,46.4,.8),(64.86,65.85,.6)): eco(a_,b_,k_)
+for a_,b_,k_ in((.86,1.5,.6),(3.98,4.75,1),(14.48,17.05,.7),(35.7,36.98,.8),(43.02,43.8,1),(44.9,46.4,.8),(64.86,65.85,.6)): eco(a_,b_,k_)
 # voice clarity: less low rumble, a little presence
 def eq(x,f): 
     X=np.fft.rfft(x,axis=0);q=np.fft.rfftfreq(len(x),1/SR);return np.fft.irfft(X*f(q)[:,None],len(x),axis=0).astype(np.float32)

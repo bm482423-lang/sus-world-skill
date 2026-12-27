@@ -1,0 +1,4 @@
+# Mug, 0.24 tall, centred on its middle
+taza = union([pipe(0.115,0.092,0.22), cyl(0.10,0.03,segs=28,at=(0,0,-0.10)), torus(0.07,0.024,segs=20,rings=10,at=(0.135,0,0.0),rot=(90,0,0))]) | mat("taza", color=(1.0,0.80,0.20))
+choco = cyl(0.094,0.03,segs=28,at=(0,0,0.06)) | mat("choco", color=(0.42,0.20,0.10))
+franja = pipe(0.120,0.110,0.05) | move(0,0,-0.02) | mat("franja", color=(0.92,0.18,0.20))

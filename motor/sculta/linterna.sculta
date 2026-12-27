@@ -1,0 +1,6 @@
+# Storm lantern, 0.62 tall, base at z=0; glass_luz glows
+base = union([cyl(0.17,0.07,segs=32,z0=0) | bevel("top_rim",0.02), cone(0.15,0.11,0.07,segs=32,at=(0,0,0.105))]) | mat("base", color=(0.90,0.46,0.12))
+glass_luz = loft([(0.14,regpoly2d(24,0.10)),(0.22,regpoly2d(24,0.135)),(0.32,regpoly2d(24,0.125)),(0.40,regpoly2d(24,0.09))]) | mat("luz", color=(1.0,0.86,0.36))
+tapa = union([cone(0.15,0.07,0.09,segs=32,at=(0,0,0.445)), cyl(0.06,0.05,segs=24,at=(0,0,0.51)), sphere(0.045,segs=14,at=(0,0,0.55))]) | mat("tapa", color=(0.90,0.46,0.12))
+thin_jaula = union([tube([(0.155*cos(a*pi/180),0.155*sin(a*pi/180),0.06),(0.175*cos(a*pi/180),0.175*sin(a*pi/180),0.26),(0.13*cos(a*pi/180),0.13*sin(a*pi/180),0.42)],r=0.012) for a in [45,135,225,315]]) | mat("jaula", color=(0.24,0.26,0.36))
+thin_asa = tube([(0.17*cos(i*pi/10),0,0.17*sin(i*pi/10)) for i in range(11)], r=0.014) | move(0,0,0.43) | mat("asa", color=(0.24,0.26,0.36))

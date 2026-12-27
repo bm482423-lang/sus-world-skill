@@ -14,7 +14,7 @@ Com menos de ~14 vídeos, um padrão é uma **pista**, não uma prova. Não muda
 ## O que o Bruno acha que funciona melhor, por confirmar nos números
 - 2026-12-27: histórias estranhas e meio assustadoras (a cidade onde todos andam de costas, o gigante adormecido). Ver o topo de [temas.md](temas.md). Marcar na tabela os vídeos deste tipo e comparar.
 
-## Números (lidos a 2026-12-24; SANTA no YouTube e MERIENDA a 2026-12-25; SANTA no Instagram e TikTok, TODOS, NIEVE e Compilação a 2026-12-26)
+## Números (lidos a 2026-12-24; SANTA no YouTube e MERIENDA a 2026-12-25; SANTA, TODOS, NIEVE, OLVIDARA e Compilação a 2026-12-27, 11:36)
 "–" quer dizer sem dados. "Saltaram" é quem saiu nos primeiros 3 s no Instagram.
 
 | Data | Vídeo | YouTube | Instagram | TikTok | Tempo médio IG | Tempo médio TikTok | Saltaram |
@@ -28,11 +28,11 @@ Com menos de ~14 vídeos, um padrão é uma **pista**, não uma prova. Não muda
 | 12-03 | CAMBIO | 1510 | 155 | 219 | 23,6 s | 1,8 s | 29,6% |
 | 12-04 | PERRO | 248 | 311 | 265 | 25,8 s | 8,9 s | 25,3% |
 | 12-05 | MERIENDA | 2280 | 148 | 260 | 18,9 s | 7,0 s | 24,2% |
-| 12-23 | SANTA (36 h, ainda a crescer) | 6480 | 171 | 918 | 32,2 s | 15,8 s | 26,7% |
-| 12-24 | Compilação 1 | 31 | | | | | |
-| 12-25 | TODOS (36 h, ainda a crescer) | 1329 | 1542 | 291 | 23,9 s | 11,1 s | 24,2% |
-| 12-26 | NIEVE (11 h, ainda a crescer; o Bruno achou-o confuso) | – | 339 | 125 | 17,1 s | 10,7 s | 29,4% |
-| 12-27 | OLVIDARA (primeiro com o teste "tem de fazer sentido") | – | | | | | |
+| 12-23 | SANTA (3 dias e meio) | 7437 | 171 | 919 | 32,0 s | 15,8 s | 26,7% |
+| 12-24 | Compilação 1 | 33 | | | | | |
+| 12-25 | TODOS (2 dias e meio) | 1335 | 1545 | 293 | 23,9 s | 11,1 s | 24,2% |
+| 12-26 | NIEVE (36 h, ainda a crescer; o Bruno achou-o confuso) | 1281 | 344 | 272 | 16,8 s | 7,8 s | 29,9% |
+| 12-27 | OLVIDARA (12 h, ainda a crescer; primeiro com o teste "tem de fazer sentido") | 1296 | 1306 | 115 | 20,6 s | 10,0 s | 38,7% |
 | 12-28 | MONTAÑA (a montanha responde um ano tarde; primeiro com todas as regras da história e com a voz do Roberto fixa, 72,4 s) | – | | | | | |
 | 12-29 | UVA | – | | | | | |
 | 12-30 | FOTO (62 s; primeiro a sair com o começo e o final novos: comparar os segundos 4 a 12, os comentários e os envios) | – | | | | | |
@@ -47,11 +47,12 @@ Com menos de ~14 vídeos, um padrão é uma **pista**, não uma prova. Não muda
 | 01-09 | MALETA | – | | | | | |
 
 ## Pistas até agora
-- **SANTA:** o vídeo mais visto do canal no YouTube (6480 views, 115 gostos; o melhor antes era a PIZZA, com 4359), mais de 3 vezes o melhor TikTok anterior e o maior tempo médio. No Instagram tem também o maior tempo médio até agora (32,2 s, contra 30,6 s da Ruleta), mas ainda só com 171 views. Mudaram várias coisas ao mesmo tempo (época, personagem conhecida, título no primeiro frame, alguém que sabe o teu segredo), por isso não se sabe qual contou.
+- **SANTA:** o vídeo mais visto do canal no YouTube (7437 views, 153 gostos; o melhor antes era a PIZZA, com 4359), mais de 3 vezes o melhor TikTok anterior e o maior tempo médio. No Instagram tem também o maior tempo médio até agora (32,0 s, contra 30,6 s da Ruleta), mas ainda só com 171 views. Mudaram várias coisas ao mesmo tempo (época, personagem conhecida, título no primeiro frame, alguém que sabe o teu segredo), por isso não se sabe qual contou.
 - **"Y quién…" com um pequeno roubo do dia a dia:** média de 2822 views no YouTube, contra 1412 nos "Y si…" (3 contra 4 vídeos).
 - **ABUELA:** o mais visto no Instagram e o que menos gente saltou.
 - **Mais fracos:** CAMBIO teve mais saltos e o pior tempo no TikTok; PERRO teve menos views no YouTube.
-- **NIEVE:** a história que o Bruno achou confusa tem, nas primeiras 11 h, o menor tempo médio no Instagram (17,1 s) e quase o maior número de saltos (29,4%). Aponta para a regra "tem de fazer sentido", mas são poucas horas.
+- **NIEVE:** a história que o Bruno achou confusa tem, às 36 h, o menor tempo médio no Instagram (16,8 s) e muitos saltos (29,9%). No TikTok o tempo médio desceu de 10,7 s para 7,8 s. Aponta para a regra "tem de fazer sentido".
+- **OLVIDARA (só 12 h):** maior número de saltos no Instagram até agora (38,7%; os outros ficam entre 20,5% e 29,9%), mas quem fica vê 20,6 s, mais do que na NIEVE, e já tem 1306 views lá. Se se mantiver às 48 h, o problema está nos primeiros 3 segundos.
 - **Pergunta final de duas opções:** quase não traz comentários. A 2026-12-26, 12 vídeos curtos com cerca de 37 500 views tinham 6 comentários e 4 partilhas (as do YouTube não aparecem). O Bruno mandou trocá-la por uma pergunta pessoal mais uma frase de envio, e alongar os vídeos para 70–75 s. Vale para os vídeos feitos a partir de 2026-12-27: comparar comentários, partilhas e tempo médio com os anteriores. O tempo médio em percentagem pode descer só por o vídeo ser mais longo.
 
 ## Ritmo medido (`motor/ritmo.py`, 2026-12-27)

@@ -59,7 +59,7 @@ Com menos de ~14 vídeos, um padrão é uma **pista**, não uma prova. Não muda
 | NIEVE | 30 | 2,6 | 57,2% |
 | MONTAÑA | 32 | 3,8 | ainda não saiu |
 
-Pista, com só 3 vídeos publicados: o melhor é o mais calmo na imagem e o que mais varia no som. Não prova a causa. O tema de Natal também pode ter ajudado o SANTA. O SANTA não tem menos palavras por segundo do que os outros (cerca de 195 em 59 s): a calma dele está na imagem. MONTAÑA é o último vídeo com o ritmo antigo; os quatro pontos entram nos feitos depois de 2026-12-27: comparar os segundos 4 a 12, a retenção e o tempo médio.
+Pista, com só 3 vídeos publicados: o melhor é o mais calmo na imagem e o que mais varia no som. Não prova a causa. O tema de Natal também pode ter ajudado o SANTA. O SANTA não tem menos palavras por segundo do que os outros (cerca de 195 em 59 s): a calma dele está na imagem. Todos os que saem até 2027-01-09 já estavam feitos com o ritmo antigo; os quatro pontos entram nos seguintes: comparar os segundos 4 a 12, a retenção e o tempo médio.
 
 ## Como ler os números
 - Metricool, `getAnalyticsDataByMetrics`, brandId 8420812.

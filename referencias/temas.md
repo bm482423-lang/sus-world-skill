@@ -1,5 +1,24 @@
 # Temas
 
+## Tipo de história preferido: estranha e meio assustadora (Bruno, 2026-12-27)
+O Bruno reparou que estas "funcionam muito melhor". É uma observação dele, ainda sem confirmação nos nossos números: comparar quando saírem as primeiras. Vale para os vídeos novos, com os quatro pontos de [historia.md](historia.md).
+
+Exemplos dele, para mostrar o tipo (antes de usar um, ver se já foi feito):
+- o gigante adormecido da cidade;
+- o buraco onde todos gritam e recebem um animal de estimação;
+- a cidade onde todos andam de costas;
+- a cidade onde ninguém pode abrir a porta à noite, porque são assassinos.
+
+**O que têm em comum (leitura do Claude):** um lugar com uma coisa estranha que toda a gente aceita como normal, quase sempre uma regra que todos cumprem.
+- **Gancho:** a regra ou a coisa estranha, já a acontecer. Diz-se numa frase.
+- **História falsa:** a razão que toda a gente dá para a regra.
+- **Meio:** o Tomi, por uma razão que se percebe e de que gostamos, tem de a quebrar ou de descobrir o porquê.
+- **Twist:** a verdadeira razão da regra. Só essa.
+- **Medo sem mostrar:** vem do silêncio, da espera, de uma sombra, de pancadas na porta. Sem sangue, sem violência gráfica e sem morte mostrada, também quando a ameaça são assassinos.
+- **Variar a razão:** se for sempre "afinal era bondade", adivinha-se. Pode ser pior do que se pensava, ridícula ou culpa de alguém. O estranho pode acabar em espanto ou riso.
+- **Época:** perto de uma data, a regra estranha é dessa data ("nesta aldeia ninguém conta até doze"). Fora das datas, o lugar chega.
+- **Título:** continua "Y si…" ou "Y quién…", por exemplo "Y si en tu ciudad NADIE abriera de noche".
+
 ## Rotação
 - Pelo menos 2 em cada 3 vídeos fora de casa, com amigos ou pessoas da cidade. Casa ou família nunca duas vezes seguidas.
 - Não repetir uma ideia, a categoria dos últimos 3 vídeos, nem o mecanismo da reviravolta do vídeo anterior.

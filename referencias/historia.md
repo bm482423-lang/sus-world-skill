@@ -103,7 +103,7 @@ A tabela é um mapa, não uma lista a cumprir: as linhas opcionais podem faltar,
 As quatro regras dos primeiros 20 segundos (partes 2, 3 e 5) foram escolhidas pelo Bruno a 2026-12-27, para os vídeos novos; horas depois aprovou os quatro pontos do topo, que retiraram a de mostrar algo novo a cada 3 ou 4 s e tornaram opcionais as que não servem os três pontos obrigatórios. Substituem a decisão de 2026-12-26 de não mexer nos inícios. O gancho dos primeiros 3 segundos fica como está; os lugares e o número de personagens ficam livres, até ao máximo de 3 com nome.
 
 ### 0. Antes de escrever: a base [obrigatória, menos o desejo que choca e a última frase primeiro]
-- **Ponto de partida:** uma situação do dia a dia onde acontece logo uma coisa que parece impossível.
+- **Ponto de partida:** de preferência, um lugar com uma regra estranha e meio assustadora que toda a gente cumpre; o twist é a razão da regra (Bruno, 2026-12-27, ver o topo de [temas.md](temas.md)). Também serve uma situação do dia a dia onde acontece logo uma coisa que parece impossível.
 - **No máximo um elemento fantástico,** com uma regra que cabe numa frase curta.
 - **No máximo 3 personagens com nome e um só mistério,** que só se resolve no fim.
 - **O que cada um quer.** Escrever para cada personagem "quer X, mas Y". O que quer para si tem de chocar com o que o Tomi quer. Se alguém só existe para ajudar, explicar ou ensinar, dar-lhe um desejo ou tirá-lo.

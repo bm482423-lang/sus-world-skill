@@ -14,7 +14,7 @@ Tomi (boné verde, camisola amarela), Nacho (afro, camisola vermelha 10), Lu (do
 - Nos planos abertos as personagens ficam à altura das legendas (y 1480): descê-las para y 1740 com `capY` em `post.js`.
 - Rever sempre uma folha com 3 frames por segundo do vídeo inteiro **com legendas**, à procura de palavras por cima de olhos e bocas. No PARAGUAS estavam em 4 planos: corrige-se com `capY` ou apontando a câmara mais abaixo, e refazem-se só esses frames.
 - Legendas de 1–2 palavras, no tempo da voz. A palavra forte leva cor.
-- **Texto maior, para se ler na televisão** (escolha do Bruno, 2026-12-27): legendas a 124, palavra gritada a 170, pergunta final e frase de envio a 130 ou mais, sem passar de 960 de largura (`fit` e `ftxt` em `post.js` tratam disso). Etiquetas com informação importante a 92 ou mais. Como o texto cresceu, rever com mais atenção se tapa olhos e bocas.
+- **Texto maior, para se ler na televisão** (escolha do Bruno, 2026-12-27): legendas a 124, palavra gritada a 170, frase de envio a 130 ou mais, sem passar de 960 de largura (`fit` e `ftxt` em `post.js` tratam disso). Etiquetas com informação importante a 92 ou mais. Como o texto cresceu, rever com mais atenção se tapa olhos e bocas.
 - Marca do canal pequena e transparente num canto superior.
 
 ## Capa e loop

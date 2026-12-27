@@ -11,7 +11,7 @@ O modelo é o vídeo do SANTA. O Bruno disse que é "mais calmo e fixa muito mai
 | 1 | [01 Que história contar](01-que-historia.md) | Escolher a ideia certa | Antes de escolher o tema |
 | 2 | [02 As regras, uma a uma](02-regras.md) | As 12 obrigatórias e as 9 opcionais, com certo, errado e quando passa | Sempre que houver dúvida: é aqui que se decide |
 | 3 | [03 Como se conta](03-como-se-conta.md) | Começo, meio, revelação e final | Enquanto se monta o enredo |
-| 4 | [04 O guião](04-guiao.md) | Escrever as frases, a pergunta, o título e a voz | Ao escrever a narração |
+| 4 | [04 O guião](04-guiao.md) | Escrever as frases, o final, o título e a voz | Ao escrever a narração |
 | 5 | [05 Ritmo, imagem e som](05-ritmo.md) | Conseguir a calma do SANTA no motor | Ao planear os planos, a voz e o som |
 | 6 | [06 Verificar](06-verificar.md) | Testes, por ordem, e o que fazer quando falham | Antes da voz, antes do render e antes de agendar |
 | 7 | [07 Exemplos](07-exemplos.md) | Uma história completa, o SANTA segundo a segundo, vídeos virais e ideias | Sempre que uma parte parecer abstrata |
@@ -35,7 +35,7 @@ E o formato, que não muda de vídeo para vídeo:
 
 - [dois estilos, um de cada vez](01-que-historia.md#dois-estilos-um-de-cada-vez): A, uma pessoa estranha; B, um lugar estranho;
 - gancho nos primeiros 3 segundos;
-- no fim, pergunta pessoal, frase de envio e ponte do loop, por esta ordem;
+- no fim, frase de envio e ponte do loop, por esta ordem, **sem pergunta a quem vê**;
 - voz do SANTA (Roberto);
 - tema que sirva para a data em que o vídeo sai;
 - sem sangue, sem violência gráfica e sem morte mostrada;

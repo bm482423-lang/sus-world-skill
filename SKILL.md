@@ -30,7 +30,7 @@ Ler [resultados](referencias/resultados.md), [temas](referencias/temas.md) e o *
 
 ## Registar, sempre, no fim de cada vídeo
 Atualizar neste repositório, com commit e push para `main`:
-- `referencias/temas.md`: linha nova no topo com [estilo A ou B · categoria · mecanismo · sítio], voz, pergunta pessoal e frase de envio.
+- `referencias/temas.md`: linha nova no topo com [estilo A ou B · categoria · mecanismo · sítio], voz e frase de envio.
 - `referencias/resultados.md`: linha nova, ainda sem números. Anotar o que o Bruno disser que resultou, com a data.
 - `referencias/guioes.md`: o guião, se for um bom exemplo.
 - `motor/`: cenários, personagens e efeitos novos que sirvam para outros vídeos. Sem frames, vozes, músicas nem mp4.

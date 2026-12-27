@@ -31,3 +31,8 @@ Texto em todos: o título, a pergunta pessoal e a frase de envio, iguais às do 
 | Vídeo com mais de 100 MB | O GitHub não aceita. Comprimir para cerca de 90 MB |
 
 O primeiro vídeo curto agendado pelo Metricool sai a 2026-12-25 às 00:00. Falta confirmar se correu bem e se as capas apareceram.
+
+## Série de Shorts no YouTube (escolha do Bruno, 2026-12-27)
+A 2026-12-27 o Studio ainda não dava ao canal a opção de séries (nem "Novo programa" em Criar, nem funcionalidades de programa nas opções da playlist). Ficou pronta uma playlist **privada**, "Sus World: historias de Tomi" (`PLRuSJfcmL2A4`), com os 11 Shorts de histórias publicados até essa data.
+- Quando a opção aparecer (Conteúdo > Playlists > Opções): ativá-la, juntar os Shorts em falta e só então pôr a playlist pública. Só Shorts, nunca as compilações, senão deixa de contar como série.
+- O Studio abre no canal pessoal: mudar para Sus World no menu da conta e voltar ao pessoal no fim.

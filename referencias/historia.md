@@ -97,6 +97,7 @@ Amigo disfarçado, sonho, partida ou câmara oculta, "já estava partido", coinc
 - Cada reviravolta é a frase mais curta, depois de "...".
 - Nunca pedir likes nem follows.
 - **Acabar com uma pergunta pessoal**, que se responde com uma história ou uma opinião e não com uma palavra: "¿A quién le ocultaste algo así?". Curta (até 10 palavras), ligada ao que a personagem viveu, fácil de responder sem contar nada íntimo. Nunca duas opções nem "Comenta una palabra.".
+- **A pergunta também tem de servir para quem vê junto na televisão** (escolha do Bruno, 2026-12-27): deve poder fazer-se em voz alta a quem está ao lado, por exemplo "¿Quién de tu casa haría esto?". 58% do tempo de visualização do canal é na TV, com 1,5 pessoas em média. Não copiar o exemplo: ligar à história.
 - **Logo a seguir, uma frase de envio** com a pessoa certa para esta história: "Mándaselo al amigo que haría esto". Até 8 palavras, diferente em cada vídeo.
 - **Escolher enredos que façam lembrar alguém** (o amigo que dá tudo, a mãe que nunca sai na foto). Se não se consegue dizer a quem se enviaria, trocar de enredo.
 - Fechar com a ponte do loop: 3–7 palavras que continuam para a primeira frase.
@@ -123,5 +124,6 @@ Em espanhol, "Y si…" ou "Y quién…", exatamente uma palavra em MAIÚSCULAS, 
 - [ ] Golpe final e imagem de espanto
 - [ ] Percebe-se só pelas imagens
 - [ ] Pergunta pessoal, sem duas opções nem "Comenta una palabra."
+- [ ] A pergunta pode fazer-se em voz alta a quem está ao lado no sofá
 - [ ] Frase de envio que diz a quem
 - [ ] A ponte liga à primeira frase

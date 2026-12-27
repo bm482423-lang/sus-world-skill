@@ -33,6 +33,7 @@ Com menos de ~14 vídeos, um padrão é uma **pista**, não uma prova. Não muda
 | 12-25 | TODOS (2 dias e meio) | 1335 | 1545 | 293 | 23,9 s | 11,1 s | 24,2% |
 | 12-26 | NIEVE (36 h, ainda a crescer; o Bruno achou-o confuso) | 1281 | 344 | 272 | 16,8 s | 7,8 s | 29,9% |
 | 12-27 | OLVIDARA (12 h, ainda a crescer; primeiro com o teste "tem de fazer sentido") | 1296 | 1306 | 115 | 20,6 s | 10,0 s | 38,7% |
+| 12-27 (16:00) | SOPA (segundo vídeo do mesmo dia, 8 h antes da MONTAÑA; o monstro só queria sal; primeiro com o guia novo e o ritmo calmo, 74,6 s: comparar a retenção com o SANTA e a MONTAÑA) | – | | | | | |
 | 12-28 | MONTAÑA (a montanha responde um ano tarde; primeiro com todas as regras da história e com a voz do Roberto fixa, 72,4 s) | – | | | | | |
 | 12-29 | UVA | – | | | | | |
 | 12-30 | FOTO (62 s; primeiro a sair com o começo e o final novos: comparar os segundos 4 a 12, os comentários e os envios) | – | | | | | |
@@ -45,7 +46,6 @@ Com menos de ~14 vídeos, um padrão é uma **pista**, não uma prova. Não muda
 | 01-06 | MANO (sai uma mão do presente; o presente era ele) | – | | | | | |
 | 01-08 | PARAGUAS (tapa a quem mais precisa; primeiro com pergunta pessoal, frase de envio, 72,8 s, chuva e passagens) | – | | | | | |
 | 01-09 | MALETA | – | | | | | |
-| 01-10 | SOPA (o monstro só queria sal; primeiro com o guia novo e o ritmo calmo, 74,6 s: comparar a retenção com o SANTA e a MONTAÑA) | – | | | | | |
 
 ## Pistas até agora
 - **SANTA:** o vídeo mais visto do canal no YouTube (7437 views, 153 gostos; o melhor antes era a PIZZA, com 4359), mais de 3 vezes o melhor TikTok anterior e o maior tempo médio. No Instagram tem também o maior tempo médio até agora (32,0 s, contra 30,6 s da Ruleta), mas ainda só com 171 views. Mudaram várias coisas ao mesmo tempo (época, personagem conhecida, título no primeiro frame, alguém que sabe o teu segredo), por isso não se sabe qual contou.

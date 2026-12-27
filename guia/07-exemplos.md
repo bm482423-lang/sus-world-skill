@@ -8,7 +8,7 @@
 ## 1. A SOPA, uma história completa
 
 **Título:** Y si un monstruo probara tu SOPA
-**Produzida a 2026-12-27, sai a 2027-01-10. Não repetir.** Serve só de exemplo. O cenário está em `motor/cenarios-extra/sopa/`.
+**Produzida a 2026-12-27, sai a 2026-12-27. Não repetir.** Serve só de exemplo. O cenário está em `motor/cenarios-extra/sopa/`.
 
 A folha do enredo está em [03](03-como-se-conta.md#a-folha-do-enredo).
 

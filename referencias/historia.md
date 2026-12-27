@@ -65,6 +65,8 @@ Duração: cerca de 72 s. Os 10 s a mais em relação aos vídeos antigos são p
 
 **Sete regras de plot twist, escolhidas pelo Bruno a 2026-12-27 ("As sete"), para os vídeos novos.** Vêm do estudo [Como funcionam as histórias com plot twist](https://claude.ai/artifact/7BegwRYJhG7A8C4FaAXjyF), onde estão as fontes: história falsa (parte 0), apego com um gesto (partes 2 e 3), não apontar para a pista (parte 4), resposta falsa aos 20 s (parte 5), momento leve antes do pior (parte 7), acabar a subir (parte 9) e adivinhar também aos 48 s (Método). A ideia que as une: um bom twist não esconde a verdade, dá ao público uma história falsa tão convincente que ninguém procura outra. Quase tudo foi estudado em filmes, livros, contos e anúncios: ver nos nossos números se resulta.
 
+**Mais três, escolhidas pelo Bruno a 2026-12-27 ("As três"), para os vídeos novos.** Vêm da segunda pesquisa do mesmo estudo: ninguém fica solto (parte 0), a explicação falsa chega antes da pista (parte 4) e o final dá mais do que prometeu (parte 8).
+
 As quatro regras dos primeiros 20 segundos (partes 2, 3 e 5) foram escolhidas pelo Bruno a 2026-12-27, para os vídeos novos. Substituem a decisão de 2026-12-26 de não mexer nos inícios. O gancho dos primeiros 3 segundos fica como está; os lugares e o número de personagens ficam livres, até ao máximo de 3 com nome.
 
 ### 0. Antes de escrever: a base
@@ -81,6 +83,14 @@ As quatro regras dos primeiros 20 segundos (partes 2, 3 e 5) foram escolhidas pe
 - **Como:** começar pela revelação e listar as pistas que ela deixa. Depois procurar uma segunda explicação, simples e provável, que sirva para todas. A história falsa também tem de ter perigo, senão ninguém a segue.
 - **Não fazer:** uma história falsa que só o narrador defende. As imagens também a apoiam. As personagens podem enganar-se, mas o narrador nunca mente.
 - **Verificar:** pôr cada pista ao lado da frase falsa. Se alguma não couber, mudar a pista ou a frase.
+
+**Ninguém fica solto.**
+- **Fazer:** cada personagem e cada objeto em destaque tem uma tarefa visível dentro da história falsa.
+- **Porquê:** quem vê desconfia de quem tem destaque a mais para o pouco que faz. É um padrão que se repete quando espectadores contam como adivinharam twists de filmes. Se sobra uma pessoa, é ela a resposta.
+- **Como:** dar a quem está no centro da revelação um papel que pareça completo: a vítima, o rival, quem se engana, quem faz rir. O papel nasce do que essa pessoa quer.
+- **Não fazer:** pôr alguém em cena sem razão, mostrar um objeto que ninguém usa, ou calar uma personagem que devia reagir.
+- **Exemplo:** SANTA, o Nacho já tem o papel de vítima. Por isso ninguém o procura.
+- **Verificar:** tapar o final e dizer para que serve cada personagem e cada objeto em destaque. Quem não tiver resposta denuncia o twist: dar-lhe uma tarefa ou tirá-lo.
 
 ### 1. Gancho (0–5 s)
 - **Fazer:** a coisa impossível está no ecrã antes de 0,5 s, a primeira frase di-la e aos 3 s já há uma segunda pergunta aberta. Começar pelo nome ou pela ação da personagem.
@@ -121,9 +131,10 @@ Exemplo dos primeiros 20 segundos (MUÑECO reescrito, nunca produzido): "El muñ
 - **Nunca apontar para a pista.** Ela aparece uma vez, dentro de uma ação que interessa por outra razão. O que se destaca é lembrado: se o narrador pergunta por uma coisa, o público percebe que ela é importante.
 - **Três maneiras seguras de a esconder à vista:** vê-se na imagem enquanto a voz fala de outra coisa da mesma cena; uma personagem dá-lhe logo uma explicação errada; ou vem no meio de outras coisas, ao lado de uma mais vistosa.
 - **Não fazer:** perguntar por ela, pô-la em MAIÚSCULAS na legenda, aproximar a câmara, repeti-la antes da revelação ou dar-lhe um som próprio. Vale também para o título e para a capa.
+- **A explicação falsa chega antes da pista,** ou no pior caso na mesma cena. Quando a pista aparece, o público já tem uma razão para ela. Damos mais peso à primeira ideia que recebemos; se a pista vem primeiro, durante uns segundos é um mistério e a pessoa repara nela. A razão pode ser só o perigo já mostrado, sem frase própria. No MUÑECO reescrito, primeiro sabe-se que o querem queimar e só depois ele corre encolhido.
 - **Contraexemplos nossos:** MUÑECO, "¿Y por qué se tapa la PANZA?" e "Menos la panza". OLVIDARA, "¿Suerte de qué?" e "una maleta… que no es de nadie".
 - **Exemplo:** ESPEJO, os letreiros, o relógio e a camisola estavam ao contrário desde o início.
-- **Verificar:** para cada pista, escrever as duas explicações: a que parece e a verdadeira. Se só houver uma, não é pista: ou denuncia o final ou não serve. Depois sublinhar no guião todas as perguntas e palavras gritadas: nenhuma pode ser sobre uma pista verdadeira. E confirmar nos stills que a pista se vê bem, para não parecer batota depois.
+- **Verificar:** para cada pista, escrever as duas explicações: a que parece e a verdadeira. Se só houver uma, não é pista: ou denuncia o final ou não serve. Depois sublinhar no guião todas as perguntas e palavras gritadas: nenhuma pode ser sobre uma pista verdadeira. Em cada pista, apontar a frase ou a imagem anterior que já a explica; se não houver, trocar a ordem. E confirmar nos stills que a pista se vê bem, para não parecer batota depois.
 
 ### 5. A pequena resposta é falsa (perto do segundo 20)
 - **Fazer:** dar uma resposta convincente e errada, que abre uma pergunta maior.
@@ -164,6 +175,14 @@ Exemplo dos primeiros 20 segundos (MUÑECO reescrito, nunca produzido): "El muñ
 - **Exemplo:** ZAPATOS, uns sapatos vermelhos cortados aos pedaços na mesa, da cor dos remendos de todos. Percebe-se antes de o narrador falar.
 - **Verificar:** tirar a frase. A imagem chega? Rever as 3 pistas: mudaram de sentido?
 
+**O final dá mais do que prometeu.**
+- **Fazer:** a revelação entrega o que o público queria e mais alguma coisa, ou fá-lo querer algo melhor pelo caminho.
+- **Porquê:** um mau twist promete um carrinho e dá meias. Surpreende, mas quem vê sente que perdeu.
+- **Como:** escrever o que o início promete (salvar, encontrar, descobrir) e o que a história entrega. Se a personagem não recebe o que queria, o público tem de ver, antes do fim, que outra coisa vale mais.
+- **Não fazer:** um truque que anula o que aconteceu antes, ou uma verdade mais pequena do que a que se imaginava. Mais não quer dizer mais complicado: continua a ser uma imagem e uma frase curta.
+- **Exemplo:** ZAPATOS, o Tomi fica sem o presente e recebe uns sapatos vermelhos que valem mais.
+- **Verificar:** escrever o final que o público deseja aos 48 s. Se preferirmos esse ao nosso, mudar o nosso.
+
 ### 9. Golpe final
 - **Fazer:** uma última consequência, curta, que nasce da decisão da personagem.
 - **Exemplo:** ZAPATOS, o presente do Tomi são uns sapatos vermelhos. SANTA, a janela já estava partida.
@@ -186,6 +205,8 @@ Exemplo dos primeiros 20 segundos (MUÑECO reescrito, nunca produzido): "El muñ
 ### Quando duas regras parecem chocar
 - **Pistas justas, mas um final que ninguém adivinha.** Antes da revelação ninguém deve adivinhar; depois, qualquer pessoa encontra as provas.
 - **A revelação responde à pergunta do início, mas há uma resposta aos 20 s.** A dos 20 s é a falsa. A verdadeira só chega no fim.
+- **A explicação falsa vem antes da pista, mas a resposta falsa só chega perto dos 20 s.** A ideia falsa começa com o perigo, até ao segundo 8, e já chega para explicar as primeiras pistas. Aos 20 s alguém di-la ou confirma-a.
+- **O final dá o que o público quer, mas não se adivinha.** O público pode desejar esse final; não pode é prever como chega nem o que traz a mais.
 - **Algo novo a cada 3 ou 4 s, mas uma só regra e um só mistério.** O novo é uma imagem ou um perigo sobre a mesma pergunta, nunca outro poder.
 - **Cada pista pior do que a anterior, mas sem chamar a atenção.** O que cresce é o perigo, não o destaque da pista.
 - **Esconder a pista, mas perceber-se à primeira.** O que tem de ser claro logo é a regra, o perigo e o porquê das ações. O verdadeiro sentido da pista só tem de ser claro na revelação.
@@ -241,8 +262,11 @@ Esta lista só confirma. Não substitui a leitura das partes 0 a 10: em cada par
 - [ ] A revelação provoca uma emoção diferente das últimas 5
 - [ ] Cada personagem quer algo para si
 - [ ] A história falsa está escrita numa frase e explica todas as pistas
+- [ ] Cada personagem e cada objeto em destaque tem uma tarefa na história falsa
+- [ ] Cada pista já tem uma explicação quando aparece
 - [ ] Um gesto cria apego até aos 12 s, e outro para quem está no centro da revelação
 - [ ] A revelação é uma imagem e uma frase curta, sem "No era X… era Y"
+- [ ] O final dá mais do que o início prometeu
 - [ ] A última frase foi escrita primeiro
 - [ ] Tema da época da data de publicação
 - [ ] Mistério claro até aos 3 s

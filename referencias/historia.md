@@ -153,7 +153,7 @@ Exemplo dos primeiros 20 segundos (MUÑECO reescrito, nunca produzido): "El muñ
 - **Como:** usar a própria regra fantástica para fazer rir, ou deixar a personagem acreditar por um instante que resolveu tudo.
 - **Não fazer:** uma piada que não tem que ver com a história ou que quebra o perigo.
 - **Exemplo do tipo de piada:** OLVIDARA, don Ramón queima "la final que perdimos" e pergunta: "¿Cuál final?". Faz rir e ensina a regra.
-- **Verificar:** desenhar a emoção ao longo do vídeo. Tem de subir e descer pelo menos duas vezes.
+- **Verificar:** desenhar a emoção ao longo do vídeo. Contar as mudanças como diz "Mais dopamina", mais abaixo.
 
 ### 8. Grande revelação (50–61 s)
 - **Fazer:** uma imagem e uma frase curta, a mais curta do vídeo, depois de "...". Dar 1 a 2 s de imagem para assentar antes da frase seguinte.
@@ -191,6 +191,26 @@ Exemplo dos primeiros 20 segundos (MUÑECO reescrito, nunca produzido): "El muñ
 - **Esconder a pista, mas perceber-se à primeira.** O que tem de ser claro logo é a regra, o perigo e o porquê das ações. O verdadeiro sentido da pista só tem de ser claro na revelação.
 - **Emoção nova, mas clareza primeiro.** Se a emoção pedir uma explicação longa, trocar de enredo.
 - Em qualquer outro caso, ganha a clareza.
+
+## Mais dopamina: seis regras de ritmo
+O Bruno pediu a 2026-12-27: "quero que os videos tenham mais dopamina, pesquisa como fazer isso". Valem para os vídeos novos. Estudo e fontes, todas de 2026: https://claude.ai/artifact/9bDfyMnbdhzXY9xvawfJPA. As regras são a tradução do Claude para o nosso formato; os números de segundos também. Se chocarem com a clareza, ganha a clareza.
+
+A ideia: dopamina aqui quer dizer vontade de saber o que vem a seguir. Vem de esperar, receber e voltar a esperar, e não de mais cortes, mais luzes ou mais barulho.
+
+1. **A emoção muda de direção a cada 8 a 10 s.** Escrever ao lado de cada frase + (alívio, riso, ternura, esperança) ou − (medo, culpa, tristeza, perda). Num vídeo de 72 s, 6 a 8 mudanças de sinal, e nenhum bloco de mais de 12 s com o mesmo sinal. Na mudança, mudam juntos a indicação de emoção da voz, a música e a cara da personagem.
+   - Porquê: em 33 598 episódios de podcast e 3 381 palestras TED, mais altos e baixos andaram com mais interação; duas experiências confirmaram. Mudanças a mais cansam, dizem os autores.
+2. **Cada pergunta é paga depressa e abre outra.** Até 15 s depois de abrir uma pergunta pequena, dar uma resposta visível, que abre a seguinte. Só o mistério principal espera pelo fim. Isto continua depois do segundo 20.
+   - Verificar: lista "pergunta · segundo em que abre · segundo em que é paga". Uma linha sem pagamento é um buraco. A resposta falsa da parte 5 conta como pagamento.
+3. **Um "por um triz".** Uma vez, de preferência entre os 34 e os 50 s, a personagem quase consegue, e vê-se o que faltou. Não vale se for coincidência.
+4. **Três golpes fortes, o resto respira.** Só o gancho, a primeira reviravolta e a grande revelação levam tudo ao máximo (som forte, tremor, clarão). Antes da revelação, 0,4 a 0,8 s quase em silêncio. Nos outros momentos, um só destes de cada vez.
+   - Cortar só quando a imagem nova traz informação nova. Se não traz, mexer a câmara.
+   - Porquê: em 14 492 vídeos, o estímulo médio teve mais interação do que o pouco e o muito. E o SANTA, o nosso melhor, tem um terço das mudanças bruscas e quase o dobro da variação de volume dos outros.
+5. **Cada plano percebe-se em menos de 1 s.** Uma só coisa importante, grande e perto do centro, com o fundo calmo atrás. A legenda não a tapa. A pista verdadeira continua escondida como diz a parte 4: a coisa importante é a que a história falsa destaca.
+6. **Acabar no pico.** A última imagem nova e mais feliz entra durante a frase de envio, e não antes da pergunta. A pergunta e o envio nunca ficam sobre uma imagem parada.
+
+**Mapa a fazer com o guião, antes da voz:** uma linha por frase, com segundo, sinal da emoção, pergunta aberta ou paga, e imagem nova. As regras 1, 2, 3 e 6 veem-se todas nesse mapa.
+
+**Depois do render:** `python3 ritmo.py video.mp4`, e anotar os dois números em `resultados.md` para comparar com a retenção.
 
 ## Proibido como revelação principal
 Amigo disfarçado, sonho, partida ou câmara oculta, "já estava partido", coincidência pura, ou algo que o espectador não podia suspeitar.
@@ -243,4 +263,8 @@ Esta lista só confirma. Não substitui a leitura das partes 0 a 10: em cada par
 - [ ] Pergunta pessoal, sem duas opções nem "Comenta una palabra."
 - [ ] A pergunta pode fazer-se em voz alta a quem está ao lado no sofá
 - [ ] Frase de envio que diz a quem
+- [ ] Mapa feito: 6 a 8 mudanças de emoção e nenhum bloco igual com mais de 12 s
+- [ ] Cada pergunta pequena é paga em 15 s, no máximo, e abre outra
+- [ ] Um "por um triz" que não é coincidência
+- [ ] A última imagem nova entra durante a frase de envio
 - [ ] A ponte liga à primeira frase

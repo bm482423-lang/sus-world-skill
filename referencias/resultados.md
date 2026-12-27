@@ -50,6 +50,16 @@ Com menos de ~14 vídeos, um padrão é uma **pista**, não uma prova. Não muda
 - **NIEVE:** a história que o Bruno achou confusa tem, nas primeiras 11 h, o menor tempo médio no Instagram (17,1 s) e quase o maior número de saltos (29,4%). Aponta para a regra "tem de fazer sentido", mas são poucas horas.
 - **Pergunta final de duas opções:** quase não traz comentários. A 2026-12-26, 12 vídeos curtos com cerca de 37 500 views tinham 6 comentários e 4 partilhas (as do YouTube não aparecem). O Bruno mandou trocá-la por uma pergunta pessoal mais uma frase de envio, e alongar os vídeos para 70–75 s. Vale para os vídeos feitos a partir de 2026-12-27: comparar comentários, partilhas e tempo médio com os anteriores. O tempo médio em percentagem pode descer só por o vídeo ser mais longo.
 
+## Ritmo medido (`motor/ritmo.py`, 2026-12-27)
+| Vídeo | Mudanças bruscas de imagem | Variação do volume (LRA) | Continuaram a ver no YouTube |
+|---|---|---|---|
+| SANTA | 10 | 5,8 | 75,9% |
+| TODOS | 33 | 3,2 | 69,8% |
+| NIEVE | 30 | 2,6 | 57,2% |
+| MONTAÑA | 32 | 3,8 | ainda não saiu |
+
+Pista, com só 3 vídeos publicados: o melhor é o mais calmo na imagem e o que mais varia no som. Não prova a causa. As regras de "Mais dopamina" entram nos vídeos feitos a partir de 2026-12-27: comparar os segundos 4 a 12, a retenção e o tempo médio.
+
 ## Como ler os números
 - Metricool, `getAnalyticsDataByMetrics`, brandId 8420812.
   - TikTok: TKPO02, TKPO05, TKPO07 views, TKPO08 likes, TKPO09 comentários, TKPO10 partilhas, TKPO13 viu até ao fim, TKPO15 tempo médio.

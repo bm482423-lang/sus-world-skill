@@ -6,17 +6,20 @@ v=np.frombuffer(subprocess.run('ffmpeg -v error -i a/voice.mp3 -f f32le -ac 1 -a
 log=subprocess.run('ffmpeg -i a/voice.mp3 -af silencedetect=-38dB:d=0.12 -f null -',shell=True,capture_output=True,text=True).stderr
 S=list(zip(map(float,re.findall(r'silence_start: ([\d.]+)',log)),map(float,re.findall(r'silence_end: ([\d.]+)',log))))
 KEEP={3.03:.3,11.36:.25,17.0:.25,19.48:.3,20.84:.3,22.6:.45,23.87:.2,24.99:.55,34.47:.3,35.84:.35,37.43:.4,46.93:.7,48.8:.5,50.35:.7,54.02:.3,57.35:.4,60.52:.35,62.1:.35,63.85:.75,66.0:.2,70.29:.2}
-cuts=[]
+# KEEP: início do silêncio na gravação -> pausa que se quer. Mais curta corta-se, mais longa abre-se com silêncio.
+cuts=[];abre=[]
 for a,b in S:
     d=b-a;k=next((x for t,x in KEEP.items() if abs(t-a)<.03),.14)
     if d>k+.03: m=(a+b)/2;cuts.append((m-(d-k)/2,m+(d-k)/2))
+    elif k>d+.03: abre.append(((a+b)/2,k-d))
 cuts.append((72.49,99));out=[];p=0;F=int(.008*SR)
-for a,b in cuts:
+for a,b in sorted(cuts+[(t,t) for t,_ in abre]):
     s=v[int(p*SR):int(a*SR)].copy();s[-F:]*=np.linspace(1,0,F)
     if p>0:s[:F]*=np.linspace(0,1,F)
     out.append(s);p=b
+    if a==b:out.append(np.zeros(int(dict(abre)[a]*SR),np.float32))
 o=np.concatenate(out);SP=1.06
-m=lambda t:(t-sum(max(0,min(t,b)-a) for a,b in cuts))/SP
+m=lambda t:(t-sum(max(0,min(t,b)-a) for a,b in cuts)+sum(e for p,e in abre if t>p))/SP
 o.tofile('a/v.f32');subprocess.run(f'ffmpeg -v error -y -f f32le -ar 48000 -ac 1 -i a/v.f32 -af atempo={SP},highpass=f=70,acompressor=threshold=-20dB:ratio=2.5:attack=8:release=120:makeup=2 -ar 48000 -ac 2 a/voice2.wav',shell=True)
 R=[[w,round(m(a),3),round(m(b),3)] for w,a,b in W]
 json.dump(R,open('words.json','w'),ensure_ascii=False);print(len(o)/SR/SP,len(W));print(' '.join(f'{w}@{a:.2f}' for w,a,b in R))

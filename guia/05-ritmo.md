@@ -1,0 +1,130 @@
+# 5. Ritmo, imagem e som
+
+O Bruno disse que os vídeos estavam "mt corridos" e que o do SANTA "é mais calmo e fixa muito mais as pessoas". Este ficheiro diz de onde vem essa calma e como se consegue no motor.
+
+## O que medimos
+
+| Vídeo | Planos | Cortes | Chicotes | A deslizar | Mudanças bruscas | Continuaram a ver no YouTube |
+|---|---|---|---|---|---|---|
+| **SANTA** | 35 | **0** | 6 | 29 | **10** | **75,9%** |
+| TODOS | 45 | 20 | 8 | 17 | 33 | 69,8% |
+| NIEVE | – | – | – | – | 30 | 57,2% |
+| MONTAÑA | 42 | 33 e 3 passagens | 0 | 6 | 32 | ainda não saiu |
+
+O que isto diz, e o que não diz:
+
+- **O SANTA não tem planos compridos.** Muda de enquadramento a cada 1,7 s, em média. O que ele nunca faz é **cortar**: a câmara viaja de um sítio para o outro à nossa frente.
+- **Quase tudo se passa numa praça.** Só sai dela para o "há três dias".
+- **Também não fala mais devagar:** cerca de 3,3 palavras por segundo, tanto como os outros.
+- **São 3 vídeos publicados.** O tema de Natal pode ter ajudado. É uma pista forte, e não uma prova.
+
+Porque é que deslizar acalma, na nossa leitura: quando a câmara viaja, quem vê sabe sempre onde está. Quando corta, tem de se situar outra vez. Trinta cortes são trinta vezes a perguntar "onde estou?".
+
+## Deslizar, chicotear ou cortar
+
+| Situação | O que se usa | No motor |
+|---|---|---|
+| Mesmo lugar, outra pessoa ou outra coisa | **Deslizar** | `{t:12.1, p:[…], l:[…], d:.45}` |
+| Mesmo lugar, aproximar na emoção | **Deslizar devagar** | `d:.7` ou o próprio `p` para `p2` do plano |
+| Passar de uma sala para a rua ao lado | **Deslizar pela porta ou janela**, se o cenário for um só | `d:.75`, com a abertura no caminho |
+| Mudar de lugar | **Chicote** | `whip:1` |
+| Saltar no tempo | **Chicote** ou **passagem**, ou mudar a luz devagar no mesmo plano | `whip:1`, ou `cut:1,tr:'…'` |
+| Um choque, uma vez por vídeo | **Corte** | `cut:1` |
+
+- **Sem nenhuma marca, o plano desliza.** `d` é o tempo da viagem; se não se escrever, são 0,35 s. No SANTA vai de 0,14 a 0,75 s.
+- **A viagem é em linha reta.** Pode atravessar uma parede ou uma cabeça. Ver um still a meio de cada viagem.
+- **Uma viagem muito grande e muito rápida também conta como mudança brusca.** Se a câmara roda mais de cerca de 60 graus, dar-lhe 0,6 s ou mais.
+- **Os clarões contam.** Cada `fl(…)` no `post.js` pode ser uma mudança.
+
+### Quantas mudanças há para gastar
+
+Máximo 12 no vídeo pronto. Planear para **8 a 10**, porque aparecem sempre uma ou duas que não se esperavam.
+
+Contar antes do render:
+
+```bash
+python3 planos.py story.js post.js
+```
+
+E no mp4:
+
+```bash
+python3 ritmo.py video.mp4
+```
+
+A primeira é uma previsão pelo código. A segunda é a que vale.
+
+### Se der a mais
+
+1. Ver em que segundos estão, na lista que o `ritmo.py` escreve.
+2. No mesmo lugar: tirar `cut:1` e pôr `d:.45`.
+3. Dois clarões seguidos: deixar um.
+4. Uma cena de 2 s noutro lugar: contá-la no lugar principal.
+5. Voltar a renderizar só os frames mudados.
+
+### E se der a menos
+
+Não há mínimo. Mas ver o vídeo sem som: se durante 4 s ninguém mexe a cara, as mãos ou a câmara, falta vida, e não cortes. **Calma não é parado.** No SANTA, enquanto a câmara desliza, o Tomi sorri, gela, sua e treme.
+
+## Um plano de cada vez
+
+- **Uma coisa importante,** grande e perto do centro. Se tenho de escolher para onde olhar, há coisas a mais.
+- **Percebe-se em menos de 1 segundo.** Ver o still durante um segundo, tapar, e dizer o que lá estava.
+- **O fundo não compete:** menos luz, menos cor, desfocado.
+- **A legenda não tapa olhos nem bocas.**
+- **O tamanho segue a emoção:** aberto para situar, médio para agir, próximo para sentir. O plano mais próximo de todos guarda-se para o pior momento.
+
+## O mapa das cenas
+
+Faz-se com o guião pronto, antes da voz. Uma linha por cena, e não por plano:
+
+| Cena | Segundos | Lugar | O que se passa | Como se entra | Gasta |
+|---|---|---|---|---|---|
+| 1 | 0 a 13 | Rua, noite | Gancho, o Nacho entorna, o Tomi dá | (início) | 0 |
+| 2 | 13 a 17 | Cozinha, noite | Cozinha com restos | Desliza pela janela | 0 |
+| 3 | 17 a 24 | Rua, manhã | Tigela cheia, don Ramón | Passagem: amanhece | 1 |
+
+O mapa completo da SOPA está em [07](07-exemplos.md#o-mapa-das-cenas). Se a coluna "Gasta" passar de 10, mudar o mapa agora: é de graça.
+
+## A voz
+
+- **Sempre a mesma:** "Roberto - Natural, Deep", `kv8mm0O10LmmJ1KUHP4L`, modelo `eleven_v4`, uma só take. As definições estão em [imagem e som](../referencias/imagem-e-som.md#voz).
+- **Não acelerar:** `SP=1` em `voice.py`. O modelo da pasta traz outro valor; mudar.
+- **As pausas põem-se em `KEEP`:** o segundo em que o silêncio começa na gravação, e quanto se quer que dure. Se for mais curto do que o gravado, corta; se for mais comprido, abre-o com silêncio.
+
+```python
+KEEP={8.21:1.0, 21.40:1.2, 47.95:1.5}   # segundo na gravação : pausa que se quer
+SP=1
+```
+
+| Onde | Quanto |
+|---|---|
+| Entre frases da mesma cena | 0,25 a 0,45 s |
+| Depois do gancho | 0,8 a 1 s |
+| Quando corre mal | 1 a 1,2 s |
+| Antes da revelação | 0,5 a 1 s |
+| Depois da revelação | 1 a 2 s |
+| Onde a imagem conta sozinha (passos, pancadas) | 1,5 a 3 s |
+
+Se passar de 75 s, cortar frases. Se ficar abaixo de 70, abrir pausas onde a imagem tem o que mostrar, e não encher de texto.
+
+## A música e o silêncio
+
+No SANTA a música **desaparece** quatro vezes: quando o Tomi gela, quando o vidro se parte, na confissão e perto da revelação. O volume dele varia quase o dobro dos outros (5,8 LU contra 2,6 a 3,8). A surpresa ouve-se porque antes não havia nada.
+
+- **Marcar 2 a 4 silêncios** no guião. O maior é antes da revelação.
+- **No silêncio fica um som pequeno:** a colher a pousar, um relógio, um passo.
+- **Um coração a bater mais depressa** é uma boa maneira de subir a tensão sem mexer na imagem (SANTA, dos 31 aos 33 s).
+- **No máximo três sons fortes** no vídeo todo.
+- **A voz ouve-se por cima de tudo.** Se o `voicecheck` falhar, baixa-se o que a tapa, e nunca o limite.
+
+## A luz e o medo
+
+- **Noite não é preto.** Azul escuro, e uma cor quente onde está o Tomi.
+- **O estranho entra no quadro já lá estando.** A câmara desliza e a sombra está ao fundo.
+- **Devagar.** O que assusta mexe-se menos do que os outros.
+- **Mostrar uma parte só:** uma pata, uma sombra, um olho. É mais barato de fazer e mete mais medo.
+
+## Antes do render
+
+Ver uma folha de stills com o meio de cada plano **e o meio de cada viagem**. Depois seguir a [verificação B](06-verificar.md#b-antes-do-render).

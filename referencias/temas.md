@@ -27,7 +27,7 @@
 | sai a 2026-12-26 | Y quién llora dentro de la bola de NIEVE | família/pai · o desconhecido era o pai · praça de Natal | sem registo | MAMÁ o PAPÁ |
 | sai a 2026-12-25 | Y si TODOS se congelaran menos tú | melhor amigo · o vilão era o salvador · praça | David - Deep, Attractive, Mysterious | QUEDARTE o HUIR |
 | 2026-12-24 | Y si cuatro amigos tuvieran UNA sola sombra (compilação) | amigos · a sombra é o Tomi já velho · fogueira | El Faraon 2 - Abuelo Narrador De Historias | LLAMAR o ESPERAR |
-| 2026-12-23 | Y si SANTA supiera tu secreto | melhor amigo · amigo disfarçado (agora proibido) · praça | sem registo | confesar o huir |
+| 2026-12-23 | Y si SANTA supiera tu secreto | melhor amigo · amigo disfarçado (agora proibido) · praça | Roberto, Natural, Deep (`kv8mm0O10LmmJ1KUHP4L`) | confesar o huir |
 | 2026-12-05 | MERIENDA a un penal | | | |
 | 2026-12-04 | PERRO con otra familia | | | |
 | 2026-12-03 | CAMBIO de más | | | |

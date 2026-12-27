@@ -38,6 +38,16 @@ Tomi vê um encapuzado a chorar numa bola de neve; ele tem a praça de Tomi nas 
 
 Mais simples: a bola só mostra, em direto, a pessoa de quem se tem saudades. Tomi vê alguém a chorar, percebe pela terceira caneca que é o pai, e tem de escolher entre guardar a bola ou dá-la.
 
+## Quatro regras contra histórias previsíveis
+O Bruno escolheu as quatro a 2026-12-27, para os vídeos novos. Vêm das skills de clichés e de finais de [jwynia/agent-skills](https://github.com/jwynia/agent-skills) e da skill de storytelling de [artemnovitckii/content-skills](https://github.com/artemnovitckii/content-skills). Não substituem o teste "tem de fazer sentido": se chocarem com a clareza, ganha a clareza.
+
+1. **Fugir às nossas últimas revelações.** Antes de escolher o enredo, listar as revelações dos últimos 5 vídeos (tabela em [temas.md](temas.md)). A nova tem de provocar outra emoção: culpa, riso, susto, orgulho. Em 13 dos 14 guiões guardados até esta data, o que parecia mau era carinho, ajuda ou tristeza escondida.
+2. **Cada personagem quer algo para si.** Ninguém existe só para ajudar ou ensinar o Tomi. O que cada um quer choca com o que o Tomi quer.
+3. **Mostrar a revelação, sem a explicar duas vezes.** Uma imagem e uma frase curta. Não usar "No era X… era Y", que está em 10 dos 14 guiões.
+4. **Escrever primeiro a última frase.** Decidir o fim e a ponte do loop, depois construir o meio até lá.
+
+Exemplo das quatro juntas (só texto, nunca produzido): os sapatos repetem o que o dono fez nesse dia. O Tomi persegue os seus e parece ter medo de ficar sem presente, mas eles vão até ao caixote onde ele escondeu os do Nacho. "Fui YO." Depois os do Nacho andam até à carta que ele roubou ao Tomi. Queriam os dois a mesma bicicleta.
+
 ## O que a história precisa
 - **Ponto de partida:** uma situação do dia a dia onde acontece logo uma coisa que parece impossível. No máximo um elemento fantástico, com uma regra clara.
 - **Abertura:** a coisa impossível está no ecrã antes de 0,5 s, a primeira frase di-la e aos 3 s já há uma segunda pergunta aberta. Não apresentar o sítio antes.
@@ -64,7 +74,7 @@ Os 10 s a mais são para mostrar a regra, o porquê das ações e a revelação 
 Amigo disfarçado, sonho, partida ou câmara oculta, "já estava partido", coincidência pura, ou algo que o espectador não podia suspeitar.
 
 ## Método
-1. Escrever 5 enredos, cada um em 3 frases: começo, primeira reviravolta e grande revelação.
+1. Listar as revelações dos últimos 5 vídeos e a emoção de cada uma. Depois escrever 5 enredos com outra emoção, cada um em 3 frases: começo, primeira reviravolta e grande revelação.
 2. Para cada um, escrever os 3 finais que alguém adivinharia aos 22 s. Se a revelação for um deles, deitar fora ou virar outra vez.
 3. Dar nota de 1 a 5 a espanto, clareza, emoção e imagem. Só avança um com 5 em clareza e 4 ou mais no resto.
 4. Resumir numa frase, como quem conta a um amigo. Se for preciso explicar a regra duas vezes, simplificar.
@@ -83,6 +93,10 @@ Em espanhol, "Y si…" ou "Y quién…", exatamente uma palavra em MAIÚSCULAS, 
 
 ## Verificar antes de gravar a voz
 - [ ] Passou o teste "tem de fazer sentido", com uma frase do guião a provar cada resposta
+- [ ] A revelação provoca uma emoção diferente das últimas 5
+- [ ] Cada personagem quer algo para si
+- [ ] A revelação é uma imagem e uma frase curta, sem "No era X… era Y"
+- [ ] A última frase foi escrita primeiro
 - [ ] Tema da época da data de publicação
 - [ ] Mistério claro até aos 3 s
 - [ ] 3 pistas

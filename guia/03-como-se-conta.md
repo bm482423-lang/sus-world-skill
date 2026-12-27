@@ -28,7 +28,6 @@ Preencher isto antes de escrever uma frase de guião. Cada linha leva uma frase 
 | 8 | **Pistas (1 a 3) e a explicação falsa de cada uma** | O saleiro não deita nada: está a cozinhar com restos. A colher largada: detestou |
 | 9 | **Porque acaba bem ou mal** | O monstro dá-lhe o que falta, e prova |
 | 10 | **Emoção da revelação** | Riso, depois do medo |
-| 11 | **A quem se envia** | A quem põe sal em tudo |
 
 Se uma linha precisar de duas frases, parar aqui. O problema é do enredo, e fica mais caro a cada passo.
 
@@ -43,8 +42,8 @@ Os tempos são orientação. Um vídeo com o gesto aos 10 s ou a revelação aos
 | 14 a 30 | **Corre mal, por causa do que ele fez** | A tigela do Tomi amanhece cheia. "Hoy viene por TI" |
 | 30 a 47 | **O perigo aproxima-se devagar** | Passos, uma porta, outra porta, três pancadas, uma pata |
 | 47 a 54 | **Revelação, com silêncio antes e tempo depois** | O saleiro. "Le falta SAL" |
-| 54 a 68 | **O que muda a seguir** | O monstro come tudo. Um bilhete em cada porta |
-| 68 a 73 | **Envio e ponte** | "Mándaselo al que siempre pide más sal." |
+| 54 a 71 | **O que muda a seguir** | O monstro come tudo. Um bilhete em cada porta |
+| 71 a 73 | **Ponte** | "Y esta noche, no lo olvides…" |
 
 ## O começo (0 a 14 s)
 
@@ -198,9 +197,9 @@ Quem vê quer saber como ficou o Tomi. Uma cena chega: o monstro come tudo. Se h
 
 Pode acabar em riso, espanto, orgulho, alívio ou num arrepio. Só não pode acabar em pena e mais nada. Se a revelação é triste, falta um passo: alguém faz alguma coisa por causa dela.
 
-### Os últimos 5 segundos
+### Os últimos segundos
 
-Frase de envio e ponte, sem pergunta a quem vê, por cima de imagens que ainda contam: o povo a ler os bilhetes, o monstro a lavar a tigela. Nunca sobre um ecrã parado. Como se escrevem está em [04](04-guiao.md).
+Só a ponte do loop, sem falar com quem vê, por cima de imagens que ainda contam: o povo a ler os bilhetes, o monstro a lavar a tigela. Nunca sobre um ecrã parado. Como se escreve está em [04](04-guiao.md).
 
 ## Quando duas regras parecem chocar
 

@@ -66,7 +66,7 @@ O que já correu mal, porque correu mal e como se arranja. Quando um vídeo novo
 ### Duas opções e "Comenta una palabra"
 - **O que aconteceu:** 12 vídeos com cerca de 37 500 views tiveram 6 comentários.
 - **Regra:** R12.
-- **Como seria hoje:** nenhuma pergunta no fim, só a frase de envio e a ponte.
+- **Como seria hoje:** nenhuma pergunta nem pedido no fim, só a ponte.
 
 ## No som e na imagem
 

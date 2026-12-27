@@ -35,7 +35,7 @@ E o formato, que não muda de vídeo para vídeo:
 
 - [dois estilos, um de cada vez](01-que-historia.md#dois-estilos-um-de-cada-vez): A, uma pessoa estranha; B, um lugar estranho;
 - gancho nos primeiros 3 segundos;
-- no fim, frase de envio e ponte do loop, por esta ordem, **sem pergunta a quem vê**;
+- no fim, só a ponte do loop, **sem pergunta a quem vê e sem pedir para mandar o vídeo a alguém**;
 - voz do SANTA (Roberto);
 - tema que sirva para a data em que o vídeo sai;
 - sem sangue, sem violência gráfica e sem morte mostrada;

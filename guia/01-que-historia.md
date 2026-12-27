@@ -210,5 +210,4 @@ Na segunda, o problema não são as frases. É a história.
 - O final só funciona se uma personagem explicar.
 - O twist podia ser tirado, e a história ficava igual.
 - O Tomi não faz nada: só vê acontecer.
-- Não se consegue dizer a quem se enviaria.
 - É parecida com uma da lista "não repetir" da memória.

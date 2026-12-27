@@ -18,9 +18,9 @@ A folha do enredo está em [03](03-como-se-conta.md#a-folha-do-enredo).
 
 "Num povoado, todos deixam sopa à porta para o monstro não entrar, e uma noite ele não come a do Tomi. Entra mesmo em casa dele, mas é para lhe trazer sal."
 
-### O guião (165 palavras)
+### O guião (158 palavras)
 
-O vídeo que saiu tinha ainda uma pergunta ao público antes da frase de envio. Já não se usa, por isso está aqui sem ela.
+O vídeo que saiu tinha ainda, antes da ponte, uma pergunta ao público e uma frase a pedir para o mandar a alguém. Já não se usam, por isso está aqui sem elas.
 
 As pausas e os sons estão entre parênteses e não contam.
 
@@ -40,12 +40,11 @@ As pausas e os sons estão entre parênteses e não contam.
 > Tomi le echa un poquito… ¡y el monstruo se la toma TODA! *(0,8 s)*
 > Al otro día, cada puerta amanece con una nota. "Más ajo." "Menos cebolla."
 > Y la de don Ramón: "Usted… ya NO cocine." *(0,8 s)*
-> Mándaselo al que siempre pide más sal.
 > Y esta noche, no lo olvides…
 
 Loop: "Y esta noche, no lo olvides… en este pueblo todos dejan SOPA en la puerta…"
 
-Com indicações de emoção: `[curious]` no início, `[softly]` em "Tomi le da su plato", `[nervous]` no don Ramón, `[whispers]` de "Esa noche" a "los ojos", voz calma e séria em "Le falta SAL", `[warmly]` na frase de envio.
+Com indicações de emoção: `[curious]` no início, `[softly]` em "Tomi le da su plato", `[nervous]` no don Ramón, `[whispers]` de "Esa noche" a "los ojos", voz calma e séria em "Le falta SAL", `[softly]` na ponte.
 
 ### O mapa das cenas
 
@@ -91,7 +90,7 @@ Os números são inventados e servem para mostrar a forma. Não há nenhum `cut`
 | R8 pesquisa | 2026-12-27: há vídeos de deixar sopa ou comida para um monstro. Um deles ("You Leave Warm Soup On Your Porch Before 7 PM") tem a mesma regra e um final triste. Não encontrei nenhum com um monstro esquisito com a comida |
 | R9 revelação | O saleiro na mesa. "Le falta SAL", 3 palavras |
 | R10 calma | 3 ou 4 mudanças previstas |
-| R11 texto | 165 palavras e 7 pausas de 1 s ou mais, a contar com os passos, a colher e as pancadas |
+| R11 texto | 158 palavras e 7 pausas de 1 s ou mais, a contar com os passos, a colher e as pancadas |
 | R12 formato | Tudo "sim". Sopa quente fica bem no inverno |
 
 **Opcionais usadas:** resposta falsa (T3), porque sem ela a tigela cheia não assustava. Momento leve (T6), o rebuçado, porque a seguir vem a noite. Golpe final (T8), o bilhete do don Ramón, porque dá a gargalhada e fecha a história.

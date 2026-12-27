@@ -12,7 +12,7 @@ Pedido do Bruno (2026-12-24): agendar cada vídeo novo para a próxima meia-noit
 4. **TikTok pelo Buffer** (canal 6b082aec8541f09ecbaf049e): `upload_asset` com o link e depois `create_post`, schedulingType automatic, mode customScheduled, título em metadata.tiktok.title, thumbnailOffset 0.
 5. Confirmar nos dois calendários. No dia seguinte, confirmar que saiu nos três canais e que a capa apareceu.
 
-Texto em todos: o título e a frase de envio, iguais aos do vídeo. Sem pergunta (Bruno, 2026-12-27), sem "Comenta una palabra." nem hashtags. (Os posts já agendados ficam como estão.)
+Texto em todos: só o título, igual ao do vídeo. Sem pergunta nem "Mándaselo a…" (Bruno, 2026-12-27), sem "Comenta una palabra." nem hashtags. (Os posts já agendados ficam como estão.)
 
 ## Regras
 - Nunca dois vídeos no mesmo dia, nem o mesmo vídeo no mesmo canal pelos dois serviços.

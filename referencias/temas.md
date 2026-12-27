@@ -15,7 +15,7 @@ Pedido do Bruno, 2026-12-27. **A**, uma pessoa que faz uma coisa estranha; **B**
 ## Já feitos (o último feito primeiro)
 A linha nova entra sempre no topo, com o estilo a negrito.
 
-| Data | Vídeo | [estilo · categoria · mecanismo · sítio] | Voz | Frase de envio (os antigos têm também a pergunta final, que já não se usa) |
+| Data | Vídeo | [estilo · categoria · mecanismo · sítio] | Voz | Final (só nos antigos: pergunta e frase de envio, que já não se usam; nos novos pôr "–") |
 |---|---|---|---|---|
 | sai a 2026-12-28 16:00 | Y quién te MIDE cada mañana | **A** · estranho, homem alto que mede · não media para um caixão: a fita rouba altura ao Tomi e dá-a ao homem; o Tomi mede-o a ele e recupera-a · rua com nevoeiro e oficina de alfaiate à noite | Roberto - Natural, Deep (`kv8mm0O10LmmJ1KUHP4L`) | ¿Quién de tu casa ya es más alto que tú? · Mándaselo al más bajito de tu grupo. |
 | sai a 2026-12-27 (16:00) | Y si un monstruo probara tu SOPA | **B** · aldeia/monstro · não vinha comer o Tomi, vinha trazer o sal que faltava à sopa · rua à noite com neve e cozinha | Roberto - Natural, Deep (`kv8mm0O10LmmJ1KUHP4L`) | ¿Quién de tu casa cocina peor que don Ramón? · Mándaselo al que siempre pide más sal. |

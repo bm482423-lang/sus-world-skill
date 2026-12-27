@@ -12,7 +12,7 @@ Com menos de ~14 vídeos, um padrão é uma **pista**, não uma prova. Não muda
 - 2026-12-27: os vídeos são "mt corridos e n fazem mt sentido"; o do SANTA "é mais calmo e fixa muito mais as pessoas". Aprovou os quatro pontos, agora no [guia](../guia/00-comecar-aqui.md).
 
 ## O que o Bruno acha que funciona melhor, por confirmar nos números
-- 2026-12-27: histórias estranhas e meio assustadoras (a cidade onde todos andam de costas, o gigante adormecido). Ver o topo de [temas.md](temas.md). Marcar na tabela os vídeos deste tipo e comparar.
+- 2026-12-27: histórias estranhas e meio assustadoras (a cidade onde todos andam de costas, o gigante adormecido). No mesmo dia achou esse molde muito visto e pediu para alternar dois estilos, A (uma pessoa estranha) e B (um lugar estranho); disse também que "coisas assustadoras aumentam" o público. Marcar o estilo de cada vídeo e comparar. Ver [temas.md](temas.md).
 
 ## Números (lidos a 2026-12-24; SANTA no YouTube e MERIENDA a 2026-12-25; SANTA, TODOS, NIEVE, OLVIDARA e Compilação a 2026-12-27, 11:36)
 "–" quer dizer sem dados. "Saltaram" é quem saiu nos primeiros 3 s no Instagram.

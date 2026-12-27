@@ -33,6 +33,7 @@ São os quatro pontos que o Bruno aprovou a 2026-12-27.
 
 E o formato, que não muda de vídeo para vídeo:
 
+- [dois estilos, um de cada vez](01-que-historia.md#dois-estilos-um-de-cada-vez): A, uma pessoa estranha; B, um lugar estranho;
 - gancho nos primeiros 3 segundos;
 - no fim, pergunta pessoal, frase de envio e ponte do loop, por esta ordem;
 - voz do SANTA (Roberto);
@@ -65,7 +66,9 @@ Exemplo: uma pista escondida que torna a história mais surpreendente, mas confu
 - **Corte:** a imagem salta de repente (`cut:1` no motor).
 - **Chicote:** a câmara roda muito depressa para mudar de lugar (`whip:1`).
 - **Mudança brusca:** o que `motor/ritmo.py` conta no vídeo pronto: cortes fortes, clarões, chicotes, mudanças súbitas de cor.
-- **Regra estranha:** aquilo que toda a gente daquele lugar cumpre.
+- **Estilo A e estilo B:** uma pessoa que faz uma coisa estranha, ou um lugar onde acontece uma. Alternam.
+- **Premissa:** a coisa estranha, dita numa frase, sem o final.
+- **Regra estranha:** a coisa estranha que acontece sempre igual. No A é o gesto da pessoa; no B, o que o lugar faz.
 - **História falsa:** o que o público acredita até à revelação.
 - **Revelação ou twist:** o momento em que se percebe a verdade. Há só um.
 - **Golpe final:** uma última consequência, depois da revelação. É opcional.
@@ -74,7 +77,7 @@ Exemplo: uma pista escondida que torna a história mais surpreendente, mas confu
 ## O caminho, do zero ao vídeo
 
 1. Data livre e época. ([SKILL.md](../SKILL.md), passo 1)
-2. Cinco ideias em três frases cada, e escolher uma. (ficheiro 01)
+2. Ver se hoje é estilo A ou B. Cinco ideias em três frases cada, procurar cópias, e escolher uma. (ficheiro 01)
 3. Montar o enredo na folha do ficheiro 03.
 4. **Contar a história em duas frases simples.** Se não couber, simplificar.
 5. Escrever o guião. (ficheiro 04)

@@ -1,0 +1,9 @@
+# Tailor's cutting table 1.7 x 0.8, top at 0.90, with drawers, cloth, spools and a pin cushion
+tablero = box(1.70,0.82,0.09, at=(0,0,0.855)) | bevel("all",0.025,2) | mat("tablero", color=(0.70,0.42,0.26))
+cuerpo = box(1.50,0.66,0.56, at=(0,0,0.53)) | cut(union([box(0.68,0.10,0.20, at=(x,-0.33,z)) for x in [-0.37,0.37] for z in [0.66,0.40]])) | mat("cuerpo", color=(0.46,0.27,0.22))
+cajones = union([box(0.62,0.08,0.15, at=(x,-0.32,z)) | bevel("all",0.015) for x in [-0.37,0.37] for z in [0.66,0.40]]) | mat("cajon", color=(0.60,0.36,0.24))
+thin_tirador = union([sphere(0.032,segs=14,at=(x,-0.38,z)) for x in [-0.37,0.37] for z in [0.66,0.40]]) | mat("tirador", color=(0.96,0.76,0.30))
+patas = union([cone(0.045,0.06,0.28,segs=20,at=(x,y,0.14)) for x in [-0.66,0.66] for y in [-0.26,0.26]]) | mat("pata", color=(0.38,0.22,0.18))
+tela = union([box(0.52,0.86,0.025, at=(-0.52,-0.01,0.912)) | bevel("all",0.008), box(0.52,0.025,0.30, at=(-0.52,-0.43,0.77)) | bevel("all",0.008)]) | mat("tela", color=(0.58,0.20,0.32))
+hilos = union([cyl(0.05,0.10,segs=20,at=(0.66,0.20,0.97)), cyl(0.05,0.10,segs=20,at=(0.52,0.27,0.97))]) | mat("hilo", color=(0.24,0.62,0.62))
+thin_carrete = union([cyl(0.065,0.02,segs=20,at=(x,y,z)) for (x,y) in [(0.66,0.20),(0.52,0.27)] for z in [0.912,1.028]]) | mat("carrete", color=(0.95,0.84,0.62))

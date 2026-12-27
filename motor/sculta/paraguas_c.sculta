@@ -1,0 +1,8 @@
+# Closed umbrella: handle bottom at z=0
+_n = 48
+def _ring(r, k, tw) = [((r*(1+k*cos(8*i*2*pi/_n)))*cos(i*2*pi/_n+tw), (r*(1+k*cos(8*i*2*pi/_n)))*sin(i*2*pi/_n+tw)) for i in range(_n)]
+tela_a = loft([(0.42,_ring(0.10,0.30,0.0)),(0.50,_ring(0.115,0.26,0.1)),(0.75,_ring(0.105,0.22,0.35)),(0.82,_ring(0.075,0.10,0.45)),(0.89,_ring(0.10,0.18,0.5)),(1.10,_ring(0.08,0.18,0.7)),(1.40,_ring(0.03,0.1,0.95))]) | mat("rojo", color=(0.93,0.13,0.17))
+cinta = torus(0.078, 0.022, segs=28, rings=10, at=(0,0,0.82)) | mat("cinta", color=(1.0,0.82,0.2))
+thin_palo = cyl(0.022, 1.36, segs=14, z0=0.14) | mat("palo", color=(0.80,0.83,0.90))
+tip = union([cone(0.035, 0.016, 0.16, segs=16, at=(0,0,1.48)), sphere(0.045, segs=16, at=(0,0,1.40))]) | mat("remate", color=(1.0,0.82,0.2))
+mango = union([tube([(0,0,0.30),(0,0,0.10),(0.02,0,0.03),(0.08,0,0.0),(0.14,0,0.03),(0.16,0,0.10)], r=0.038), sphere(0.042, segs=14, at=(0.16,0,0.10)), sphere(0.04, segs=14, at=(0,0,0.30))]) | mat("madera", color=(0.62,0.34,0.14))

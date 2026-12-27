@@ -12,6 +12,7 @@
 ## Já feitos (mais recente primeiro)
 | Data | Vídeo | [categoria · mecanismo · sítio] | Voz | Pergunta e frase de envio |
 |---|---|---|---|---|
+| sai a 2027-01-08 | Y quién necesita un PARAGUAS en pleno sol | pessoa da cidade, a doña Meche que ajuda as crianças a atravessar · o guarda-chuva não a protegia do que estava por cima: tapava-a porque era quem mais precisava (tristeza escondida, último dia de trabalho, trocada por um semáforo) · esquina da escola | Camilo - Spanish Friendly Narrator (`VDgmHvDX3FGlfm5y206M`) | ¿A quién deberías preguntarle hoy cómo está? · Mándaselo a quien siempre te hace reír. |
 | sai a 2027-01-06 | Y si de tu regalo de Reyes saliera una MANO | desconhecida, a Mar do farol · o herói não recebeu o presente, ele ERA o presente: a carta dela pedia um amigo · passeio marítimo, quarto no farol e ilha | David C - Viral Storytelling (`qRUgOhnxGASxirG4fKjv`) | ENTRAR o CERRARLA |
 | sai a 2027-01-04 | Y si tus ZAPATOS se fueran sin ti | vizinho, o sapateiro rabugento don Chema · os sapatos não fugiam: foram encher a janela vazia dele, porque cortou os seus sapatos vermelhos para remendar os de todos · rua das janelas e oficina na noite de Reis | Ruva - Narrador mexicano natural (`BgSuJ0Hy2FCBCixYWq4c`) | DEJARLOS o LLEVÁRTELOS |
 | sai a 2027-01-05 | Y quién DESAPARECE al partir la rosca de Reyes | amiga Lu · não roubava a rosca, pedia ajuda: estava invisível há um ano porque escondeu o bonequinho por não ter dinheiro · mesa na rua em frente à padaria | Picaiola - Warm, Clear (`MMg50Rq1jyJ5ngEK4Yvg`) | DESAPARECER o QUEDARTE |

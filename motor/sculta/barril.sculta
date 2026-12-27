@@ -1,0 +1,7 @@
+# Wooden barrel 1.02 tall, belly radius 0.46, with iron hoops and a lid sunk in the rim
+_c = revolve([(0,0),(0.35,0),(0.415,0.20),(0.455,0.40),(0.46,0.51),(0.455,0.62),(0.415,0.82),(0.35,1.02),(0.30,1.02),(0.30,0.95),(0,0.95)],segs=48)
+_j = union([box(0.10,0.022,1.2, at=(0.465*cos(i*pi/8),0.465*sin(i*pi/8),0.5), rot=(0,0,i*22.5)) for i in range(16)])
+duelas = _c | cut(_j) | mat("duela", color=(0.66,0.40,0.22))
+aros = union([pipe(0.392,0.34,0.075) | move(0,0,0.075), pipe(0.462,0.40,0.075) | move(0,0,0.30), pipe(0.462,0.40,0.075) | move(0,0,0.65), pipe(0.392,0.34,0.075) | move(0,0,0.87)]) | mat("aro", color=(0.30,0.32,0.44))
+thin_remaches = union([sphere(0.022,segs=10,at=(0.468*cos(a*pi/180),0.468*sin(a*pi/180),z)) for a in [250,290] for z in [0.34,0.69]]) | mat("remache", color=(0.78,0.80,0.90))
+tapa = cyl(0.31,0.05,segs=40,at=(0,0,0.955)) | mat("tapa", color=(0.50,0.29,0.16))

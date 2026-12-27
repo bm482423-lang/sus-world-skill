@@ -1,14 +1,16 @@
 import * as T from 'three';
 export const INKC=0x2b1d1a;
+// Fog for the ink outlines; the set gives it the same values as scene.fog
+export const NIEBLA={c:{value:new T.Color('#8a96c2')},n:{value:1e3},f:{value:2e3}};
 const grad=(()=>{const d=new Uint8Array([120,120,120,255,205,205,205,255,255,255,255,255]);const t=new T.DataTexture(d,3,1);t.minFilter=t.magFilter=T.NearestFilter;t.needsUpdate=true;return t;})();
 const outM=new Map();
-function outMat(w){if(!outM.has(w)){const m=new T.ShaderMaterial({side:T.BackSide,uniforms:{w:{value:w},col:{value:new T.Color(INKC)}},vertexShader:`attribute vec3 sn;uniform float w;void main(){
+function outMat(w){if(!outM.has(w)){const m=new T.ShaderMaterial({side:T.BackSide,uniforms:{w:{value:w},col:{value:new T.Color(INKC)},fc:NIEBLA.c,fn:NIEBLA.n,ff:NIEBLA.f},vertexShader:`attribute vec3 sn;uniform float w;varying float vz;void main(){
 #ifdef USE_INSTANCING
 mat4 M=modelViewMatrix*instanceMatrix;
 #else
 mat4 M=modelViewMatrix;
 #endif
-vec4 p=M*vec4(position,1.);vec3 n=normalize(mat3(M)*sn);p.xyz+=n*w*clamp(-p.z*.13,.35,2.2);gl_Position=projectionMatrix*p;}`,fragmentShader:`uniform vec3 col;void main(){gl_FragColor=vec4(col,1.);
+vec4 p=M*vec4(position,1.);vec3 n=normalize(mat3(M)*sn);p.xyz+=n*w*clamp(-p.z*.13,.35,2.2);vz=-p.z;gl_Position=projectionMatrix*p;}`,fragmentShader:`uniform vec3 col,fc;uniform float fn,ff;varying float vz;void main(){gl_FragColor=vec4(mix(col,fc,smoothstep(fn,ff,vz)),1.);
 #include <colorspace_fragment>
 }`});outM.set(w,m);}return outM.get(w);}
 function smooth(g){const p=g.attributes.position,n=g.attributes.normal,m=new Map(),k=i=>`${p.getX(i).toFixed(3)},${p.getY(i).toFixed(3)},${p.getZ(i).toFixed(3)}`;

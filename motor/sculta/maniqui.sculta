@@ -1,0 +1,8 @@
+# Child-size tailor's dummy, 1.56 tall: faceless wooden ball head, stitched torso, turned stand with three feet
+cabeza = sphere(0.36,segs=40) | scale(1.0,0.96,1.0) | move(0,0,1.20) | mat("cabeza", color=(0.95,0.84,0.66))
+thin_costura = union([torus(0.362,0.008,segs=48,rings=8,at=(0,0,1.20),rot=(90,0,90)) | scale(1,0.96,1), torus(0.363,0.008,segs=48,rings=8,at=(0,0,1.20))| scale(1,0.96,1)]) | mat("costura", color=(0.62,0.42,0.28))
+cuello = cyl(0.10,0.10,segs=24,at=(0,0,0.83)) | mat("cuello", color=(0.56,0.33,0.18))
+torso = revolve([(0,0.36),(0.20,0.36),(0.235,0.42),(0.225,0.56),(0.20,0.68),(0.16,0.77),(0.10,0.81),(0,0.81)],segs=40) | scale(1.06,0.86,1) | mat("tela", color=(0.66,0.24,0.30))
+thin_puntadas = union([box(0.05,0.02,0.014, at=(0,-0.203+0.012*abs(i-1),0.44+i*0.085)) for i in range(4)] + [box(0.014,0.02,0.33, at=(0,-0.196,0.575), rot=(5,0,0))]) | mat("hilo", color=(1.0,0.95,0.84))
+pomo = union([sphere(0.075,segs=20,at=(0.26,0,0.70)), sphere(0.075,segs=20,at=(-0.26,0,0.70))]) | mat("pomo", color=(0.56,0.33,0.18))
+pie = union([cyl(0.035,0.30,segs=20,at=(0,0,0.23)), sphere(0.07,segs=20,at=(0,0,0.20))] + [tube([(0,0,0.13),(0.14*cos(a*pi/180),0.14*sin(a*pi/180),0.11),(0.26*cos(a*pi/180),0.26*sin(a*pi/180),0.03)], r=0.032) for a in [90,210,330]]) | mat("pie", color=(0.42,0.24,0.15))

@@ -1,0 +1,3 @@
+# Notebook open, 1.0 x 0.66, lying flat, pages slightly arched (the writing is a texture on top at z 0.075)
+tapas = box(1.06,0.72,0.02, at=(0,0,0.01)) | bevel("vertical",0.03) | mat("tapa", color=(0.30,0.12,0.22))
+hojas = union([box(0.49,0.66,0.05, at=(-0.248,0,0.044)) | bevel("all",0.01), box(0.49,0.66,0.05, at=(0.248,0,0.044)) | bevel("all",0.01)]) | mat("hoja", color=(0.98,0.93,0.78))

@@ -26,7 +26,7 @@ function put(key,x,y,z,draw,sig,o={}){if(DRY)return;const b=board(key);b.used=1;
   if(!b.tex[q]){const c=document.createElement('canvas');c.width=Math.round(CW*q);c.height=Math.round(CH*q);const t=new T.CanvasTexture(c);t.colorSpace=T.SRGBColorSpace;t.generateMipmaps=true;t.minFilter=T.LinearMipmapLinearFilter;t.anisotropy=4;b.tex[q]={c,t,g:c.getContext('2d')};}
   const u=b.tex[q];if(b.sig[q]!==sig){b.sig[q]=sig;u.g.setTransform(q,0,0,q,0,0);draw(u.g);u.t.needsUpdate=true;}
   b.mesh.material.map=u.t;b.mesh.customDepthMaterial.map=u.t;b.mesh.position.set(x,y,z);b.mesh.rotation.set(0,Math.atan2(cam.position.x-x,cam.position.z-z),0);if(o.rz)b.mesh.rotateZ(o.rz);b.mesh.scale.setScalar(o.s||1);if(o.flip)b.mesh.scale.x*=-1;b.mesh.material.color.set(o.tint||'#fff');b.mesh.visible=true;b.mesh.castShadow=o.cast!==false;
-  b.sh.visible=o.gy!==undefined;if(o.gy!==undefined){b.sh.position.set(x,o.gy+.045,z-.02);const k=1/(1+Math.max(0,y-o.gy)*.8);b.sh.scale.set(k,k*.5,1);}}
+  b.sh.visible=o.gy!==undefined;if(o.gy!==undefined){b.sh.position.set(x,o.gy+.045,z-.02);const k=1/(1+Math.max(0,y-o.gy)*.8)*(o.s<.6?o.s*1.2:1);b.sh.scale.set(k,k*.5,1);}}
 let NOW=0,qT=0;
 function C(who,key,x,y,z,s,gy,tint){let h=0;for(const c of key)h=(h*31+c.charCodeAt(0))%997;
   const bt=(NOW+h*.37)%(2.6+(h%5)*.3);const p={bob:Math.sin(NOW*4.2+h)*3.2,tilt:Math.sin(NOW*2.1+h)*.018,...s};if(bt<.12)p.blink=1;if(p.tiltAdd)p.tilt+=p.tiltAdd;

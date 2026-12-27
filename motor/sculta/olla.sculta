@@ -1,0 +1,6 @@
+# Soup pot, 0.40 tall, radius 0.30, base z=0; sopa is the soup surface
+olla = union([revolve([(0,0),(0.24,0),(0.29,0.05),(0.30,0.36),(0.33,0.38),(0.33,0.41),(0.27,0.41),(0.26,0.07),(0,0.05)],segs=48)]) | mat("olla", color=(0.86,0.20,0.20))
+franja = pipe(0.306,0.296,0.05) | move(0,0,0.27) | mat("franja", color=(1.0,0.94,0.80))
+asas = union([torus(0.07,0.022,segs=20,rings=10,at=(x,0,0.30),rot=(0,90,90)) for x in [-0.34,0.34]]) | mat("asa", color=(0.28,0.24,0.32))
+sopa = cyl(0.265,0.03,segs=40,at=(0,0,0.31)) | mat("sopa", color=(1.0,0.60,0.14))
+trozos = union([sphere(0.045,segs=12) | scale(1,1,0.6) | move(0.17*cos(i*1.26),0.17*sin(i*1.26),0.33) for i in range(5)]) | mat("trozo", color=(0.40,0.72,0.28))

@@ -1,0 +1,7 @@
+# Soup bowl, 0.17 tall, radius 0.26, base z=0; sopa, zan, verde and papa are the filling
+plato = revolve([(0,0),(0.12,0),(0.13,0.025),(0.20,0.06),(0.25,0.14),(0.265,0.17),(0.235,0.17),(0.215,0.13),(0.16,0.07),(0,0.05)],segs=48) | mat("plato", color=(0.98,0.97,0.94))
+franja = revolve([(0.236,0.112),(0.250,0.138),(0.258,0.136),(0.246,0.108)],segs=48) | mat("franja", color=(0.18,0.48,0.86))
+sopa = cyl(0.222,0.03,segs=40,at=(0,0,0.135)) | mat("sopa", color=(1.0,0.60,0.14))
+zan = union([cyl(0.045,0.03,segs=16,at=(0.12*cos(a),0.12*sin(a),0.155)) for a in [0.4,2.6,4.6]]) | mat("zan", color=(1.0,0.36,0.10))
+verde = union([sphere(0.028,segs=12,at=(0.09*cos(a),0.09*sin(a),0.152)) for a in [1.5,3.7,5.6]]) | mat("verde", color=(0.36,0.72,0.26))
+papa = union([box(0.06,0.06,0.04,at=(x,y,0.155)) | bevel("all",0.012) for (x,y) in [(0.0,-0.02),(-0.15,0.05),(0.05,-0.15)]]) | mat("papa", color=(1.0,0.90,0.60))

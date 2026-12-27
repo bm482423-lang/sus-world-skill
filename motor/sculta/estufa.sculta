@@ -1,0 +1,9 @@
+# Old wood stove 1.1 wide, 0.8 deep, top at 0.92; glass_fuego glows
+cuerpo = box(1.10,0.76,0.66, at=(0,0,0.52)) | bevel("all",0.05,2) | cut(box(0.52,0.2,0.30, at=(-0.18,-0.38,0.50))) | mat("cuerpo", color=(0.26,0.36,0.52))
+tapa = box(1.24,0.88,0.08, at=(0,0,0.88)) | bevel("all",0.025) | mat("tapa", color=(0.38,0.48,0.66))
+patas = union([cone(0.05,0.09,0.20,segs=16,at=(x,y,0.10)) for x in [-0.44,0.44] for y in [-0.28,0.28]]) | mat("pata", color=(0.20,0.26,0.38))
+glass_fuego = box(0.48,0.04,0.26, at=(-0.18,-0.32,0.50)) | mat("fuego", color=(1.0,0.56,0.14))
+marco = box(0.64,0.05,0.42, at=(-0.18,-0.39,0.50)) | bevel("all",0.02) | cut(box(0.46,0.3,0.25, at=(-0.18,-0.38,0.50))) | mat("marco", color=(1.0,0.78,0.24))
+thin_reja = union([box(0.02,0.03,0.27, at=(-0.36+i*0.09,-0.38,0.50)) for i in range(5)]) | mat("reja", color=(0.20,0.26,0.38))
+perillas = union([cyl(0.05,0.06,segs=20,axis=y,at=(0.36,-0.40,z)) for z in [0.38,0.54,0.70]]) | mat("perilla", color=(1.0,0.78,0.24))
+tubo = union([cyl(0.10,2.2,segs=24,at=(0.36,0.28,2.0)), cyl(0.13,0.07,segs=24,at=(0.36,0.28,1.5)), cyl(0.13,0.07,segs=24,at=(0.36,0.28,2.3))]) | mat("tubo", color=(0.32,0.40,0.56))

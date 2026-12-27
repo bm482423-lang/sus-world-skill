@@ -1,0 +1,5 @@
+# Salt shaker, 0.34 tall, base z=0, eight sides
+vidrio = loft([(0,regpoly2d(8,0.105)),(0.03,regpoly2d(8,0.115)),(0.20,regpoly2d(8,0.092)),(0.235,regpoly2d(8,0.082))]) | mat("cuerpo", color=(0.97,0.97,1.0))
+banda = loft([(0.055,regpoly2d(8,0.119)),(0.165,regpoly2d(8,0.104))]) | mat("banda", color=(0.20,0.50,0.90))
+tapa = union([cyl(0.095,0.05,segs=28,at=(0,0,0.25)) | bevel("all",0.012), sphere(0.088,segs=28) | scale(1,1,0.62) | move(0,0,0.275)]) | mat("tapa", color=(0.74,0.78,0.88))
+hoyos = union([sphere(0.011,segs=10,at=(0.040*cos(a),0.040*sin(a),0.318)) for a in [0,1.256,2.513,3.770,5.026]] + [sphere(0.011,segs=10,at=(0,0,0.325))]) | mat("hoyo", color=(0.16,0.12,0.18))

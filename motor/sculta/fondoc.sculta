@@ -1,0 +1,12 @@
+# Back wall of the kitchen, 5.75 wide, 3.4 tall, front at y=0: tiles, shelves with jars, hanging pans
+pared = box(5.75,0.16,3.4, at=(0.125,0.08,1.7)) | mat("pared", color=(0.99,0.88,0.68))
+azulejo = union([box(0.40,0.04,0.30, at=(0.24+i*0.44,-0.01,1.12+j*0.34)) | bevel("all",0.012) for i in range(5) for j in range(3)]) | mat("azulejo", color=(0.42,0.76,0.82))
+repisa = union([box(2.0,0.34,0.08, at=(-1.15,-0.17,z)) | bevel("all",0.015) for z in [1.62,2.32]] + [box(0.08,0.26,0.24, at=(x,-0.13,z-0.14)) for x in [-1.9,-0.4] for z in [1.62,2.32]]) | mat("repisa", color=(0.60,0.33,0.16))
+frascos = union([cyl(0.11,0.28,segs=24,at=(-1.95+i*0.40,-0.18,1.80)) | bevel("all",0.03) for i in [0,2,4]]) | mat("frasco", color=(0.95,0.45,0.25))
+frascos2 = union([cyl(0.12,0.24,segs=24,at=(-1.95+i*0.40,-0.18,1.78)) | bevel("all",0.03) for i in [1,3]]) | mat("frasco2", color=(0.45,0.72,0.35))
+tapas = union([cyl(0.12,0.06,segs=24,at=(-1.95+i*0.40,-0.18,1.95 if i%2==0 else 1.92)) for i in range(5)]) | mat("tapa", color=(1.0,0.95,0.84))
+platos = union([cyl(0.22,0.03,segs=32,axis=y,at=(-1.85+i*0.50,-0.10,2.58)) for i in range(4)]) | mat("platos", color=(1.0,0.98,0.94))
+aros = union([torus(0.15,0.014,segs=32,rings=8,at=(-1.85+i*0.50,-0.13,2.58),rot=(90,0,0)) for i in range(4)]) | mat("aro", color=(0.26,0.50,0.86))
+thin_barra = union([cyl(0.022,2.0,segs=12,axis=x,at=(1.15,-0.12,2.42)), sphere(0.05,segs=12,at=(0.15,-0.12,2.42)), sphere(0.05,segs=12,at=(2.15,-0.12,2.42))]) | mat("barra", color=(0.30,0.30,0.38))
+sartenes = union([cyl(r,0.07,segs=32,axis=y,at=(x,-0.14,2.42-l-r)) for (x,r,l) in [(0.5,0.20,0.26),(1.72,0.16,0.30)]] + [box(0.05,0.03,l+0.06, at=(x,-0.14,2.42-l/2)) for (x,r,l) in [(0.5,0.20,0.26),(1.72,0.16,0.30)]]) | mat("sarten", color=(0.86,0.42,0.22))
+cucharon = union([box(0.04,0.03,0.46, at=(1.12,-0.14,2.18)), sphere(0.10,segs=20,at=(1.12,-0.16,1.90))]) | mat("cucharon", color=(0.72,0.76,0.84))

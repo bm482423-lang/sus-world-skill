@@ -32,7 +32,7 @@ Tomi (boné verde, camisola amarela), Nacho (afro, camisola vermelha 10), Lu (do
 
 ## Música e efeitos
 - Música nova em cada vídeo, que acompanhe a emoção e possa dar a volta no loop.
-- Cerca de 8 efeitos por cada 10 s, no frame certo, sempre abaixo da voz. O ambiente muda com o sítio.
+- Cerca de 8 efeitos por cada 10 s, no frame certo, sempre abaixo da voz. Quase todos discretos: os fortes ficam para os três golpes de "Mais dopamina", em [historia.md](historia.md). O ambiente muda com o sítio.
 - Procurar primeiro em `motor/a/` antes de gerar efeitos novos.
 - Volume final: −14 LUFS.
 - **A voz tem de se ouvir bem por cima de tudo.** `mix2.py` chama `voicecheck.check(voz, música, efeitos, ambiente)`, que mede de 600 a 5000 Hz só enquanto há voz e para a mistura se falhar. Não baixar os limites: baixar o que tapa a voz.

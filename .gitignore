@@ -12,3 +12,4 @@ __pycache__/
 *.glb
 motor/sculta/*.png
 motor/sculta/*.log
+motor/kits/

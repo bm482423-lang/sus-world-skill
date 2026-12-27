@@ -8,7 +8,7 @@ O [Sculta](https://github.com/wrong-nebula/sculta) (npm `sculta-3d`, versão 0.5
 | Plano | Como se faz |
 |---|---|
 | Tudo o que está perto da ação ou se vê de perto: objeto da história, móveis, portas, montras, candeeiros, muros, árvores, veículos, o edifício onde a cena acontece | Sculta |
-| Fundo distante: casas ao longe, montes, mar, nuvens, céu | Peças simples de `world.js` |
+| Fundo distante: casas ao longe, montes, mar, nuvens, céu | Modelos prontos com `kit.js` ou peças simples de `world.js` |
 | Chão liso, luzes, brilhos, fumo, água, letras, papéis escritos | Motor |
 | Personagens e o que têm na mão | 2D (`chars.js`). O Bruno viu o Tomi em 3D e escolheu manter o 2D (2026-12-26) |
 

@@ -13,14 +13,15 @@ function inst(par,g,m,n,w=0){
     up(){a.instanceMatrix.needsUpdate=true;},
     show(v){for(const q of all)q.visible=v;}};}
 
-// Rain with splashes. step(t,x,z,k): centre of the rain and strength 0..1
+// Rain with splashes. step(t,x,z,k,cam): centre of the rain, strength 0..1, and the camera: drops closer than 2.6 to it are hidden (they look like wide white bars)
 export function lluvia(par,{n=520,w=13,d=13,top=9,splash=90}={}){
   const r=inst(par,new T.BoxGeometry(.022,.75,.022),new T.MeshBasicMaterial({color:'#d3ecff',transparent:true,opacity:.62,depthWrite:false}),n);
   const s=inst(par,new T.RingGeometry(.8,1,20).rotateX(-Math.PI/2),new T.MeshBasicMaterial({color:'#e8f6ff',transparent:true,opacity:.75,depthWrite:false}),splash);
   const g=inst(par,new T.IcosahedronGeometry(1,1),new T.MeshBasicMaterial({color:'#f2fbff'}),splash*3);
-  return(t,x0=0,z0=-1,k=1)=>{
+  return(t,x0=0,z0=-1,k=1,cam)=>{
+    const C=cam&&cam.position;
     for(const q of[r,s,g])q.show(k>0);if(!(k>0))return;const L=top+1;
-    for(let i=0;i<n;i++){const v=15+h(i,3)*5,y=top-(h(i,2)*L+t*v)%L;r.set(i,x0+(h(i)-.5)*w-y*.13,y,z0+(h(i,1)-.5)*d,i<n*k?1:0,1,1,0,0,-.13);}
+    for(let i=0;i<n;i++){const v=15+h(i,3)*5,y=top-(h(i,2)*L+t*v)%L;const X=x0+(h(i)-.5)*w-y*.13,Z=z0+(h(i,1)-.5)*d,c=C&&Math.hypot(X-C.x,y-C.y,Z-C.z)<2.6;r.set(i,X,y,Z,i<n*k&&!c?1:0,1,1,0,0,-.13);}
     for(let i=0;i<splash;i++){
       const c=t*2.4+h(i,4),j=Math.floor(c),u=c-j,x=x0+(h(i+j*97,5)-.5)*w,z=z0+(h(i+j*97,6)-.5)*d,on=i<splash*k,R=on&&u<.75?.04+u*.2:0;
       s.set(i,x,.05,z,R,1,R*.8);

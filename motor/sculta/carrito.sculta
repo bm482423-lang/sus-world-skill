@@ -1,0 +1,11 @@
+# Baby pram, 1.0 long, facing +x, seat at 0.62
+_shell = sphere(0.44, segs=40) | scale(1.12,0.72,0.86) | cut(box(2,2,1, at=(0,0,0.5)))
+capazo = _shell | cut(sphere(0.40, segs=36) | scale(1.12,0.72,0.86)) | move(0,0,0.86) | mat("capazo", color=(1.0,0.50,0.62))
+_cap = sphere(0.45, segs=40) | scale(1.12,0.74,0.95) | cut(sphere(0.41, segs=36) | scale(1.12,0.74,0.95)) | intersect(box(1,2,1, at=(-0.55,0,0.5)))
+capota = _cap | move(0,0,0.86) | mat("capota", color=(0.98,0.80,0.24))
+borde = _shell | intersect(box(2,2,0.06, at=(0,0,-0.03))) | scale(1.04,1.06,1) | cut(sphere(0.38, segs=32) | scale(1.12,0.70,2)) | move(0,0,0.875) | mat("borde", color=(1,1,1))
+colchon = cyl(0.36, 0.10, segs=36, at=(0,0,0.72)) | scale(1.1,0.74,1) | mat("colchon", color=(0.98,0.97,0.93))
+thin_chasis = union([tube([(-0.30,y,0.20),(0.0,y,0.40),(0.32,y,0.20)], r=0.025) for y in [-0.24,0.24]] + [tube([(0.0,y,0.40),(0.0,y,0.52)], r=0.03) for y in [-0.2,0.2]] + [tube([(-0.30,-0.30,0.20),(-0.30,0.30,0.20)], r=0.022), tube([(0.32,-0.30,0.20),(0.32,0.30,0.20)], r=0.022)] + [tube([(-0.44,y,0.86),(-0.66,y,1.04),(-0.74,y,1.05)], r=0.022) for y in [-0.22,0.22]] + [tube([(-0.74,-0.22,1.05),(-0.74,0.22,1.05)], r=0.035)]) | mat("chasis", color=(0.40,0.45,0.60))
+_w = [(-0.30,-0.30),(-0.30,0.30),(0.32,-0.30),(0.32,0.30)]
+ruedas = union([torus(0.155,0.042, segs=32, rings=12, at=(x,y,0.20), rot=(90,0,0)) for (x,y) in _w]) | mat("goma", color=(0.20,0.20,0.28))
+llantas = union([cyl(0.13,0.03, segs=28, axis="y", at=(x,y,0.20)) for (x,y) in _w]) | mat("llanta", color=(0.96,0.96,0.98))

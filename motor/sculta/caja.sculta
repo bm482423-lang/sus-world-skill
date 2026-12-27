@@ -1,0 +1,11 @@
+# Open cardboard box with her things, 0.72 wide, 0.44 tall without contents
+_o = box(0.72, 0.50, 0.42, at=(0,0,0.21))
+carton = _o | cut(box(0.66,0.44,0.42, at=(0,0,0.25))) | mat("carton", color=(0.82,0.60,0.34))
+solapas = union([box(0.70,0.22,0.03, at=(0,-0.33,0.36), rot=(38,0,0)), box(0.70,0.22,0.03, at=(0,0.33,0.36), rot=(-38,0,0)), box(0.22,0.46,0.03, at=(-0.44,0,0.36), rot=(0,-38,0)), box(0.22,0.46,0.03, at=(0.44,0,0.36), rot=(0,38,0))]) | mat("solapa", color=(0.90,0.70,0.44))
+cinta = box(0.12, 0.012, 0.22, at=(0,-0.253,0.12)) | mat("cinta", color=(0.98,0.92,0.72))
+maceta = union([cone(0.09,0.125,0.20, segs=24, at=(-0.18,0.02,0.46)), torus(0.125,0.022, segs=24, rings=10, at=(-0.18,0.02,0.56))]) | mat("maceta", color=(0.90,0.42,0.22))
+_hoja = sphere(0.10, segs=16) | scale(0.5,0.28,1.35)
+hojas = union([_hoja | move(0,0,0.13) | rot(0,(i-2)*24,i*50) | move(-0.18,0.02,0.56) for i in range(5)]) | mat("hoja", color=(0.26,0.72,0.32))
+taza = union([cyl(0.085,0.18,segs=24,at=(0.06,-0.08,0.47)), torus(0.055,0.018,segs=20,rings=8,at=(0.155,-0.08,0.48),rot=(90,0,0))]) | mat("taza", color=(0.97,0.97,0.95))
+marco = box(0.28,0.04,0.34, at=(0.20,0.10,0.55), rot=(-8,0,-6)) | bevel("all",0.015) | mat("marco", color=(1.0,0.80,0.18))
+foto = box(0.20,0.02,0.26, at=(0.198,0.077,0.552), rot=(-8,0,-6)) | mat("foto", color=(0.70,0.90,1.0))

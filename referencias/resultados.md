@@ -39,6 +39,7 @@ Com menos de ~14 vídeos, um padrão é uma **pista**, não uma prova. Não muda
 | 01-04 | ZAPATOS (os sapatos andam sozinhos até à janela vazia do sapateiro) | – | | | | | |
 | 01-05 | ROSCA (quem esconde o bonequinho desaparece; a Lu invisível há um ano) | – | | | | | |
 | 01-06 | MANO (sai uma mão do presente; o presente era ele) | – | | | | | |
+| 01-08 | PARAGUAS (tapa a quem mais precisa; primeiro com pergunta pessoal, frase de envio, 72,8 s, chuva e passagens) | – | | | | | |
 
 ## Pistas até agora
 - **SANTA:** o vídeo mais visto do canal no YouTube (6480 views, 115 gostos; o melhor antes era a PIZZA, com 4359), mais de 3 vezes o melhor TikTok anterior e o maior tempo médio. No Instagram tem também o maior tempo médio até agora (32,2 s, contra 30,6 s da Ruleta), mas ainda só com 171 views. Mudaram várias coisas ao mesmo tempo (época, personagem conhecida, título no primeiro frame, alguém que sabe o teu segredo), por isso não se sabe qual contou.

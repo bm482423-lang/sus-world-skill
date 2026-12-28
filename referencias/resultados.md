@@ -48,6 +48,7 @@ Com menos de ~14 vídeos, um padrão é uma **pista**, não uma prova. Não muda
 | 01-09 | MALETA | – | | | | | |
 
 ## Pistas até agora
+- **O começo (YouTube Studio, 2026-12-27, 23:58):** ainda a ver, OLVIDARA 85% aos 7 s e 64% aos 12 s; NIEVE 90% e 67%; TODOS 83% aos 6 s e 66% aos 11 s. Continuaram a ver no feed: OLVIDARA 59,3%, SOPA 58,0% (8 h), NIEVE 57,3%, TODOS 69,8%, SANTA 75,9%. Tempo médio: SOPA 0:49 de 1:15, OLVIDARA 0:38 de 1:04. Daqui vêm as regras R13 e R14 do guia (Bruno, 2026-12-28): nos primeiros vídeos com elas, comparar estes mesmos segundos.
 - **SANTA:** o vídeo mais visto do canal no YouTube (7437 views, 153 gostos; o melhor antes era a PIZZA, com 4359), mais de 3 vezes o melhor TikTok anterior e o maior tempo médio. No Instagram tem também o maior tempo médio até agora (32,0 s, contra 30,6 s da Ruleta), mas ainda só com 171 views. Mudaram várias coisas ao mesmo tempo (época, personagem conhecida, título no primeiro frame, alguém que sabe o teu segredo), por isso não se sabe qual contou.
 - **"Y quién…" com um pequeno roubo do dia a dia:** média de 2822 views no YouTube, contra 1412 nos "Y si…" (3 contra 4 vídeos).
 - **ABUELA:** o mais visto no Instagram e o que menos gente saltou.

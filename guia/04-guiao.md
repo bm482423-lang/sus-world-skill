@@ -11,7 +11,7 @@ Como se reparte, mais ou menos:
 | Parte | Palavras |
 |---|---|
 | Gancho | 12 a 18 |
-| Tomi e o gesto | 20 a 30 |
+| Piora para o Tomi, com o gesto (4 a 12 s) | 20 a 30 |
 | Corre mal | 30 a 40 |
 | Aproxima-se | 35 a 45 |
 | Revelação | 3 a 10 |

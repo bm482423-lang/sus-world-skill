@@ -9,7 +9,7 @@ O modelo é o vídeo do SANTA. O Bruno disse que é "mais calmo e fixa muito mai
 | Ordem | Ficheiro | Para que serve | Quando voltar a ele |
 |---|---|---|---|
 | 1 | [01 Que história contar](01-que-historia.md) | Escolher a ideia certa | Antes de escolher o tema |
-| 2 | [02 As regras, uma a uma](02-regras.md) | As 14 obrigatórias e as 9 primeiras opcionais, com certo, errado e quando passa | Sempre que houver dúvida: é aqui que se decide |
+| 2 | [02 As regras, uma a uma](02-regras.md) | As 15 obrigatórias e as 9 primeiras opcionais, com certo, errado e quando passa | Sempre que houver dúvida: é aqui que se decide |
 | 3 | [03 Como se conta](03-como-se-conta.md) | Começo, meio, revelação e final | Enquanto se monta o enredo |
 | 4 | [04 O guião](04-guiao.md) | Escrever as frases, o final, o título e a voz | Ao escrever a narração |
 | 5 | [05 Ritmo, imagem e som](05-ritmo.md) | Conseguir a calma do SANTA no motor | Ao planear os planos, a voz e o som |
@@ -38,6 +38,7 @@ E o formato, que não muda de vídeo para vídeo:
 - gancho nos primeiros 3 segundos;
 - a primeira imagem é uma cara grande e uma só coisa estranha (Bruno, 2026-12-28; [R14](02-regras.md));
 - entre os 4 e os 12 segundos acontece ao Tomi uma coisa pior, com ele no ecrã, e só depois se explica a regra (Bruno, 2026-12-28; [R13](02-regras.md));
+- o ambiente fica mais assustador por níveis, e cada falha do Tomi sobe um, sem mais cortes (Bruno, 2026-12-28; [R15](02-regras.md));
 - no fim, só a ponte do loop, **sem pergunta a quem vê e sem pedir para mandar o vídeo a alguém**;
 - voz do SANTA (Roberto);
 - tema que sirva para a data em que o vídeo sai;
@@ -69,7 +70,8 @@ Exemplo: uma pista escondida que torna a história mais surpreendente, mas confu
 - **Corte:** a imagem salta de repente (`cut:1` no motor).
 - **Chicote:** a câmara roda muito depressa para mudar de lugar (`whip:1`).
 - **Mudança brusca:** o que `motor/ritmo.py` conta no vídeo pronto: cortes fortes, clarões, chicotes, mudanças súbitas de cor.
-- **Estilos A, B e C:** uma pessoa que faz uma coisa estranha; um lugar onde acontece uma; uma coisa errada que o Tomi fez e esconde. Rodam por esta ordem.
+- **Estilos A, B e C:** uma pessoa que faz uma coisa estranha; um lugar onde acontece uma; uma coisa errada que o Tomi fez e esconde. Rodam por esta ordem, a não ser que haja [fila](../referencias/temas.md#de-quem-é-a-vez).
+- **Nível do ambiente:** quão assustadores estão a luz, a cor e o som, de 1 (normal) a 4 (o monstro aparece); o 5 é o depois do twist ([R15](02-regras.md)).
 - **Premissa:** a coisa estranha, dita numa frase, sem o final.
 - **Regra estranha:** a coisa estranha que acontece sempre igual. No A é o gesto da pessoa; no B, o que o lugar faz; no C, o segredo e o que ele provoca.
 - **História falsa:** o que o público acredita até à revelação.
@@ -80,7 +82,7 @@ Exemplo: uma pista escondida que torna a história mais surpreendente, mas confu
 ## O caminho, do zero ao vídeo
 
 1. Data livre e época. ([SKILL.md](../SKILL.md), passo 1)
-2. Ver se hoje é estilo A, B ou C. Cinco ideias em três frases cada, procurar cópias, comparar a primeira imagem das três melhores, e escolher uma. (ficheiro 01)
+2. Ver se há pausa e qual é o estilo de hoje, em [temas.md](../referencias/temas.md#de-quem-é-a-vez). Cinco ideias em três frases cada, procurar cópias, comparar a primeira imagem das três melhores, e escolher uma. (ficheiro 01)
 3. Montar o enredo na folha do ficheiro 03.
 4. **Contar a história em duas frases simples.** Se não couber, simplificar.
 5. Escrever o guião. (ficheiro 04)

@@ -187,6 +187,6 @@ Não há nenhuma pronta. As que estavam aqui (a porta à noite, a cidade de cost
 
 ### Estilo C
 
-Ainda não há nenhuma pronta. O estilo entrou a 2026-12-28. As ideias escrevem-se na vez dele, como em [01](01-que-historia.md#estilo-c-um-segredo-do-dia-a-dia).
+Ainda não há nenhuma pronta. O estilo entrou a 2026-12-28. É o próximo a fazer, mas só quando o Bruno disser para começar. As ideias escrevem-se nessa altura, como em [01](01-que-historia.md#estilo-c-um-segredo-do-dia-a-dia).
 
 Quando uma for usada, apagá-la daqui e pô-la em [temas.md](../referencias/temas.md).

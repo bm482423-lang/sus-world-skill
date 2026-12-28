@@ -29,6 +29,7 @@ Preencher isto antes de escrever uma frase de guião. Cada linha leva uma frase 
 | 9 | **Porque acaba bem ou mal** | O monstro dá-lhe o que falta, e prova |
 | 10 | **Emoção da revelação** | Riso, depois do medo |
 | 11 | **O que piora para o Tomi entre os 4 e os 12 s** (R13) | Dá a sopa dele e fica sem nenhuma, já de noite |
+| 12 | **As falhas que sobem o ambiente** (R15): nível 2, nível 3 e o que aparece no 4 | 2: fica sem sopa. 3: a tigela amanhece cheia. 4: a pata entra pela porta |
 
 Se uma linha precisar de duas frases, parar aqui. O problema é do enredo, e fica mais caro a cada passo.
 

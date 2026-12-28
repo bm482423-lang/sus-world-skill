@@ -1,7 +1,12 @@
 # Temas
 
 ## Estilo: rodar A, B e C
-Pedido do Bruno, 2026-12-27 (A e B) e 2026-12-28 (C). **A**, uma pessoa que faz uma coisa estranha; **B**, um lugar onde acontece uma coisa estranha; **C**, uma coisa pequena e errada que o Tomi fez e esconde. Sem sangue. O vídeo novo tem o estilo que vem a seguir ao da primeira linha da tabela: A, B, C, A… Como se faz e que moldes estão recusados: [guia 01](../guia/01-que-historia.md). Ideias por usar: [guia 07](../guia/07-exemplos.md#4-ideias-por-usar).
+Pedido do Bruno, 2026-12-27 (A e B) e 2026-12-28 (C). **A**, uma pessoa que faz uma coisa estranha; **B**, um lugar onde acontece uma coisa estranha; **C**, uma coisa pequena e errada que o Tomi fez e esconde. Sem sangue. O vídeo novo tem o estilo da fila aqui em baixo; com ela vazia, o que vem a seguir ao da primeira linha da tabela: A, B, C, A… Como se faz e que moldes estão recusados: [guia 01](../guia/01-que-historia.md). Ideias por usar: [guia 07](../guia/07-exemplos.md#4-ideias-por-usar).
+
+## De quem é a vez
+- **PAUSA** (Bruno, 2026-12-28: "o proximo video vai ser da ideia c mas n faças ainda"): não fazer nenhum vídeo novo até o Bruno dizer para começar. Só ele a levanta; nessa altura apaga-se esta linha.
+- **FILA: C, B, A.** O C é o pedido do Bruno. O B é o que ficou para trás, e depois vem o A: esta parte é leitura do Claude, e o Bruno pode mudá-la. Tirar cada um quando estiver feito.
+- Com a fila vazia, vale a primeira linha da tabela: a seguir ao A vem o B, depois o C.
 
 ## Rotação
 - Pelo menos 2 em cada 3 vídeos fora de casa, com amigos ou pessoas da cidade. Casa ou família nunca duas vezes seguidas.

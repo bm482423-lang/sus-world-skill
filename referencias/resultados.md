@@ -53,6 +53,7 @@ Com menos de ~14 vídeos, um padrão é uma **pista**, não uma prova. Não muda
 | 01-08 | PARAGUAS (tapa a quem mais precisa; primeiro com pergunta pessoal, frase de envio, 72,8 s, chuva e passagens) | – | | | | | |
 | 01-09 | MALETA | – | | | | | |
 | 12-29 | CARRO (o Bruno disse "gostei" e adiantou-o de 01-10; abertura nova, R13 e R14; sem pergunta no final; estilo A) | – | | | | | |
+| 01-10 | GORRA (estilo C, o primeiro; ambiente que escurece por níveis, R15; música criada cena a cena; técnicas opcionais T17, T21 e T23) | – | | | | | |
 
 ## Pistas até agora
 - **O começo (YouTube Studio, 2026-12-27, 23:58):** ainda a ver, OLVIDARA 85% aos 7 s e 64% aos 12 s; NIEVE 90% e 67%; TODOS 83% aos 6 s e 66% aos 11 s. Continuaram a ver no feed: OLVIDARA 59,3%, SOPA 58,0% (8 h), NIEVE 57,3%, TODOS 69,8%, SANTA 75,9%. Tempo médio: SOPA 0:49 de 1:15, OLVIDARA 0:38 de 1:04. Daqui vêm as regras R13 e R14 do guia (Bruno, 2026-12-28): nos primeiros vídeos com elas, comparar estes mesmos segundos.
@@ -77,6 +78,7 @@ Com menos de ~14 vídeos, um padrão é uma **pista**, não uma prova. Não muda
 | MIDE | 1 (o `planos.py` conta 5) | 5,7 | ainda não saiu |
 | IGLÚ | 7 (o `planos.py` conta 4) | 6,0 | não saiu, recusado |
 | CARRO | 1 (o `planos.py` conta 2) | 3,4 | ainda não saiu |
+| GORRA | 0 (o `planos.py` conta 3) | 5,0 | ainda não saiu |
 
 Atualização de 2026-12-28: a MONTAÑA (32 mudanças) segurou mais gente no feed do que a SOPA (6), por isso o ritmo calmo ainda NÃO está provado.
 

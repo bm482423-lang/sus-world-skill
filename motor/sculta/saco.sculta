@@ -1,0 +1,8 @@
+# Sleeping bag seen from the feet: 0.95 wide, 1.75 long (y -0.85..0.9), pillow at the back
+_n = 40
+def _s(rx,rz,cz) = [(rx*cos(i*2*pi/_n), cz+rz*sin(i*2*pi/_n)) for i in range(_n)]
+def _bul(y,rx,rz) = sphere(1.0,segs=26) | scale(rx,0.30,rz) | move(0,y,rz*0.72)
+saco = union([_bul(-0.62,0.36,0.24), _bul(-0.36,0.42,0.25), _bul(-0.08,0.46,0.27), _bul(0.20,0.49,0.29), _bul(0.44,0.48,0.28)]) | intersect(box(3,4,2,at=(0,0,1.0))) | mat("saco", color=(0.18,0.44,0.86))
+franja = union([torus(1.0,0.075,segs=40,rings=10) | rot(90,0,0) | scale(rx,0.6,rz) | move(0,y,rz*0.70) for (y,rx,rz) in [(-0.49,0.37,0.23),(-0.22,0.42,0.25),(0.06,0.45,0.27)]]) | intersect(box(3,4,2,at=(0,0,1.0))) | mat("franja", color=(1.0,0.78,0.20))
+doblez = sphere(1.0,segs=30) | scale(0.53,0.16,0.20) | move(0,0.56,0.28) | mat("doblez", color=(1.0,0.95,0.82))
+cojin = box(0.95,0.42,0.22) | bevel("all",0.10,4) | rot(18,0,0) | move(0,0.92,0.20) | mat("cojin", color=(0.90,0.22,0.30))

@@ -1,0 +1,9 @@
+# Campfire base: ring of stones radius 0.55, logs in a cone; flames are drawn by the engine
+def _p(i) = sphere(1.0,segs=14) | scale(0.17+0.03*sin(i*2.1),0.14,0.12+0.03*cos(i*1.7)) | rot(0,0,i*36) | move(0.56*cos(i*36*pi/180),0.56*sin(i*36*pi/180),0.09)
+piedras = union([_p(i) for i in range(10)]) | mat("piedra", color=(0.52,0.56,0.70))
+def _l(a) = cyl(0.075,0.86,segs=14) | rot(0,48,0) | move(0.20,0,0.28) | rot(0,0,a)
+troncos = union([_l(a) for a in [15,88,160,232,305]]) | mat("tronco", color=(0.50,0.28,0.15))
+def _t(a) = cyl(0.058,0.02,segs=14) | move(0,0,0.435) | rot(0,48,0) | move(0.20,0,0.28) | rot(0,0,a)
+cortes = union([_t(a) for a in [15,88,160,232,305]]) | mat("corte", color=(0.95,0.76,0.46))
+ceniza = cyl(0.46,0.05,segs=30,z0=0) | mat("ceniza", color=(0.22,0.20,0.28))
+glass_brasa = union([sphere(0.085,segs=12,at=(0.17*cos(i*2.2),0.17*sin(i*2.2),0.09)) for i in range(5)]) | mat("brasa", color=(1.0,0.42,0.10))

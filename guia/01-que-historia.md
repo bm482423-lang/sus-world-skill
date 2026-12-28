@@ -17,7 +17,7 @@ O Bruno pediu a 2026-12-27: "Mete no guia para ir alternando". Os vídeos novos 
 
 Ver o **último vídeo feito** em [temas.md](../referencias/temas.md): a primeira linha da tabela tem o estilo entre colchetes. Fazer o outro. Conta a ordem em que foram feitos, e não a data em que saem.
 
-- **Certo:** o último feito é o MIDE, **A**. O próximo é **B**, depois **A**, depois **B**.
+- **Certo:** o último feito é o IGLÚ, **B**. O próximo é **A**, depois **B**, depois **A**.
 - **Errado:** dois A seguidos porque a ideia A era melhor. Guarda-se para o vídeo seguinte.
 - **Passa se:** o estilo do vídeo novo é diferente do da primeira linha.
 - **Falha se:** é igual. Só o Bruno pode pedir um fora da vez; depois disso, alterna-se a partir desse.

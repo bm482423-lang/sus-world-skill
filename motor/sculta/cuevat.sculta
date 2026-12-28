@@ -1,0 +1,2 @@
+# Blocks that close the doorway of cueva (same place, same colours)
+pared = union([box(0.70,0.36,0.60) | bevel("all",0.05,2) | move(0,3.48,z) | rot(0,0,i*12+o) for (z,o) in [(0.32,0),(0.96,6),(1.60,0)] for i in range(0,5) if abs(i*12+o-24) < 11.5 or (o==0 and abs(i*12-24) < 13)]) | mat("pared", color=(0.42,0.66,0.94))

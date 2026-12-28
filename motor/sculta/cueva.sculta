@@ -1,0 +1,12 @@
+# Inside of the igloo: ice wall as a ring of blocks, inner radius 3.3, open towards -y; doorway at angle -24 (left of the middle), 1.1 wide, 1.75 tall
+_R = 3.48
+_rows = [(0.32,0),(0.96,6),(1.60,0),(2.24,6)]
+def _b(z,o,i) = box(0.70,0.36,0.60) | bevel("all",0.05,2) | move(0,_R,z) | rot(0,0,i*12+o)
+def _hueco(z,o,i) = z < 1.7 and abs(i*12+o-24) < 11
+pared = union([_b(z,o,i) for (z,o) in _rows for i in range(-9,10) if not _hueco(z,o,i)]) | mat("pared", color=(0.42,0.66,0.94))
+_t = [(3.05,2.78,38,0,24),(2.35,3.16,58,9,20)]
+techo = union([box(2*pi*r/n*1.0,0.36,0.72) | bevel("all",0.05,2) | rot(k,0,0) | move(0,r,z) | rot(0,0,i*360/n+o) for (r,z,k,o,n) in _t for i in range(n) if abs(((i*360/n+o)+180)%360-180) < 105]) | mat("techo", color=(0.34,0.56,0.88))
+junta = union([box(0.75,0.10,3.0,at=(0,3.70,1.5)) | rot(0,0,i*11) for i in range(-10,11) if abs(i*11-24) > 12]) | mat("junta", color=(0.16,0.30,0.62))
+_marco = union([box(0.22,0.44,1.78,at=(s*0.66,3.46,0.89)) | bevel("all",0.05,2) for s in [-1,1]] + [box(1.54,0.44,0.24,at=(0,3.46,1.86)) | bevel("all",0.05,2)]) | rot(0,0,24)
+marco = _marco | mat("marco", color=(0.60,0.80,1.0))
+piedras = union([sphere(1.0,segs=14) | scale(a,a*0.8,a*0.7) | move(0,3.1,0.03) | rot(0,0,q) for (a,q) in [(0.24,60),(0.16,66),(0.20,-62),(0.30,-74),(0.15,-55)]]) | mat("piedra", color=(0.62,0.82,1.0))

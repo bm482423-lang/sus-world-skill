@@ -1,0 +1,15 @@
+# Igloo, dome radius 2.4 (centre 0,0), 2.5 tall; dark mouth facing -y: opening 1.04 wide, 1.76 tall, front at y=-2.95
+_R = 2.32
+_rows = [(5,21,0),(18,20,9),(31,18,0),(44,15,12),(57,11,0),(70,7,20)]
+def _blk(e,n,i,o) = box(2*pi*_R*cos(e*0.0174533)/n - 0.035,0.30,0.50) | bevel("all",0.05,2) | rot(-e,0,0) | move(0,-_R*cos(e*0.0174533),_R*sin(e*0.0174533)*1.03+0.05) | rot(0,0,i*360/n+o)
+def _front(e,n,i,o) = e < 44 and abs((i*360/n + o + 180) % 360 - 180) < 19
+hielo = sphere(2.24,segs=40) | scale(1,1,1.03) | intersect(box(6,6,4,at=(0,0,2))) | cut(box(1.1,2.6,1.7,at=(0,-2.0,0.85))) | mat("junta", color=(0.42,0.58,0.86))
+bloques = union([_blk(e,n,i,o) for (e,n,o) in _rows for i in range(n) if not _front(e,n,i,o)]) | intersect(box(8,8,6,at=(0,0,3))) | mat("bloque", color=(0.90,0.95,1.0))
+tapa = cyl(0.62,0.30,segs=24,at=(0,0,2.38)) | bevel("all",0.10,3) | mat("tapa", color=(0.96,0.98,1.0))
+# tunnel: legs and arch stones
+_arco = [box(0.36,1.05,0.44) | bevel("all",0.05,2) | move(0,0,0.72) | rot(0,a,0) | move(0,-2.42,1.20) for a in [-72,-36,0,36,72]]
+_pat = [box(0.36,1.05,0.42,at=(s*0.70,-2.42,z)) | bevel("all",0.05,2) for s in [-1,1] for z in [0.20,0.63,1.04]]
+arco = union(_arco + _pat) | mat("arco", color=(0.78,0.88,1.0))
+_ab = union([box(1.10,0.9,1.2,at=(0,-2.36,0.6)), cyl(0.55,0.9,segs=32,axis=y,at=(0,-2.36,1.20))])
+glass_boca = union([box(1.16,0.04,1.2,at=(0,-2.10,0.6)), cyl(0.58,0.04,segs=32,axis=y,at=(0,-2.10,1.20))]) | mat("boca", color=(0.02,0.03,0.10))
+nieve = union([sphere(1.0,segs=20) | scale(a,b,c) | move(x,y,0.02) for (a,b,c,x,y) in [(0.75,0.45,0.24,-1.25,-2.35),(0.55,0.40,0.18,1.35,-2.45),(1.0,0.5,0.30,2.2,-1.2),(1.0,0.6,0.28,-2.3,-1.0)]]) | mat("nieve", color=(0.96,0.98,1.0))

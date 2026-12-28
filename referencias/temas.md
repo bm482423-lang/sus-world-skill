@@ -17,6 +17,7 @@ A linha nova entra sempre no topo, com o estilo a negrito.
 
 | Data | Vídeo | [estilo · categoria · mecanismo · sítio] | Voz | Final (só nos antigos: pergunta e frase de envio, que já não se usam; nos novos pôr "–") |
 |---|---|---|---|---|
+| sai a 2027-01-10 | Y quién sale llorando de este IGLÚ | **B** · lugar, iglu do parque · não ensina a desenhar: lá dentro dez segundos são anos, e os desenhos e as riscas na parede de gelo são do próprio Tomi; no fim o don Ramón sai a cantar ópera · parque com neve e interior do iglu | Roberto - Natural, Deep (`kv8mm0O10LmmJ1KUHP4L`) | – |
 | sai a 2026-12-28 16:00 | Y quién te MIDE cada mañana | **A** · estranho, homem alto que mede · não media para um caixão: a fita rouba altura ao Tomi e dá-a ao homem; o Tomi mede-o a ele e recupera-a · rua com nevoeiro e oficina de alfaiate à noite | Roberto - Natural, Deep (`kv8mm0O10LmmJ1KUHP4L`) | ¿Quién de tu casa ya es más alto que tú? · Mándaselo al más bajito de tu grupo. |
 | sai a 2026-12-27 (16:00) | Y si un monstruo probara tu SOPA | **B** · aldeia/monstro · não vinha comer o Tomi, vinha trazer o sal que faltava à sopa · rua à noite com neve e cozinha | Roberto - Natural, Deep (`kv8mm0O10LmmJ1KUHP4L`) | ¿Quién de tu casa cocina peor que don Ramón? · Mándaselo al que siempre pide más sal. |
 | sai a 2027-01-09 | Y si una MALETA te quitara diez años | casal de vizinhos (don Ramón e doña Rosa) · cada volta era mais uma década a pedir-lhe que fosse com ela · esquina com a loja | SANDMOR, Latin Spanish Narrator (`NNyuU2PGU4uwmrHysPYW`) | VIAJAR o ESPERAR |

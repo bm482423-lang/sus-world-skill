@@ -115,6 +115,8 @@ export function drawProp(c,k,x,y,t){
     c.translate(2,56);c.rotate(Math.sin(t*3)*.12);P(c,c=>{c.moveTo(-8,0);c.quadraticCurveTo(-44,20,-40,62);c.lineTo(-22,48);c.lineTo(-10,82);c.lineTo(6,52);c.lineTo(26,74);c.lineTo(30,40);c.quadraticCurveTo(34,14,10,0);c.closePath();});fs(c,'#e2141f',10);c.fillStyle='rgba(255,255,255,.75)';ell(c,-18,26,6,11,.4);c.fill();}
   if(k==='lapiz'){c.rotate(.5);lapiz(c,.62);}
   if(k==='hoja'){c.rotate(-.08);c.translate(0,-50);hojita(c);}
+  if(k.startsWith('cera')){const L=+(k.split(':')[1]||1);c.rotate(+(k.split(':')[2]||.5));P(c,c=>{c.moveTo(-13,22);c.lineTo(-13,-20-L*66);c.lineTo(-6,-42-L*66);c.lineTo(6,-42-L*66);c.lineTo(13,-20-L*66);c.lineTo(13,22);c.closePath();});fs(c,'#e0263a',9);c.fillStyle='#ffd9cf';c.fillRect(-9,-14-L*56,18,L*56+10);} // red wax crayon: cera:length:angle
+  if(k.startsWith('lint')){c.rotate(+(k.split(':')[1]||0));P(c,c=>{c.roundRect(-16,-46,32,84,9);});fs(c,'#2c7be5',10);P(c,c=>{c.moveTo(-17,-44);c.lineTo(-31,-82);c.lineTo(31,-82);c.lineTo(17,-44);c.closePath();});fs(c,'#ffc91f',10);ell(c,0,-83,30,9);fs(c,'#fff6cf',7);} // flashlight, points up: lint:angle
   if(k==='uva')uva(c,0,-14,24);
   if(k==='rey')rey(c,0,-6,1.25);if(k==='rey2'){rey(c,-34,-6,1.1);rey(c,34,-6,1.1);}
   if(k==='cereza'){P(c,c=>{c.moveTo(0,-20);c.quadraticCurveTo(6,-60,34,-76);});c.lineWidth=9;c.strokeStyle='#3f8f3a';c.stroke();ell(c,0,0,30,28);fs(c,'#f01838',10);ell(c,-10,-10,7,6);c.fillStyle='#fff';c.fill();}

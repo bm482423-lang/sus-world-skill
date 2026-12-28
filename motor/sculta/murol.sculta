@@ -1,0 +1,5 @@
+# Wall of packed snow used as a drawing board: 3.9 wide, flat face at y=-0.16, 1.75 tall
+cara = box(3.80,0.32,1.60,at=(0,0,0.82)) | bevel("all",0.06,2) | mat("cara", color=(0.93,0.96,1.0))
+postes = union([box(0.34,0.46,0.46,at=(s*1.98,0,z)) | bevel("all",0.07,2) for s in [-1,1] for z in [0.24,0.72,1.20,1.62]]) | mat("poste", color=(0.76,0.86,1.0))
+copete = union([sphere(1.0,segs=20) | scale(a,0.30,b) | move(x,0,1.62) for (a,b,x) in [(0.85,0.17,-1.25),(0.95,0.22,-0.1),(0.90,0.16,1.15)]]) | mat("copete", color=(0.97,0.99,1.0))
+pie = union([sphere(1.0,segs=20) | scale(a,0.42,b) | move(x,-0.05,0.0) for (a,b,x) in [(0.8,0.16,-1.6),(1.1,0.12,0.2),(0.9,0.18,1.7)]]) | mat("pie", color=(0.97,0.99,1.0))

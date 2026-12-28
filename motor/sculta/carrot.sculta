@@ -1,0 +1,7 @@
+# Boot lid of carro.sculta, hinge on x axis at the origin (car point y=0.90, z=1.31)
+_perf = fillet2d([(0.05,0.40,0.10),(0.0,0.80,0.05),(0.06,1.26,0.16),(0.98,1.32,0.04),(2.85,1.30,0.05),(3.95,1.16,0.22),(4.02,0.42,0.12)], segs=6)
+_c = extrude2d(_perf, -0.84, 0.84, plane="yz")
+_t = _c | intersect(box(1.68,0.92,0.60, at=(0,0.42,1.115)))
+tapa = _t | cut(box(1.54,0.66,0.40, at=(0,0.55,0.98))) | bevel("sharp",0.02,segs=2) | move(0,-0.90,-1.31) | mat("rojo", color=(0.96,0.24,0.24))
+forro = box(1.50,0.62,0.02, at=(0,0.55,1.17)) | move(0,-0.90,-1.31) | mat("negro", color=(0.10,0.08,0.16))
+manija = union([box(0.46,0.07,0.07, at=(0,-0.035,0.90)) | bevel("all",0.03,segs=3), cyl(0.04,0.05,segs=20,axis="y",at=(0,-0.03,1.02))]) | move(0,-0.90,-1.31) | mat("cromo", color=(0.86,0.89,0.97))

@@ -1,6 +1,6 @@
 # Parque com neve, iglu e parede de gelo por dentro ("Y quién sale llorando de este IGLÚ")
 
-**É o ponto de partida para os vídeos novos** (o mais recente, e o `post.js` já não tem a pergunta final). Primeiro vídeo com as regras R13 e R14: o Tomi sai a chorar logo no primeiro frame e, aos 8 segundos, a mão dele começa a desenhar sozinha. Ritmo calmo (4 passagens), dois sítios, três personagens.
+**O Bruno recusou este vídeo e ele não saiu.** O ponto de partida é agora o `carro/`; daqui servem só o cenário e os objetos. Primeiro vídeo com as regras R13 e R14: o Tomi sai a chorar logo no primeiro frame e, aos 8 segundos, a mão dele começa a desenhar sozinha. Ritmo calmo (4 passagens), dois sítios, três personagens.
 
 Para usar: copiar `motor/` para uma pasta de trabalho e depois estes ficheiros por cima. Correr `npm i --ignore-scripts` e `bash objetos.sh`. São 2247 frames (74,9 s): mudar `b=` em `render.mjs` e `-t` em `enc.sh`. Criar a página com `sed 's/BUNDLE/main.b.js/' page.html > main.html`.
 

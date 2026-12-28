@@ -178,7 +178,6 @@ Já passaram uma primeira pesquisa a 2026-12-27, com poucos títulos parecidos.
 
 | Coisa estranha | Razão falsa | Razão verdadeira e imagem | Atenção |
 |---|---|---|---|
-| Num concurso, ganha o carro quem não tirar a mão dele. Um homem ganhou, e não a tira | Tem medo que lho roubem | Está a segurar a mala fechada. Lá dentro, a voz do próprio Tomi pede para sair | Explicar com uma imagem quem é o Tomi cá fora |
 | Uma senhora cose às escondidas os bolsos dos casacos de todos | É maluca, ou rouba | O Tomi descose o dele, e já lá está uma mão | Parecida com a MANO (sai a 2027-01-06): deixar passar algumas semanas |
 | Uma senhora compra só luvas da mão esquerda | Perdeu a direita | Em casa tem alguém com as mãos todas esquerdas | Medo sem feridas nem mãos cortadas |
 

@@ -1,0 +1,5 @@
+# Big gift bow, 1.5 wide, base z=0
+_l = torus(0.24,0.10,segs=36,rings=14,rot=(90,0,0)) | scale(1.35,2.0,1.0)
+lazos = union([_l | rot(0,22,0) | move(-0.38,0,0.34), _l | rot(0,-22,0) | move(0.38,0,0.34)]) | mat("oro", color=(1.0,0.80,0.16))
+nudo = sphere(0.19,segs=32,at=(0,-0.04,0.20)) | scale(1,1.1,0.95) | mat("oro2", color=(1.0,0.88,0.34))
+puntas = union([box(0.24,0.05,0.62,rot=(0,50,0)) | move(-0.40,-0.18,0.05), box(0.24,0.05,0.62,rot=(0,-50,0)) | move(0.40,-0.18,0.05)]) | bevel("all",0.015) | mat("oro3", color=(0.93,0.66,0.10))

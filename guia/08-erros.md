@@ -80,6 +80,12 @@ O que já correu mal, porque correu mal e como se arranja. Quando um vídeo novo
 - **Regra:** R12.
 - **Como seria hoje:** nenhuma pergunta nem pedido no fim, só a ponte.
 
+### Não se percebeu nada: o IGLÚ
+- **O que aconteceu:** "n percebi nada" e "ficou horrivel n tem nada a ver com os ultimos dois que fizeste" (a SOPA e a MIDE). Não saiu.
+- **Porquê (leitura nossa):** o facto que explica tudo, dez segundos cá fora são anos lá dentro, nunca foi dito em voz alta. E havia ideias a mais: choro, memória perdida, mão que desenha, riscas na parede e uma piada de ópera.
+- **Regra:** R1 e R2. As duas frases estavam escritas, mas ninguém de fora leu o guião.
+- **Como seria hoje:** uma pessoa ou um lugar com uma só coisa estranha, e a resposta dita numa frase por uma personagem. Antes da voz, dar o guião a ler a quem não conhece a história e pedir que a conte: no CARRO isto apanhou quatro frases confusas.
+
 ## No som e na imagem
 
 ### A música por cima da voz: a OLVIDARA

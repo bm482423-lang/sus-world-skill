@@ -1,0 +1,4 @@
+# Folding chair 0.48 wide, seat at 0.46, back to 0.92, front -y
+asiento = box(0.48,0.44,0.05, at=(0,0,0.46)) | bevel("all",0.02,segs=2) | mat("azul", color=(0.24,0.48,0.80))
+respaldo = box(0.48,0.05,0.24, at=(0,0.23,0.82)) | bevel("all",0.02,segs=2) | mat("azul2", color=(0.24,0.48,0.80))
+thin_patas = union([tube([(x,-0.22,0.0),(x,0.24,0.94)],r=0.022) for x in [-0.22,0.22]] + [tube([(x*0.86,0.24,0.0),(x*0.86,-0.16,0.46)],r=0.022) for x in [-0.22,0.22]] + [tube([(-0.22,-0.17,0.10),(0.22,-0.17,0.10)],r=0.018)]) | mat("metal", color=(0.62,0.66,0.78))

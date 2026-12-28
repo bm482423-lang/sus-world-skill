@@ -131,7 +131,21 @@ Pedido do Bruno, 2026-12-28: "tens de adequar a musica a cada cena e ao tipo de 
 - **Entradas e saídas:** entrar devagar no suspense, de repente no susto. Cortar em seco mesmo antes de uma pancada ou da revelação.
 - **Passa se:** a tabela tem pelo menos dois silêncios, cada música tem uma razão, e o `voicecheck` dá OK.
 
-Que sons usar ainda depende da opinião do Bruno sobre a amostra do CARRO (2026-12-28).
+**Exemplo aprovado para sair:** o CARRO (2026-12-28; o Bruno disse que sim à troca). Cinco faixas em Ré menor, com cordas e piano:
+
+| Segundos | Música |
+|---|---|
+| 0 a 9,5 | piano calmo, com inquietação |
+| 9,5 a 22,2 | silêncio: pancadas, explicação, piada |
+| 22,2 a 28,8 | violinos gelados, a crescer |
+| 28,8 a 30,2 | silêncio: a voz da mala |
+| 30,2 a 40 | cordas rápidas, na aflição |
+| 41,2 a 45,6 | tensão a crescer, corta antes da revelação |
+| 45,6 a 50,1 | silêncio: a revelação |
+| 50,1 a 56,3 | tensão mais forte, corta com a porta a bater |
+| 57,3 a 62,6 | piano triste |
+| 62,6 a 71,6 | silêncio: manhã e pancadas |
+| 71,6 ao fim | piano triste, baixinho, até ao loop |
 
 ## O ambiente por níveis
 

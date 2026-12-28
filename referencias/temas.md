@@ -4,9 +4,8 @@
 Pedido do Bruno, 2026-12-27 (A e B) e 2026-12-28 (C). **A**, uma pessoa que faz uma coisa estranha; **B**, um lugar onde acontece uma coisa estranha; **C**, uma coisa pequena e errada que o Tomi fez e esconde. Sem sangue. O vídeo novo tem o estilo da fila aqui em baixo; com ela vazia, o que vem a seguir ao da primeira linha da tabela: A, B, C, A… Como se faz e que moldes estão recusados: [guia 01](../guia/01-que-historia.md). Ideias por usar: [guia 07](../guia/07-exemplos.md#4-ideias-por-usar).
 
 ## De quem é a vez
-- **PAUSA** (Bruno, 2026-12-28: "o proximo video vai ser da ideia c mas n faças ainda"): não fazer nenhum vídeo novo até o Bruno dizer para começar. Só ele a levanta; nessa altura apaga-se esta linha.
-- **FILA: C, B, A.** O C é o pedido do Bruno. O B é o que ficou para trás, e depois vem o A: esta parte é leitura do Claude, e o Bruno pode mudá-la. Tirar cada um quando estiver feito.
-- Com a fila vazia, vale a primeira linha da tabela: a seguir ao A vem o B, depois o C.
+- **FILA: B, A.** O C que o Bruno pediu está feito (2026-12-28, "e podes fazer tambem um video com o tema C"). O B é o que ficou para trás, e depois vem o A: esta parte é leitura do Claude, e o Bruno pode mudá-la. Tirar cada um quando estiver feito.
+- Com a fila vazia, vale a primeira linha da tabela: a seguir ao A vem o B, depois o C, e outra vez o A.
 
 ## Rotação
 - Pelo menos 2 em cada 3 vídeos fora de casa, com amigos ou pessoas da cidade. Casa ou família nunca duas vezes seguidas.
@@ -22,6 +21,7 @@ A linha nova entra sempre no topo, com o estilo a negrito.
 
 | Data | Vídeo | [estilo · categoria · mecanismo · sítio] | Voz | Final (só nos antigos: pergunta e frase de envio, que já não se usam; nos novos pôr "–") |
 |---|---|---|---|---|
+| sai a 2027-01-10 | Y quién NACIÓ debajo de tu gorra | **C** · segredo, o Tomi esconde debaixo do boné um ovo que tinha de estar no gelo · o que nasceu procura calor; o Tomi corre a proteger o Nacho, cai e, às escuras, põe na cabeça o bicho em vez do boné · acampamento na neve, de dia, de noite e de madrugada | Roberto - Natural, Deep (`kv8mm0O10LmmJ1KUHP4L`) | – |
 | sai a 2026-12-29 | Y quién no suelta su CARRO nuevo | **A** · estranho, homem que ganhou um carro e não larga a mala · não esconde um menino: segura uma coisa que se transforma em quem lhe fala, e ela já tem a cara do Tomi; no fim fala com a voz do Nacho · praça com nevoeiro, de manhã e de noite | Roberto - Natural, Deep (`kv8mm0O10LmmJ1KUHP4L`) | – |
 | **não saiu** (recusado pelo Bruno a 2026-12-28) | Y quién sale llorando de este IGLÚ | B · lugar, iglu do parque · não ensina a desenhar: lá dentro dez segundos são anos, e os desenhos e as riscas na parede de gelo são do próprio Tomi; no fim o don Ramón sai a cantar ópera · parque com neve e interior do iglu | Roberto - Natural, Deep (`kv8mm0O10LmmJ1KUHP4L`) | – |
 | sai a 2026-12-28 16:00 | Y quién te MIDE cada mañana | **A** · estranho, homem alto que mede · não media para um caixão: a fita rouba altura ao Tomi e dá-a ao homem; o Tomi mede-o a ele e recupera-a · rua com nevoeiro e oficina de alfaiate à noite | Roberto - Natural, Deep (`kv8mm0O10LmmJ1KUHP4L`) | ¿Quién de tu casa ya es más alto que tú? · Mándaselo al más bajito de tu grupo. |

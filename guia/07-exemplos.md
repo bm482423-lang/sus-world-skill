@@ -187,6 +187,13 @@ Não há nenhuma pronta. As que estavam aqui (a porta à noite, a cidade de cost
 
 ### Estilo C
 
-Ainda não há nenhuma pronta. O estilo entrou a 2026-12-28. É o próximo a fazer, mas só quando o Bruno disser para começar. As ideias escrevem-se nessa altura, como em [01](01-que-historia.md#estilo-c-um-segredo-do-dia-a-dia).
+Sobraram da escolha de 2026-12-28, quando se comparou a primeira imagem de três. Nenhuma tem ainda um final à prova de adivinhar.
+
+| O que o Tomi esconde | Primeira imagem | Como cresce | Atenção |
+|---|---|---|---|
+| Uma coisa partida, varrida para debaixo do tapete | A cara do Tomi, assustada, e atrás dele um alto a mexer-se debaixo do tapete | O alto cresce com cada mentira | Em casa: não a seguir a outro vídeo em casa. Dois ou menos títulos parecidos |
+| Um bigode que pintou num retrato | A cara do Tomi com o mesmo bigode a aparecer-lhe | Tudo o que ele apaga no retrato apaga-se nele | Dois ou menos títulos parecidos. Longe do ESPEJO (sai a 2027-01-07) |
+
+Usada: o ovo debaixo do boné ([guião](../referencias/guioes.md)). Frase da primeira imagem: a cara do Tomi, enorme e assustada, com o boné levantado por um ovo que se está a partir. Ganhou por se perceber num segundo e por ser diferente dos últimos três vídeos. Deitadas fora por haver muitas cópias: estátua partida que ele substitui, o que se enterra cresce, monstro inventado que aparece, trabalhos de casa copiados.
 
 Quando uma for usada, apagá-la daqui e pô-la em [temas.md](../referencias/temas.md).

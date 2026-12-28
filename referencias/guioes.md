@@ -4,6 +4,11 @@
 
 Exemplos de ritmo, reviravoltas e ponte do loop. **Não copiar o final nem a duração, a não ser da MONTAÑA e do PARAGUAS:** os outros (menos a FOTO, refeita a 2026-12-27, e a MONTAÑA) são anteriores a 2026-12-26 e acabam com duas opções e "Comenta una palabra.". Os mais recentes acabam com uma pergunta pessoal e uma frase de envio, que também já não se usam (Bruno, 2026-12-27). Agora o final é só a ponte, em 70–75 s (ver [guia 04](../guia/04-guiao.md)). Todos, menos a MONTAÑA, são anteriores às regras de plot twist de 2026-12-27: em vários, o narrador aponta para as pistas. Não copiar isso.
 
+## Y quién NACIÓ debajo de tu gorra
+73,8 s, 174 palavras. Estilo C. História falsa: o que nasceu vai atrás do Nacho, que tem a tenda acesa. Verdade: está na cabeça do Tomi, no lugar do boné. Seis leitores simulados, sem conhecer a história, perceberam-na à primeira (clareza 4 em 5); nenhum adivinhou que o boné era o bicho, mas vários disseram "está com o Tomi". Por causa deles, a regra do frio ficou dita às claras e o narrador não conta que ele apanhou o boné. Falta a opinião do Bruno.
+
+> Tomi esconde un HUEVO debajo de la gorra… y algo lo está ROMPIENDO. Don Ramón pregunta: "¿Quién se llevó el huevo?" "Yo no", dice Tomi. Le cae un pedazo de cáscara en la nariz. Y algo le camina… por el PELO. El huevo estaba en el hielo, solito. A Tomi le dio pena… y se lo guardó, calentito. "¡Tiene que estar frío! Con calor… NACE." Pero Tomi no dice nada. Detrás de las rocas, se quita la gorra. Está VACÍA. Ya nació… y se fue. Don Ramón avisa: "Va a buscar CALOR. Y no va a PARAR." Tomi apaga la FOGATA, para que no venga. Pero en la tienda de Nacho… hay LUZ. ¡Tomi corre! ¡Se cae! Se levanta… y llega. Nacho duerme. Está SOLO. Tomi lo cuida, temblando, hasta que amanece. No vino NADIE. Nacho sale y recoge algo: "Tomi… se te cayó la GORRA." Lo que Tomi se puso anoche… no era su gorra. Buscaba calor. Y lo ENCONTRÓ. Don Ramón insiste: "¿Quién se llevó el huevo?" "Yo… NO." Y todo porque…
+
 ## Y quién no suelta su CARRO nuevo
 73,9 s, 175 palavras. Estilo A. Substitui o IGLÚ. História falsa: o homem tem um menino fechado na mala. Pista honesta: pede sempre silêncio, porque a coisa se transforma em quem lhe fala. Revelação: "Adentro hay algo… con la cara de TOMI". Falta a opinião do Bruno.
 

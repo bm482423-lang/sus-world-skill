@@ -1,0 +1,8 @@
+# Block of lake ice on a sled of planks, 1.15 wide, top at z=0.98, egg-shaped nest open at the top front
+_nido = sphere(1.0,segs=30) | scale(0.27,0.27,0.33) | move(0,-0.14,1.02)
+hielo = box(1.12,0.84,0.66,at=(0,0,0.63)) | bevel("all",0.07,2) | cut(_nido) | mat("hielo", color=(0.62,0.86,1.0))
+nido = sphere(1.0,segs=30) | scale(0.262,0.262,0.322) | move(0,-0.14,1.02) | cut(sphere(1.0,segs=30) | scale(0.24,0.24,0.30) | move(0,-0.14,1.02)) | intersect(box(1.0,0.80,0.62,at=(0,0,0.64))) | mat("nido", color=(0.30,0.56,0.86))
+brillos = union([box(0.05,0.03,0.34,at=(-0.38,-0.425,0.66),rot=(0,18,0)), box(0.05,0.03,0.20,at=(-0.27,-0.425,0.62),rot=(0,18,0)), box(0.05,0.03,0.24,at=(0.36,-0.425,0.50),rot=(0,18,0))]) | mat("brillo", color=(0.95,0.99,1.0))
+tablas = union([box(0.09,0.10,0.14,at=(x,y,0.16)) for x in [-0.5,0.5] for y in [-0.3,0.3]] + [box(1.40,0.24,0.09,at=(0,y,0.24)) | bevel("all",0.025) for y in [-0.32,0,0.32]]) | mat("tabla", color=(0.86,0.56,0.28))
+patines = union([tube([(x,-0.62,0.34),(x,-0.50,0.13),(x,0.50,0.13)], r=0.05) for x in [-0.50,0.50]]) | mat("patin", color=(0.88,0.16,0.20))
+nieve = union([sphere(1.0,segs=20) | scale(0.24,0.18,0.07) | move(x,0.20,0.97) for x in [-0.34,0.36]]) | mat("nieve", color=(0.96,0.98,1.0))

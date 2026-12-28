@@ -15,11 +15,11 @@ O Bruno pediu a 2026-12-27: "Mete no guia para ir alternando". Eram dois estilos
 
 ### Qual é o de hoje
 
-**Primeiro, a [fila](../referencias/temas.md#de-quem-é-a-vez).** A 2026-12-28 o Bruno pediu que o próximo fosse C, fora da vez, e disse para ainda **não o fazer**: espera até ele dizer para começar. A fila é **C, B, A**: o B que ficou para trás faz-se logo a seguir ao C.
+**Primeiro, a [fila](../referencias/temas.md#de-quem-é-a-vez).** O C que o Bruno pediu fora da vez está feito (2026-12-28). A fila é agora **B, A**: o próximo é o B que ficou para trás.
 
 Com a fila vazia, ver o **último vídeo feito** em [temas.md](../referencias/temas.md): a primeira linha da tabela tem o estilo entre colchetes. **Fazer o seguinte na ordem A, B, C, e depois A outra vez.** Conta a ordem em que foram feitos, e não a data em que saem.
 
-- **Certo:** o último feito é o CARRO, **A**, e a fila diz **C, B, A**. O próximo é **C**. Depois da fila, a ordem continua a partir do A: B, C, A. (O IGLÚ, B, foi recusado e não conta.)
+- **Certo:** o último feito é o da gorra, **C**, e a fila diz **B, A**. O próximo é **B**. Depois da fila, a ordem continua a partir do A: B, C, A.
 - **Errado:** saltar um estilo porque a ideia do outro era melhor. Guarda-se para o vídeo seguinte.
 - **Passa se:** o estilo do vídeo novo é o primeiro da fila ou, sem fila, o que vem a seguir ao da primeira linha.
 - **Falha se:** é outro qualquer. Só o Bruno pode pedir um fora da vez; escreve-se na fila, com o que ficou para trás logo a seguir.

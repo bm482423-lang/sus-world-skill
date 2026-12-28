@@ -1,0 +1,7 @@
+# Contest arch: two striped posts 4.6 apart, 3.9 tall, and a board 4.4 x 0.95 centred at z 3.25 (front face y=-0.08)
+_x = [-2.3,2.3]
+postes_a = union([cyl(0.10,0.42,segs=28,at=(x,0,0.36+0.84*i)) for x in _x for i in range(5)]) | mat("rojo", color=(0.86,0.18,0.22))
+postes_b = union([cyl(0.10,0.42,segs=28,at=(x,0,0.78+0.84*i)) for x in _x for i in range(4)]) | mat("blanco", color=(0.97,0.95,0.92))
+bases = union([box(0.62,0.62,0.16, at=(x,0,0.08)) | bevel("all",0.04,segs=2) for x in _x]) | mat("base", color=(0.30,0.32,0.46))
+bolas = union([sphere(0.18,segs=28,at=(x,0,4.06)) for x in _x]) | mat("oro", color=(1.0,0.80,0.16))
+tabla = box(4.44,0.12,1.00, at=(0,0,3.25)) | bevel("all",0.03,segs=2) | mat("marco", color=(1.0,0.80,0.16))

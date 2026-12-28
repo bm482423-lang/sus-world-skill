@@ -11,6 +11,8 @@ Com menos de ~14 vídeos, um padrão é uma **pista**, não uma prova. Não muda
 - 2026-12-24, "Y quién llora dentro de la bola de NIEVE": "o plot ficou meio sem sentido, espero que melhores no proximo". Regras a mais e coisas por explicar. Ver [erros nossos](../guia/08-erros.md).
 - 2026-12-27: os vídeos são "mt corridos e n fazem mt sentido"; o do SANTA "é mais calmo e fixa muito mais as pessoas". Aprovou os quatro pontos, agora no [guia](../guia/00-comecar-aqui.md).
 
+- 2026-12-28, IGLÚ, antes de sair: "n percebi nada" e "esse video ficou horrivel n tem nada a ver com os ultimos dois que fizeste". Foi trocado pelo CARRO. A referência são a SOPA e a MIDE. Ver [erros nossos](../guia/08-erros.md).
+
 ## O que o Bruno acha que funciona melhor, por confirmar nos números
 - 2026-12-27: histórias estranhas e meio assustadoras (a cidade onde todos andam de costas, o gigante adormecido). No mesmo dia achou esse molde muito visto e pediu para alternar dois estilos, A (uma pessoa estranha) e B (um lugar estranho); disse também que "coisas assustadoras aumentam" o público. Marcar o estilo de cada vídeo e comparar. Ver [temas.md](temas.md).
 
@@ -46,7 +48,7 @@ Com menos de ~14 vídeos, um padrão é uma **pista**, não uma prova. Não muda
 | 01-06 | MANO (sai uma mão do presente; o presente era ele) | – | | | | | |
 | 01-08 | PARAGUAS (tapa a quem mais precisa; primeiro com pergunta pessoal, frase de envio, 72,8 s, chuva e passagens) | – | | | | | |
 | 01-09 | MALETA | – | | | | | |
-| 01-10 | IGLÚ (primeiro com a abertura nova, R13 e R14; sem pergunta no final) | – | | | | | |
+| 01-10 | CARRO (abertura nova, R13 e R14; sem pergunta no final; estilo A) | – | | | | | |
 
 ## Pistas até agora
 - **O começo (YouTube Studio, 2026-12-27, 23:58):** ainda a ver, OLVIDARA 85% aos 7 s e 64% aos 12 s; NIEVE 90% e 67%; TODOS 83% aos 6 s e 66% aos 11 s. Continuaram a ver no feed: OLVIDARA 59,3%, SOPA 58,0% (8 h), NIEVE 57,3%, TODOS 69,8%, SANTA 75,9%. Tempo médio: SOPA 0:49 de 1:15, OLVIDARA 0:38 de 1:04. Daqui vêm as regras R13 e R14 do guia (Bruno, 2026-12-28): nos primeiros vídeos com elas, comparar estes mesmos segundos.
@@ -67,7 +69,8 @@ Com menos de ~14 vídeos, um padrão é uma **pista**, não uma prova. Não muda
 | MONTAÑA | 32 | 3,8 | ainda não saiu |
 | SOPA | 6 | 4,1 | ainda não saiu |
 | MIDE | 1 (o `planos.py` conta 5) | 5,7 | ainda não saiu |
-| IGLÚ | 7 (o `planos.py` conta 4) | 6,0 | ainda não saiu |
+| IGLÚ | 7 (o `planos.py` conta 4) | 6,0 | não saiu, recusado |
+| CARRO | 1 (o `planos.py` conta 2) | 3,4 | ainda não saiu |
 
 Pista, com só 3 vídeos publicados: o melhor é o mais calmo na imagem e o que mais varia no som. Não prova a causa. O tema de Natal também pode ter ajudado o SANTA. O SANTA não tem menos palavras por segundo do que os outros (cerca de 195 em 59 s): a calma dele está na imagem. Também não tem planos mais compridos: são 35 em 59 s, mas nenhum corte, porque a câmara desliza (TODOS 20 cortes em 45 planos, MONTAÑA 33 em 42). Todos os que saem até 2027-01-09 já estavam feitos com o ritmo antigo; os quatro pontos entram nos seguintes: comparar os segundos 4 a 12, a retenção e o tempo médio.
 

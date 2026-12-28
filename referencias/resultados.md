@@ -41,7 +41,7 @@ Com menos de ~14 vídeos, um padrão é uma **pista**, não uma prova. Não muda
 | 12-27 (16:00) | SOPA (19 h, ainda a crescer; segundo vídeo do mesmo dia; primeiro com o guia novo e o ritmo calmo, 74,6 s) | 1411 | 1715 | – | 33,8 s | – | 25,5% |
 | 12-28 | MONTAÑA (11 h, ainda a crescer; primeiro com todas as regras da história e com a voz do Roberto fixa, 72,4 s, ritmo antigo) | 1218 | 1252 | 75 | 31,0 s | 14,1 s | 24,9% |
 | 12-28 (16:00) | MIDE (estilo A, ritmo calmo, 75 s, mais assustador de propósito: comparar com a SOPA) | – | | | | | |
-| sem data | UVA (em rascunho desde 2026-12-28) | – | | | | | |
+| 12-31 16:00 | UVA (extra desse dia, escolha do Bruno) | – | | | | | |
 | 12-30 | FOTO (62 s; primeiro a sair com o começo e o final novos: comparar os segundos 4 a 12, os comentários e os envios) | – | | | | | |
 | 12-31 | LLAMA (final cómico, ecrã dividido) | – | | | | | |
 | 01-01 | MUÑECO (boneco de palha que acorda, gatinho escondido) | – | | | | | |

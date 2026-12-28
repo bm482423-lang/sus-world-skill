@@ -19,7 +19,7 @@ Com menos de ~14 vídeos, um padrão é uma **pista**, não uma prova. Não muda
 ## O que o Bruno acha que funciona melhor, por confirmar nos números
 - 2026-12-27: histórias estranhas e meio assustadoras (a cidade onde todos andam de costas, o gigante adormecido). No mesmo dia achou esse molde muito visto e pediu para alternar dois estilos, A (uma pessoa estranha) e B (um lugar estranho); disse também que "coisas assustadoras aumentam" o público. A 2026-12-28 juntou-se o C (um segredo do dia a dia). Marcar o estilo de cada vídeo e comparar. Ver [temas.md](temas.md).
 
-## Números (lidos a 2026-12-24; SANTA no YouTube e MERIENDA a 2026-12-25; SANTA, TODOS, NIEVE, OLVIDARA e Compilação a 2026-12-27, 11:36)
+## Números (lidos a 2026-12-24; SANTA no YouTube e MERIENDA a 2026-12-25; SANTA, TODOS, NIEVE, OLVIDARA e Compilação a 2026-12-27, 11:36; todos os de 12-23 em diante outra vez a 2026-12-28: YouTube às 09:58, TikTok às 04:22, Instagram às 11:36)
 "–" quer dizer sem dados. "Saltaram" é quem saiu nos primeiros 3 s no Instagram.
 
 | Data | Vídeo | YouTube | Instagram | TikTok | Tempo médio IG | Tempo médio TikTok | Saltaram |
@@ -33,13 +33,14 @@ Com menos de ~14 vídeos, um padrão é uma **pista**, não uma prova. Não muda
 | 12-03 | CAMBIO | 1510 | 155 | 219 | 23,6 s | 1,8 s | 29,6% |
 | 12-04 | PERRO | 248 | 311 | 265 | 25,8 s | 8,9 s | 25,3% |
 | 12-05 | MERIENDA | 2280 | 148 | 260 | 18,9 s | 7,0 s | 24,2% |
-| 12-23 | SANTA (3 dias e meio) | 7437 | 171 | 919 | 32,0 s | 15,8 s | 26,7% |
-| 12-24 | Compilação 1 | 33 | | | | | |
-| 12-25 | TODOS (2 dias e meio) | 1335 | 1545 | 293 | 23,9 s | 11,1 s | 24,2% |
-| 12-26 | NIEVE (36 h, ainda a crescer; o Bruno achou-o confuso) | 1281 | 344 | 272 | 16,8 s | 7,8 s | 29,9% |
-| 12-27 | OLVIDARA (12 h, ainda a crescer; primeiro com o teste "tem de fazer sentido") | 1296 | 1306 | 115 | 20,6 s | 10,0 s | 38,7% |
-| 12-27 (16:00) | SOPA (segundo vídeo do mesmo dia, 8 h antes da MONTAÑA; o monstro só queria sal; primeiro com o guia novo e o ritmo calmo, 74,6 s: comparar a retenção com o SANTA e a MONTAÑA) | – | | | | | |
-| 12-28 | MONTAÑA (a montanha responde um ano tarde; primeiro com todas as regras da história e com a voz do Roberto fixa, 72,4 s) | – | | | | | |
+| 12-23 | SANTA (4 dias e meio) | 7441 | 171 | 921 | 32,0 s | 15,7 s | 26,7% |
+| 12-24 | Compilação 1 | 34 | | | | | |
+| 12-25 | TODOS (3 dias e meio) | 1336 | 1545 | 295 | 23,9 s | 11,0 s | 24,2% |
+| 12-26 | NIEVE (2 dias e meio; o Bruno achou-o confuso) | 1285 | 344 | 273 | 16,8 s | 7,8 s | 29,9% |
+| 12-27 | OLVIDARA (36 h, ainda a crescer; primeiro com o teste "tem de fazer sentido") | 1360 | 1308 | 269 | 20,6 s | 12,5 s | 38,6% |
+| 12-27 (16:00) | SOPA (19 h, ainda a crescer; segundo vídeo do mesmo dia; primeiro com o guia novo e o ritmo calmo, 74,6 s) | 1411 | 1715 | – | 33,8 s | – | 25,5% |
+| 12-28 | MONTAÑA (11 h, ainda a crescer; primeiro com todas as regras da história e com a voz do Roberto fixa, 72,4 s, ritmo antigo) | 1218 | 1252 | 75 | 31,0 s | 14,1 s | 24,9% |
+| 12-28 (16:00) | MIDE (estilo A, ritmo calmo, 75 s, mais assustador de propósito: comparar com a SOPA) | – | | | | | |
 | 12-31 16:00 | UVA (trocou com o CARRO) | – | | | | | |
 | 12-30 | FOTO (62 s; primeiro a sair com o começo e o final novos: comparar os segundos 4 a 12, os comentários e os envios) | – | | | | | |
 | 12-31 | LLAMA (final cómico, ecrã dividido) | – | | | | | |
@@ -60,7 +61,9 @@ Com menos de ~14 vídeos, um padrão é uma **pista**, não uma prova. Não muda
 - **ABUELA:** o mais visto no Instagram e o que menos gente saltou.
 - **Mais fracos:** CAMBIO teve mais saltos e o pior tempo no TikTok; PERRO teve menos views no YouTube.
 - **NIEVE:** a história que o Bruno achou confusa tem, às 36 h, o menor tempo médio no Instagram (16,8 s) e muitos saltos (29,9%). No TikTok o tempo médio desceu de 10,7 s para 7,8 s. Aponta para a regra "tem de fazer sentido".
-- **OLVIDARA (só 12 h):** maior número de saltos no Instagram até agora (38,7%; os outros ficam entre 20,5% e 29,9%), mas quem fica vê 20,6 s, mais do que na NIEVE, e já tem 1306 views lá. Se se mantiver às 48 h, o problema está nos primeiros 3 segundos.
+- **OLVIDARA (36 h):** o maior número de saltos no Instagram mantém-se (38,6%; todos os outros ficam entre 20,5% e 29,9%). Parou nas 1308 views lá. O problema parece estar nos primeiros 3 segundos; confirmar às 48 h.
+- **SOPA e MONTAÑA (só 19 h e 11 h):** no Instagram a SOPA tem o maior tempo médio de sempre (33,8 s) e 115 gostos (os outros desde 12-23 têm entre 5 e 48); a MONTAÑA tem 31,0 s. Mas são mais longos: em percentagem do vídeo dão 45% e 43%, abaixo do SANTA (54%) e acima do TODOS (40%), OLVIDARA (33%) e NIEVE (27%). No YouTube ficam os dois no normal.
+- **Pergunta pessoal e frase de envio (SOPA e MONTAÑA, primeiras horas):** 0 comentários e 1 partilha nos dois juntos (Instagram; no YouTube também 0 comentários). Não ajudaram mais do que a pergunta antiga, o que combina com a decisão de as tirar.
 - **Pergunta final de duas opções:** quase não traz comentários. A 2026-12-26, 12 vídeos curtos com cerca de 37 500 views tinham 6 comentários e 4 partilhas (as do YouTube não aparecem). O Bruno mandou trocá-la por uma pergunta pessoal mais uma frase de envio, e alongar os vídeos para 70–75 s. Vale para os vídeos feitos a partir de 2026-12-27: comparar comentários, partilhas e tempo médio com os anteriores. A 2026-12-27 o Bruno mandou tirar também a pergunta pessoal e a frase de envio: os vídeos feitos depois do MIDE acabam só com a ponte. O tempo médio em percentagem pode descer só por o vídeo ser mais longo.
 
 ## Ritmo medido (`motor/ritmo.py`, 2026-12-27)
@@ -69,18 +72,21 @@ Com menos de ~14 vídeos, um padrão é uma **pista**, não uma prova. Não muda
 | SANTA | 10 | 5,8 | 75,9% |
 | TODOS | 33 | 3,2 | 69,8% |
 | NIEVE | 30 | 2,6 | 57,2% |
-| MONTAÑA | 32 | 3,8 | ainda não saiu |
-| SOPA | 6 | 4,1 | ainda não saiu |
+| MONTAÑA | 32 | 3,8 | 66,0% (11 h) |
+| SOPA | 6 | 4,1 | 59,6% (19 h) |
 | MIDE | 1 (o `planos.py` conta 5) | 5,7 | ainda não saiu |
 | IGLÚ | 7 (o `planos.py` conta 4) | 6,0 | não saiu, recusado |
 | CARRO | 1 (o `planos.py` conta 2) | 3,4 | ainda não saiu |
 
-Pista, com só 3 vídeos publicados: o melhor é o mais calmo na imagem e o que mais varia no som. Não prova a causa. O tema de Natal também pode ter ajudado o SANTA. O SANTA não tem menos palavras por segundo do que os outros (cerca de 195 em 59 s): a calma dele está na imagem. Também não tem planos mais compridos: são 35 em 59 s, mas nenhum corte, porque a câmara desliza (TODOS 20 cortes em 45 planos, MONTAÑA 33 em 42). Todos os que saem até 2027-01-09 já estavam feitos com o ritmo antigo; os quatro pontos entram nos seguintes: comparar os segundos 4 a 12, a retenção e o tempo médio.
+Atualização de 2026-12-28: a MONTAÑA (32 mudanças) segurou mais gente no feed do que a SOPA (6), por isso o ritmo calmo ainda NÃO está provado.
+
+Pista de 2026-12-27, com só 3 vídeos publicados: o melhor é o mais calmo na imagem e o que mais varia no som. Não prova a causa. O tema de Natal também pode ter ajudado o SANTA. O SANTA não tem menos palavras por segundo do que os outros (cerca de 195 em 59 s): a calma dele está na imagem. Também não tem planos mais compridos: são 35 em 59 s, mas nenhum corte, porque a câmara desliza (TODOS 20 cortes em 45 planos, MONTAÑA 33 em 42). Todos os que saem até 2027-01-09 já estavam feitos com o ritmo antigo; os quatro pontos entram nos seguintes: comparar os segundos 4 a 12, a retenção e o tempo médio.
 
 ## Como ler os números
 - Metricool, `getAnalyticsDataByMetrics`, brandId 8420812.
   - TikTok: TKPO02, TKPO05, TKPO07 views, TKPO08 likes, TKPO09 comentários, TKPO10 partilhas, TKPO13 viu até ao fim, TKPO15 tempo médio.
   - Instagram: IGRE02, IGRE03, IGRE23 views, IGRE24 tempo médio, IGRE30 saltaram, IGRE07, IGRE10, IGRE21.
-  - YouTube: YTVV02, YTVV17, YTVV06 views, YTVV08 tempo médio, YTVV09, YTVV11, YTVV12. Vieram vazios a 2026-12-24.
+  - YouTube: YTVV02, YTVV17, YTVV06 views, YTVV08 tempo médio, YTVV09, YTVV11, YTVV12. Vieram vazios a 2026-12-24, 12-27 e 12-28.
 - O que faltar: Buffer `list_posts` (org 6b082097b1b925c96ec42369, status sent, includeMetrics true).
+- TikTok publicado pelo Metricool (SOPA, MIDE, UVA) não aparece no Buffer; no Metricool o TikTok chega com uns 2 dias de atraso.
 - Os números contam a partir das 48 h. Fechar a linha aos 7 dias.

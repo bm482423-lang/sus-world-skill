@@ -32,7 +32,7 @@ Tomi (boné verde, camisola amarela), Nacho (afro, camisola vermelha 10), Lu (do
 - Se o download direto estiver bloqueado, usar o `fallback_download_url` (storage.googleapis.com).
 
 ## Música e efeitos
-- Música nova em cada vídeo, que acompanhe a emoção e os níveis do ambiente (R15), e possa dar a volta no loop.
+- **Música criada cena a cena no ElevenLabs** (Bruno, 2026-12-28): várias músicas curtas, uma por ambiente, só nas partes que precisam, com silêncio no resto. Segue os níveis da R15 e o loop não pode dar salto. Como se faz: [guia 05](../guia/05-ritmo.md#música-cena-a-cena).
 - Efeitos só para o que se vê acontecer, no frame certo, sempre abaixo da voz, sem número a cumprir. Quase todos discretos: no máximo três fortes no vídeo todo ([guia 05](../guia/05-ritmo.md)). O ambiente muda com o sítio.
 - Procurar primeiro em `motor/a/` antes de gerar efeitos novos.
 - Volume final: −14 LUFS.

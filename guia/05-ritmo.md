@@ -118,6 +118,21 @@ No SANTA a música **desaparece** quatro vezes: quando o Tomi gela, quando o vid
 - **No máximo três sons fortes** no vídeo todo.
 - **A voz ouve-se por cima de tudo.** Se o `voicecheck` falhar, baixa-se o que a tapa, e nunca o limite.
 
+## Música cena a cena
+
+Pedido do Bruno, 2026-12-28: "tens de adequar a musica a cada cena e ao tipo de ambiente", "n precisa de ficar o video todo", "podes ate trocar de musica se for preciso". Vale para os vídeos novos.
+
+- **Fazer:** criar no ElevenLabs uma música curta para cada momento que precise dela, e trocar quando o ambiente muda de nível ([R15](02-regras.md)).
+- **Fazer:** deixar sem música os momentos em que um som, uma explicação ou uma piada chegam sozinhos.
+- **Não fazer:** uma só música do princípio ao fim, nem música tirada de repositórios (o Bruno recusou duas amostras).
+- **Não fazer:** pedir "playful", "cartoon", "pizzicato", "marimba" ou "tuba" numa história assustadora. Era por isso que a música soava engraçada.
+- **Antes de gerar,** fazer uma tabela tirada do `words.json`: segundo em que entra, segundo em que sai, nível, o que se deve sentir. Uma linha também para cada silêncio.
+- **No pedido ao ElevenLabs:** descrever o som (instrumentos, andamento, intensidade), não a história. Manter o mesmo tom e a mesma família de instrumentos em todas, para parecerem do mesmo filme. Pedir pelo menos o dobro da duração da cena e escrever "constant steady volume, continuous, no fade": as peças curtas acabam sozinhas a meio (no CARRO, uma de 14 s já quase não se ouvia aos 3 s). Medir o volume segundo a segundo antes de misturar e usar só a parte cheia.
+- **Entradas e saídas:** entrar devagar no suspense, de repente no susto. Cortar em seco mesmo antes de uma pancada ou da revelação.
+- **Passa se:** a tabela tem pelo menos dois silêncios, cada música tem uma razão, e o `voicecheck` dá OK.
+
+Que sons usar ainda depende da opinião do Bruno sobre a amostra do CARRO (2026-12-28).
+
 ## O ambiente por níveis
 
 É a [R15](02-regras.md). Aqui está como se faz sem estragar a calma.

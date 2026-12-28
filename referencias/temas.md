@@ -1,7 +1,7 @@
 # Temas
 
-## Estilo: alternar A e B
-Pedido do Bruno, 2026-12-27. **A**, uma pessoa que faz uma coisa estranha; **B**, um lugar onde acontece uma coisa estranha. Os dois assustam, sem sangue. O vídeo novo tem o estilo contrário ao da primeira linha da tabela. Como se faz e que moldes estão recusados: [guia 01](../guia/01-que-historia.md). Ideias por usar: [guia 07](../guia/07-exemplos.md#4-ideias-por-usar).
+## Estilo: rodar A, B e C
+Pedido do Bruno, 2026-12-27 (A e B) e 2026-12-28 (C). **A**, uma pessoa que faz uma coisa estranha; **B**, um lugar onde acontece uma coisa estranha; **C**, uma coisa pequena e errada que o Tomi fez e esconde. Sem sangue. O vídeo novo tem o estilo que vem a seguir ao da primeira linha da tabela: A, B, C, A… Como se faz e que moldes estão recusados: [guia 01](../guia/01-que-historia.md). Ideias por usar: [guia 07](../guia/07-exemplos.md#4-ideias-por-usar).
 
 ## Rotação
 - Pelo menos 2 em cada 3 vídeos fora de casa, com amigos ou pessoas da cidade. Casa ou família nunca duas vezes seguidas.

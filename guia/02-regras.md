@@ -1,6 +1,6 @@
 # 2. As regras, uma a uma
 
-Há **14 regras obrigatórias** (R1 a R14) e **9 técnicas opcionais** (T1 a T9). Não há mais nenhuma. Se outro ficheiro parecer pedir algo que não está aqui, é explicação ou exemplo.
+Há **14 regras obrigatórias** (R1 a R14) e **28 técnicas opcionais**: T1 a T9 aqui, T10 a T28 em [09](09-tecnicas-extra.md). Não há mais nenhuma. Se outro ficheiro parecer pedir algo que não está aqui, é explicação ou exemplo.
 
 Cada regra diz sempre o mesmo: o que fazer, o que não fazer, um exemplo certo, um errado, quando passa, quando falha e como se arranja.
 
@@ -60,6 +60,7 @@ Os exemplos vêm do SANTA (publicado), de outros vídeos nossos e da SOPA, a his
 - **Falha se:** é preciso um "também", um "exceto" ou um "mas só quando".
 - **Como se arranja:** escolher o efeito que o final precisa e apagar os outros.
 - **No estilo A,** a regra é o gesto da pessoa: "Este hombre mide a Tomi todas las mañanas."
+- **No estilo C,** a regra é o segredo e o que ele provoca: "o Tomi partiu a janela, e alguém sabe".
 - **Se a história não tiver nada de fantástico,** a regra é a situação estranha: "o Santa sabe o segredo do Tomi".
 
 ## R4. Tudo tem uma razão (obrigatória)
@@ -163,7 +164,7 @@ Cada linha é sim ou não.
 | Nada dirigido a quem vê no fim | Nem pergunta, nem frase a pedir para mandar o vídeo a alguém. Nem na voz, nem no ecrã, nem no texto da publicação (Bruno, 2026-12-27) | Da última cena passa-se logo à ponte do loop | "¿Quién de tu casa cocina peor que don Ramón?" ou "Mándaselo al que siempre pide más sal." |
 | Ponte do loop | 3 a 7 palavras finais que ligam à primeira frase | "Y esta noche, no lo olvides…" | "Fin." |
 | Título | "Y si…" ou "Y quién…", uma palavra em MAIÚSCULAS, menos de 60 caracteres, sem emojis nem hashtags, sem denunciar o final | "Y si un monstruo probara tu SOPA" | "El monstruo que solo quería SAL 😱" |
-| Estilo | Alterna com o último vídeo feito: A, uma pessoa estranha; B, um lugar estranho | O último foi A, este é B | Dois A seguidos |
+| Estilo | É o que vem a seguir ao do último vídeo feito, na ordem A, B, C: A, uma pessoa estranha; B, um lugar estranho; C, um segredo do dia a dia | O último foi A, este é B | Dois A seguidos, ou saltar do A para o C |
 | Época | O tema serve para a data em que sai | Reis a 5 de janeiro | Natal a 10 de janeiro |
 | Limites | Sem sangue, violência gráfica nem morte mostrada. Sem pessoas reais ou famosas | Uma sombra atrás da porta | Uma arma usada contra alguém |
 | Pedidos | Nunca pedir likes, follows nem partilhas | | "Dale like" |

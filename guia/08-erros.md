@@ -33,12 +33,24 @@ O que já correu mal, porque correu mal e como se arranja. Quando um vídeo novo
 ### Um enredo para cumprir o guia
 - **O que aconteceu:** o guia antigo pedia tantas coisas (duas reviravoltas, três pistas, decisão com custo, momento leve, golpe final, algo novo a cada 3 s) que os guiões tentavam meter todas em 70 s.
 - **Regra:** R2, e a regra das opcionais.
-- **Como seria hoje:** as 12 obrigatórias e, no máximo, duas ou três opcionais, com a razão escrita.
+- **Como seria hoje:** as 14 obrigatórias e, no máximo, duas ou três opcionais, com a razão escrita.
 
 ### Um começo que para para dar a data
 - **O que aconteceu:** 11 dos 14 primeiros guiões tinham "Es noche de Reyes" ou parecido entre os 3 e os 7 s. TODOS e NIEVE perderam muita gente entre os 4 e os 12 s.
 - **Técnica:** T2.
 - **Como seria hoje:** a data está num cartaz ou numa vela, dentro da ação. É uma pista, ainda sem prova.
+
+### Largar o Tomi para explicar: OLVIDARA, TODOS e NIEVE
+- **O que aconteceu:** no YouTube, OLVIDARA passou de 85% aos 7 s para 64% aos 12 s; NIEVE de 90% para 67%; TODOS de 83% aos 6 s para 66% aos 11 s. Depois a curva quase não desce até ao final.
+- **Porquê:** nesses segundos viam-se a regra da fogueira, a contagem dos chocolates e quase 3 s de relógio. É a explicação mais provável, e não uma prova.
+- **Regra:** R13.
+- **Como seria hoje:** primeiro piora para o Tomi, e só depois se explica. No OLVIDARA, o papel com "TOMI" vinha aos 6 s, e não aos 16.
+
+### Uma primeira imagem com coisas a mais: OLVIDARA e SOPA
+- **O que aconteceu:** 41% e 42% passaram à frente no feed do YouTube, contra 24% no SANTA.
+- **Porquê:** o Tomi aparece mais pequeno, com outra personagem, ou com uma tigela e um monstro. SANTA e TODOS abrem com uma cara grande. É uma pista.
+- **Regra:** R14.
+- **Como seria hoje:** a cara em grande e uma só coisa estranha.
 
 ## No ritmo
 
@@ -89,5 +101,5 @@ O que já correu mal, porque correu mal e como se arranja. Quando um vídeo novo
 
 1. O que aconteceu, com as palavras do Bruno, se ele falou.
 2. Porquê, com um número ou uma frase do guião.
-3. A regra que falhou. Se nenhuma falhou, **não criar logo outra**: ver primeiro se uma das 12 pode ser mais clara.
+3. A regra que falhou. Se nenhuma falhou, **não criar logo outra**: ver primeiro se uma das 14 pode ser mais clara.
 4. Como seria hoje.

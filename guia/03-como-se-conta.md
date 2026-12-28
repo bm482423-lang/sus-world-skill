@@ -28,6 +28,7 @@ Preencher isto antes de escrever uma frase de guião. Cada linha leva uma frase 
 | 8 | **Pistas (1 a 3) e a explicação falsa de cada uma** | O saleiro não deita nada: está a cozinhar com restos. A colher largada: detestou |
 | 9 | **Porque acaba bem ou mal** | O monstro dá-lhe o que falta, e prova |
 | 10 | **Emoção da revelação** | Riso, depois do medo |
+| 11 | **O que piora para o Tomi entre os 4 e os 12 s** (R13) | Dá a sopa dele e fica sem nenhuma, já de noite |
 
 Se uma linha precisar de duas frases, parar aqui. O problema é do enredo, e fica mais caro a cada passo.
 
@@ -37,9 +38,10 @@ Os tempos são orientação. Um vídeo com o gesto aos 10 s ou a revelação aos
 
 | Segundos | O que acontece | Na SOPA |
 |---|---|---|
-| 0 a 5 | **Gancho:** a coisa estranha, já a acontecer | Tigelas a fumegar em todas as portas, para o monstro não entrar |
-| 5 a 14 | **O Tomi e o gesto** | O Nacho entorna a dele; o Tomi dá-lhe a sua |
-| 14 a 30 | **Corre mal, por causa do que ele fez** | A tigela do Tomi amanhece cheia. "Hoy viene por TI" |
+| 0 a 4 | **Gancho:** a coisa estranha, já a acontecer | Tigelas a fumegar em todas as portas, para o monstro não entrar |
+| 4 a 12 | **Piora para o Tomi**, com ele no ecrã, de preferência por causa do gesto (R13) | O Nacho entorna a dele; o Tomi dá-lhe a sua e fica sem sopa, já de noite |
+| 12 a 20 | **Explica-se o que faltar** da regra, a acontecer | O Tomi cozinha outra com o que sobra |
+| 20 a 30 | **Corre mal, por causa do que ele fez** | A tigela do Tomi amanhece cheia. "Hoy viene por TI" |
 | 30 a 47 | **O perigo aproxima-se devagar** | Passos, uma porta, outra porta, três pancadas, uma pata |
 | 47 a 54 | **Revelação, com silêncio antes e tempo depois** | O saleiro. "Le falta SAL" |
 | 54 a 71 | **O que muda a seguir** | O monstro come tudo. Um bilhete em cada porta |
@@ -47,7 +49,9 @@ Os tempos são orientação. Um vídeo com o gesto aos 10 s ou a revelação aos
 
 ## O começo (0 a 14 s)
 
-O começo tem duas tarefas: **fazer parar quem está a passar** e **dar-lhe alguém de quem gostar**. Em TODOS e NIEVE, a maior parte das pessoas saiu entre os segundos 4 e 12: já tinham visto a coisa estranha e ainda não tinham razão para ficar. No SANTA, aos 12 s, continuavam quase todas.
+O começo tem duas tarefas: **fazer parar quem está a passar** e **dar-lhe alguém de quem gostar**. Em TODOS e NIEVE, a maior parte das pessoas saiu entre os segundos 4 e 12: já tinham visto a coisa estranha e o vídeo largava o Tomi para explicar. No OLVIDARA foi igual: 85% aos 7 s, 64% aos 12 s. No SANTA, aos 12 s, continuavam quase todas.
+
+Por isso a ordem é: **gancho, depois o problema do Tomi, e só depois a explicação.** O critério para passar está na [R13](02-regras.md); o da primeira imagem, na [R14](02-regras.md).
 
 ### O gancho
 
@@ -84,6 +88,7 @@ Se a verdade envolve uma segunda pessoa, ela também tem o seu momento **com uma
 
 ### O que não entra no começo
 
+- a explicação da regra antes dos 12 s (R13);
 - uma frase só para a data;
 - três nomes seguidos;
 - uma segunda pergunta antes de a primeira pesar;

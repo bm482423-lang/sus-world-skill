@@ -11,7 +11,7 @@ Vídeo vertical 1080x1920, 30 fps, 70–75 s. Personagens 2D de cabeça redonda 
 ## Antes de começar
 Ler [resultados](referencias/resultados.md), [temas](referencias/temas.md) e o **[guia das histórias](guia/00-comecar-aqui.md)**, os oito ficheiros por ordem. Ler as outras referências no passo que as usa.
 
-**Os quatro pontos do Bruno (2026-12-27) ganham a qualquer outra regra desta skill:** no máximo 12 mudanças bruscas de imagem; uma ideia, 1 ou 2 lugares, 2 ou 3 personagens e um só twist; menos texto; e só três coisas obrigatórias na história (perceber-se à primeira, gostar da personagem, não denunciar o final). Estão partidos em 12 regras obrigatórias, com exemplo certo, exemplo errado e quando passam, em [guia/02-regras.md](guia/02-regras.md).
+**Os quatro pontos do Bruno (2026-12-27) ganham a qualquer outra regra desta skill:** no máximo 12 mudanças bruscas de imagem; uma ideia, 1 ou 2 lugares, 2 ou 3 personagens e um só twist; menos texto; e só três coisas obrigatórias na história (perceber-se à primeira, gostar da personagem, não denunciar o final). Estão partidos, com o formato do canal e as duas regras do começo (R13 e R14, Bruno, 2026-12-28), em 14 regras obrigatórias, com exemplo certo, exemplo errado e quando passam, em [guia/02-regras.md](guia/02-regras.md).
 
 ## Passos
 1. **Data primeiro.** Encontrar a próxima meia-noite livre (00:00 de Lisboa, um vídeo por dia), vendo o Metricool e o Buffer. O tema tem de ser da época dessa data, não do dia em que o vídeo é feito.

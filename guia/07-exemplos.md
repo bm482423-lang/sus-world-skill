@@ -75,7 +75,7 @@ Os números são inventados e servem para mostrar a forma. Não há nenhum `cut`
 {t:51.2,p:[.1,1.6,3.4],l:[0,1.4,0],p2:[.1,1.6,3.0],d:.6},          // abre um olho, olha para cima
 ```
 
-### As 12 regras, com a prova
+### As regras, com a prova
 
 | Regra | Prova |
 |---|---|
@@ -92,6 +92,8 @@ Os números são inventados e servem para mostrar a forma. Não há nenhum `cut`
 | R10 calma | 3 ou 4 mudanças previstas |
 | R11 texto | 158 palavras e 7 pausas de 1 s ou mais, a contar com os passos, a colher e as pancadas |
 | R12 formato | Tudo "sim". Sopa quente fica bem no inverno |
+| R13 dos 4 aos 12 s | **Só em parte** (a regra é de 2026-12-28, posterior ao vídeo). Fica sem sopa à noite, cerca dos 9 s, mas antes disso o Nacho está sozinho no ecrã. Hoje o Tomi estava ao lado dele desde os 5 s |
+| R14 primeira imagem | **Não passa** (regra também posterior). Tomi pequeno, tigela e monstro. Hoje: a cara em grande e, atrás, só os olhos amarelos |
 
 **Opcionais usadas:** resposta falsa (T3), porque sem ela a tigela cheia não assustava. Momento leve (T6), o rebuçado, porque a seguir vem a noite. Golpe final (T8), o bilhete do don Ramón, porque dá a gargalhada e fecha a história.
 

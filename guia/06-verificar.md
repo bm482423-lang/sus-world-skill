@@ -30,7 +30,13 @@ Três momentos: antes da voz, antes do render e com o mp4 pronto. Cada um é mai
 - [ ] Há um gesto visível até aos 12 s, 20 no máximo (R5)
 - [ ] O que corre mal vem do que ela fez, e percebe-se porque o fez
 
-### 3. O final está guardado?
+### 3. O começo segura quem vê?
+
+- [ ] Completo com um segundo entre 4 e 12: "aos __ s acontece __ ao Tomi, e é pior do que no gancho" (R13)
+- [ ] Nenhuma frase entre os 4 e os 12 s explica a regra, a data, o lugar ou outra personagem (R13)
+- [ ] A primeira imagem planeada é uma cara grande e, no máximo, uma coisa estranha (R14)
+
+### 4. O final está guardado?
 
 - [ ] A história falsa cabe numa frase e explica todas as pistas (R6)
 - [ ] Cada personagem e objeto em destaque tem uma tarefa nela (R6)
@@ -43,13 +49,13 @@ Três momentos: antes da voz, antes do render e com o mp4 pronto. Cada um é mai
 - [ ] Não é uma revelação proibida (R8)
 - [ ] A revelação é uma imagem e uma frase até 8 palavras (R9)
 
-### 4. Vai ser calmo?
+### 5. Vai ser calmo?
 
 - [ ] O mapa das cenas gasta 10 mudanças ou menos (R10)
 - [ ] 150 a 175 palavras (R11)
 - [ ] Há pelo menos 4 pausas de 1 s ou mais marcadas no guião (R11)
 
-### 5. Formato
+### 6. Formato
 
 - [ ] O estilo (A ou B) é diferente do último vídeo feito (R12)
 - [ ] Gancho, ponte, título, época e limites: tudo "sim" na tabela da R12
@@ -67,6 +73,8 @@ Três momentos: antes da voz, antes do render e com o mp4 pronto. Cada um é mai
 - [ ] Ninguém está dentro de um objeto nem tapado por ele
 - [ ] As pistas veem-se, sem saltarem à vista
 - [ ] O frame 0 não mostra o final
+- [ ] No frame 0, a cabeça do Tomi ocupa cerca de dois terços da largura, com 0 ou 1 coisas estranhas (R14)
+- [ ] Vi os stills dos segundos 4 a 12, um por segundo: o Tomi está em pelo menos 7 dos 9 (R13)
 - [ ] A imagem da revelação percebe-se sem ler a legenda
 - [ ] As legendas não tapam olhos nem bocas
 
@@ -100,6 +108,8 @@ Só se agenda com tudo certo. O que não consigo verificar é o som ao ouvido: m
 | Palavras a mais | Cortar o que a imagem mostra | Cortar uma cena | – |
 | Mudanças a mais no mapa | Juntar cenas no mesmo lugar | Mudar o dia com a luz | Tirar o segundo lugar |
 | Mudanças a mais no mp4 | Trocar cortes por deslizar | Tirar clarões | – |
+| Nada piora entre os 4 e os 12 s | Trazer para os 6 s a cena mais forte até aos 25 s | Passar a explicação para depois | Outra ideia |
+| Primeira imagem com coisas a mais | Aproximar a câmara da cara | Deixar a segunda coisa entrar depois de 1 s | – |
 | Não me sinto com ela | Um gesto que lhe custe alguma coisa | Fazer o gesto causar o problema | – |
 
 **Depois de mudar o enredo, a verificação A começa outra vez do princípio.** Uma correção numa ponta costuma partir a outra.

@@ -18,7 +18,7 @@ Tomi (boné verde, camisola amarela), Nacho (afro, camisola vermelha 10), Lu (do
 - Marca do canal pequena e transparente num canto superior.
 
 ## Capa e loop
-- O frame 0 é a capa: cara grande da personagem principal a reagir, título no terço superior, palavra em MAIÚSCULAS a amarelo.
+- O frame 0 é a capa: cara grande e assustada da personagem principal, com cerca de dois terços da largura, e no máximo uma coisa estranha ao lado ([R14](../guia/02-regras.md)), título no terço superior, palavra em MAIÚSCULAS a amarelo.
 - O último frame é igual ao frame 0: mesma pose, luz, câmara e título. Sem fade nem despedida.
 
 ## Voz

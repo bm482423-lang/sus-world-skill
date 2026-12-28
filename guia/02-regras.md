@@ -1,10 +1,10 @@
 # 2. As regras, uma a uma
 
-Há **12 regras obrigatórias** (R1 a R12) e **9 técnicas opcionais** (T1 a T9). Não há mais nenhuma. Se outro ficheiro parecer pedir algo que não está aqui, é explicação ou exemplo.
+Há **14 regras obrigatórias** (R1 a R14) e **9 técnicas opcionais** (T1 a T9). Não há mais nenhuma. Se outro ficheiro parecer pedir algo que não está aqui, é explicação ou exemplo.
 
 Cada regra diz sempre o mesmo: o que fazer, o que não fazer, um exemplo certo, um errado, quando passa, quando falha e como se arranja.
 
-**Como se usam:** um vídeo só avança com as 12 em "passa". Não há "quase passa". As opcionais nunca fazem um vídeo falhar.
+**Como se usam:** um vídeo só avança com as 14 em "passa". Não há "quase passa". As opcionais nunca fazem um vídeo falhar.
 
 Os exemplos vêm do SANTA (publicado), de outros vídeos nossos e da SOPA, a história completa de [07 Exemplos](07-exemplos.md).
 
@@ -22,6 +22,8 @@ Os exemplos vêm do SANTA (publicado), de outros vídeos nossos e da SOPA, a his
 | R10 | Imagem calma: no máximo 12 mudanças bruscas | Calma |
 | R11 | 150 a 175 palavras, com pausas, sem acelerar | Calma |
 | R12 | Formato fixo do canal | Canal |
+| R13 | Dos 4 aos 12 s, piora para o Tomi; explica-se depois | Não perder gente no começo |
+| R14 | A primeira imagem é uma cara grande e uma só coisa estranha | Não perder gente no começo |
 
 ---
 
@@ -50,11 +52,11 @@ Os exemplos vêm do SANTA (publicado), de outros vídeos nossos e da SOPA, a his
 
 ## R3. A regra estranha diz-se numa frase e vê-se (obrigatória)
 
-- **Fazer:** a regra (ou a coisa fantástica) cabe numa frase curta, de cerca de 12 palavras. Vê-se a acontecer até ao segundo 15. Faz sempre a mesma coisa até ao fim.
+- **Fazer:** a regra (ou a coisa fantástica) cabe numa frase curta, de cerca de 12 palavras. Vê-se a acontecer até ao segundo 20. O gancho pode dizê-la, mas **explicar** como funciona fica para depois dos 12 s (R13). Faz sempre a mesma coisa até ao fim.
 - **Não fazer:** dar-lhe um poder novo a meio, ou explicá-la sem a mostrar.
 - **Certo (SOPA):** "Todos dejan sopa en la puerta… para que el monstruo no entre." Vê-se a fila de tigelas a fumegar à porta das casas.
 - **Errado (NIEVE):** a bola mostra outro lugar, treme a praça, faz chover lágrimas e apaga pessoas.
-- **Passa se:** a frase tem cerca de 12 palavras ou menos, há uma imagem dela até aos 15 s, e o final usa a mesma regra sem lhe acrescentar nada.
+- **Passa se:** a frase tem cerca de 12 palavras ou menos, há uma imagem dela até aos 20 s, e o final usa a mesma regra sem lhe acrescentar nada.
 - **Falha se:** é preciso um "também", um "exceto" ou um "mas só quando".
 - **Como se arranja:** escolher o efeito que o final precisa e apagar os outros.
 - **No estilo A,** a regra é o gesto da pessoa: "Este hombre mide a Tomi todas las mañanas."
@@ -73,7 +75,7 @@ Os exemplos vêm do SANTA (publicado), de outros vídeos nossos e da SOPA, a his
 
 ## R5. Um gesto faz gostar da personagem (obrigatória)
 
-- **Fazer:** até ao segundo 12, a personagem principal faz ou sofre uma coisa **visível** que nos põe do lado dela. Até ao segundo 20, se a história precisar mesmo de mostrar a regra primeiro.
+- **Fazer:** até ao segundo 12, a personagem principal faz ou sofre uma coisa **visível** que nos põe do lado dela. Até ao segundo 20, se o que piora para ela (R13) ocupar esse tempo. O melhor é ser a mesma cena: o gesto causa o que piora, ou é a resposta a isso.
 - **Não fazer:** dizer que ela é boa, ou parar a história para a apresentar.
 - **Certo (SOPA):** o Nacho entorna a sopa dele já de noite, e o Tomi dá-lhe a sua sem pensar duas vezes.
 - **Certo (SANTA):** o Tomi está na fila, feliz, a sonhar com uma bicicleta. Todos já estivemos ali.
@@ -171,6 +173,37 @@ Cada linha é sim ou não.
 
 - **Passa se:** todas as linhas são "sim".
 - **Falha se:** há um "não".
+
+## R13. Dos 4 aos 12 segundos, piora para o Tomi; explica-se depois (obrigatória)
+
+Pedido do Bruno, 2026-12-28 ("aplica as duas"). Em OLVIDARA, TODOS e NIEVE, foi aqui que se perdeu mais gente: de 83 a 90% aos 6 ou 7 s para 64 a 67% aos 11 ou 12 s. Nos três, o vídeo largava o Tomi e punha-se a explicar.
+
+- **Fazer:** logo a seguir ao gancho, acontece ao Tomi uma coisa **pior** do que a do gancho, que se vê e nasce dele. O Tomi fica no ecrã. A explicação (como funciona a regra, que festa é, quem são os outros) vem depois dos 12 s, quando já se quer saber.
+- **Não fazer:** entre os 4 e os 12 s, dizer a data, apresentar o lugar, explicar a regra, apresentar outras personagens, ou mostrar um objeto sozinho durante mais de 1 s.
+- **Certo (SANTA):** aos 6 a 8,6 s o Santa segreda "Yo sé quién rompió la ventana", e o Tomi fica gelado. Só depois se vê o que aconteceu há três dias.
+- **Errado (OLVIDARA):** "Es la última noche del año. Y en esta plaza, la fogata tiene una regla…" O Tomi e a Lu saem do ecrã. O papel queimado com o nome "TOMI" só aparece aos 16 s.
+- **Como seria hoje (OLVIDARA):** "¡y no lo CONOCE!" e, aos 6 s, o Tomi vê na fogueira um papel meio queimado, com a letra da Lu: "TOMI". Só depois: "Lo que tiras al fuego… lo OLVIDAS."
+- **Não pode denunciar o final:** o que piora faz parte da história falsa (R6) e não aponta para uma pista (R7).
+- **Continua calmo:** é um acontecimento, não são vários. Mesmo lugar, a câmara desliza (R10).
+- **Passa se:** se completa "aos __ s acontece __ ao Tomi, e é pior do que no gancho", com um segundo entre 4 e 12; nenhuma frase desse intervalo explica; e, nos stills dos segundos 4, 5, 6… até 12, o Tomi está em pelo menos 7 dos 9.
+- **Falha se:** a frase não se completa, ou a coisa pior só chega depois dos 12 s.
+- **Como se arranja:** procurar a cena mais forte até aos 25 s e trazê-la para os 6 s. A explicação passa para o lugar dela.
+- **Se a personagem principal não for o Tomi,** a regra vale para ela.
+
+## R14. A primeira imagem é uma cara grande e uma só coisa estranha (obrigatória)
+
+Pedido do Bruno, 2026-12-28. É o frame 0, que é também a capa e o último frame.
+
+- **Fazer:** a cara do Tomi em grande, assustada, e **no máximo uma** coisa estranha ao lado ou atrás dele. O resto do fundo é simples e desfocado. O título fica no terço de cima.
+- **Não fazer:** o Tomi de corpo inteiro e pequeno; duas personagens do mesmo tamanho; um objeto na mão **e** outra coisa atrás.
+- **Certo (SANTA, TODOS):** a cara enche o ecrã e percebe-se num instante. 75,9% e 69,8% continuaram a ver no YouTube.
+- **Errado (SOPA):** um Tomi mais pequeno, uma tigela a fumegar e um monstro atrás. 58,0% continuaram a ver, às 8 horas.
+- **Como seria hoje (SOPA):** a cara do Tomi em grande e, atrás, só os dois olhos amarelos. A tigela entra logo a seguir, quando a voz diz "SOPA".
+- **Não pode denunciar o final:** a coisa estranha é a do gancho, e não uma pista (R7).
+- **Passa se:** a cabeça do Tomi, com o gorro, ocupa cerca de dois terços da largura; contam-se 0 ou 1 coisas estranhas; e, visto o still 1 segundo em tamanho de telemóvel, diz-se o que lá está numa frase curta.
+- **Falha se:** a frase precisa de um "e também".
+- **Como se arranja:** aproximar a câmara, e deixar a segunda coisa entrar depois de 1 s.
+- **O que não sabemos:** que a primeira imagem é que faz passar à frente é uma pista, com 5 vídeos comparados. Os dois terços são um número do Claude.
 
 ---
 

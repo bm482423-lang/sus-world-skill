@@ -41,7 +41,7 @@ Com menos de ~14 vídeos, um padrão é uma **pista**, não uma prova. Não muda
 | 12-27 (16:00) | SOPA (19 h, ainda a crescer; segundo vídeo do mesmo dia; primeiro com o guia novo e o ritmo calmo, 74,6 s) | 1411 | 1715 | – | 33,8 s | – | 25,5% |
 | 12-28 | MONTAÑA (11 h, ainda a crescer; primeiro com todas as regras da história e com a voz do Roberto fixa, 72,4 s, ritmo antigo) | 1218 | 1252 | 75 | 31,0 s | 14,1 s | 24,9% |
 | 12-28 (16:00) | MIDE (estilo A, ritmo calmo, 75 s, mais assustador de propósito: comparar com a SOPA) | – | | | | | |
-| 12-31 16:00 | UVA (trocou com o CARRO) | – | | | | | |
+| sem data | UVA (em rascunho desde 2026-12-28) | – | | | | | |
 | 12-30 | FOTO (62 s; primeiro a sair com o começo e o final novos: comparar os segundos 4 a 12, os comentários e os envios) | – | | | | | |
 | 12-31 | LLAMA (final cómico, ecrã dividido) | – | | | | | |
 | 01-01 | MUÑECO (boneco de palha que acorda, gatinho escondido) | – | | | | | |
@@ -50,10 +50,10 @@ Com menos de ~14 vídeos, um padrão é uma **pista**, não uma prova. Não muda
 | 01-04 | ZAPATOS (os sapatos andam sozinhos até à janela vazia do sapateiro) | – | | | | | |
 | 01-05 | ROSCA (quem esconde o bonequinho desaparece; a Lu invisível há um ano) | – | | | | | |
 | 01-06 | MANO (sai uma mão do presente; o presente era ele) | – | | | | | |
-| 01-08 | PARAGUAS (tapa a quem mais precisa; primeiro com pergunta pessoal, frase de envio, 72,8 s, chuva e passagens) | – | | | | | |
-| 01-09 | MALETA | – | | | | | |
+| 01-07 | PARAGUAS (tapa a quem mais precisa; primeiro com pergunta pessoal, frase de envio, 72,8 s, chuva e passagens) | – | | | | | |
+| 01-08 | MALETA | – | | | | | |
 | 12-29 | CARRO (o Bruno disse "gostei" e adiantou-o de 01-10; abertura nova, R13 e R14; sem pergunta no final; estilo A) | – | | | | | |
-| 01-10 | GORRA (estilo C, o primeiro; ambiente que escurece por níveis, R15; música criada cena a cena; técnicas opcionais T17, T21 e T23) | – | | | | | |
+| 12-29 (16:00) | GORRA (estilo C, o primeiro; ambiente que escurece por níveis, R15; música criada cena a cena; técnicas opcionais T17, T21 e T23) | – | | | | | |
 
 ## Pistas até agora
 - **O começo (YouTube Studio, 2026-12-27, 23:58):** ainda a ver, OLVIDARA 85% aos 7 s e 64% aos 12 s; NIEVE 90% e 67%; TODOS 83% aos 6 s e 66% aos 11 s. Continuaram a ver no feed: OLVIDARA 59,3%, SOPA 58,0% (8 h), NIEVE 57,3%, TODOS 69,8%, SANTA 75,9%. Tempo médio: SOPA 0:49 de 1:15, OLVIDARA 0:38 de 1:04. Daqui vêm as regras R13 e R14 do guia (Bruno, 2026-12-28): nos primeiros vídeos com elas, comparar estes mesmos segundos.

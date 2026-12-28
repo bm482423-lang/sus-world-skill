@@ -12,7 +12,9 @@ Pedido do Bruno (2026-12-24): agendar cada vídeo novo para a próxima meia-noit
 4. **TikTok pelo Buffer** (canal 6b082aec8541f09ecbaf049e): `upload_asset` com o link e depois `create_post`, schedulingType automatic, mode customScheduled, título em metadata.tiktok.title, thumbnailOffset 0.
 5. Confirmar nos dois calendários. No dia seguinte, confirmar que saiu nos três canais e que a capa apareceu.
 
-Texto em todos: só o título, igual ao do vídeo. Sem pergunta nem "Mándaselo a…" (Bruno, 2026-12-27), sem "Comenta una palabra." nem hashtags. (Os posts já agendados ficam como estão.)
+Texto em todos: **o título, uma linha em branco e uma ou duas frases sobre a história** (Bruno, 2026-12-28), para quem pesquisa e o YouTube perceberem o tema. Como se escrevem: [guia 04](../guia/04-guiao.md), "O texto da publicação". O campo do título (YouTube e TikTok) leva só o título. Sem pergunta nem "Mándaselo a…" (Bruno, 2026-12-27), sem "Comenta una palabra." nem hashtags. Nos posts que já estavam agendados a 2026-12-28 juntou-se a frase e manteve-se o resto do texto.
+
+Mudar o texto de um post agendado: no Metricool, `updateScheduledPost` com o post inteiro (o id muda, o uuid não); no Buffer, `edit_post` só com `text`.
 
 ## Regras
 - Nunca dois vídeos no mesmo dia, nem o mesmo vídeo no mesmo canal pelos dois serviços.

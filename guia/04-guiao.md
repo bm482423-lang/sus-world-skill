@@ -93,7 +93,21 @@ Se a primeira frase começa por "En este pueblo…", a ponte tem de aguentar iss
 | Y si hubiera un pueblo MISTERIOSO | Não: não diz o quê |
 | Y quién TOCA tu puerta cada NOCHE | Não: duas palavras em maiúsculas |
 
-O texto da publicação é só o título.
+### O texto da publicação
+
+O título, uma linha em branco e uma ou duas frases em espanhol (Bruno, 2026-12-28):
+
+1. **O que acontece no começo do vídeo,** com as palavras que alguém escreveria na pesquisa (Reyes Magos, espejo, iglú).
+2. **O que é:** "Una historia corta de misterio y miedo, en dibujos animados.", ajustado ao tema e à época.
+
+- Só o que o vídeo mostra. Nunca a razão, a revelação ou uma pista.
+- Sem perguntas, sem pedidos a quem vê, sem hashtags nem listas de palavras soltas.
+
+| Texto | Serve? |
+|---|---|
+| Un hombre misterioso mide a Tomi cada mañana y nadie sabe por qué. Una historia corta de misterio y miedo, en dibujos animados. | Sim: diz o tema e deixa a pergunta aberta |
+| Un hombre le roba la altura a Tomi con una cinta. | Não: conta o final |
+| Misterio, miedo, terror, historia, animación, Tomi. | Não: palavras soltas |
 
 ## Rever, por esta ordem
 

@@ -93,6 +93,7 @@ Três momentos: antes da voz, antes do render e com o mp4 pronto. Cada um é mai
 - [ ] Duração 70 a 75 s
 - [ ] `ritmo.py`: 12 mudanças bruscas ou menos. Anotar também a variação do volume
 - [ ] `voicecheck`: OK nas três linhas
+- [ ] Música cena a cena ([guia 05](05-ritmo.md#música-cena-a-cena)): medir a pista da música sozinha, segundo a segundo. Está presente onde a tabela diz que há música e a zero onde diz que há silêncio
 - [ ] Volume a −14 LUFS
 - [ ] Frame 0 igual à capa e igual ao último; o loop não salta
 - [ ] Nenhum frame vazio ou preto por engano

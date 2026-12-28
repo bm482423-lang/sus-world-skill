@@ -34,6 +34,7 @@ Três momentos: antes da voz, antes do render e com o mp4 pronto. Cada um é mai
 
 - [ ] Completo com um segundo entre 4 e 12: "aos __ s acontece __ ao Tomi, e é pior do que no gancho" (R13)
 - [ ] Nenhuma frase entre os 4 e os 12 s explica a regra, a data, o lugar ou outra personagem (R13)
+- [ ] Comparei as primeiras imagens de três ideias antes do guião, e as três frases estão guardadas ([01](01-que-historia.md#comparar-três-primeiras-imagens))
 - [ ] A primeira imagem planeada é uma cara grande e, no máximo, uma coisa estranha (R14)
 
 ### 4. O final está guardado?
@@ -57,7 +58,7 @@ Três momentos: antes da voz, antes do render e com o mp4 pronto. Cada um é mai
 
 ### 6. Formato
 
-- [ ] O estilo (A ou B) é diferente do último vídeo feito (R12)
+- [ ] O estilo é o que vem a seguir ao do último vídeo feito, na ordem A, B, C (R12)
 - [ ] Gancho, ponte, título, época e limites: tudo "sim" na tabela da R12
 - [ ] Depois da última cena não há nenhuma pergunta a quem vê nem pedido para mandar o vídeo (R12)
 
@@ -119,7 +120,7 @@ Só se agenda com tudo certo. O que não consigo verificar é o som ao ouvido: m
 Anotar em [resultados.md](../referencias/resultados.md), para sabermos se este guia funciona:
 
 - mudanças bruscas, variação do volume e número de palavras;
-- o estilo, A ou B;
+- o estilo, A, B ou C, e as técnicas opcionais usadas;
 - quantos continuavam a ver aos 12 s, e a percentagem no fim;
 - comentários e partilhas;
 - o que o Bruno disse, com as palavras dele.

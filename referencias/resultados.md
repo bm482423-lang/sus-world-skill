@@ -13,8 +13,11 @@ Com menos de ~14 vídeos, um padrão é uma **pista**, não uma prova. Não muda
 
 - 2026-12-28, IGLÚ, antes de sair: "n percebi nada" e "esse video ficou horrivel n tem nada a ver com os ultimos dois que fizeste". Foi trocado pelo CARRO. A referência são a SOPA e a MIDE. Ver [erros nossos](../guia/08-erros.md).
 
+## O objetivo
+- 2026-12-28, Bruno: "o objetivo é 100000" views por vídeo. O melhor até agora é o SANTA, com 7441 no YouTube. Por isso o guia ganhou o estilo C, a comparação de três primeiras imagens e as técnicas T10 a T28.
+
 ## O que o Bruno acha que funciona melhor, por confirmar nos números
-- 2026-12-27: histórias estranhas e meio assustadoras (a cidade onde todos andam de costas, o gigante adormecido). No mesmo dia achou esse molde muito visto e pediu para alternar dois estilos, A (uma pessoa estranha) e B (um lugar estranho); disse também que "coisas assustadoras aumentam" o público. Marcar o estilo de cada vídeo e comparar. Ver [temas.md](temas.md).
+- 2026-12-27: histórias estranhas e meio assustadoras (a cidade onde todos andam de costas, o gigante adormecido). No mesmo dia achou esse molde muito visto e pediu para alternar dois estilos, A (uma pessoa estranha) e B (um lugar estranho); disse também que "coisas assustadoras aumentam" o público. A 2026-12-28 juntou-se o C (um segredo do dia a dia). Marcar o estilo de cada vídeo e comparar. Ver [temas.md](temas.md).
 
 ## Números (lidos a 2026-12-24; SANTA no YouTube e MERIENDA a 2026-12-25; SANTA, TODOS, NIEVE, OLVIDARA e Compilação a 2026-12-27, 11:36)
 "–" quer dizer sem dados. "Saltaram" é quem saiu nos primeiros 3 s no Instagram.

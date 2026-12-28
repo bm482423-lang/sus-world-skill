@@ -185,4 +185,8 @@ Já passaram uma primeira pesquisa a 2026-12-27, com poucos títulos parecidos.
 
 Não há nenhuma pronta. As que estavam aqui (a porta à noite, a cidade de costas, os sussurros, o buraco, os castelos de areia) saíram a 2026-12-27, porque são moldes que o Bruno recusou. A única por estudar é a da piscina, em [01](01-que-historia.md#o-que-fica-então).
 
+### Estilo C
+
+Ainda não há nenhuma pronta. O estilo entrou a 2026-12-28. As ideias escrevem-se na vez dele, como em [01](01-que-historia.md#estilo-c-um-segredo-do-dia-a-dia).
+
 Quando uma for usada, apagá-la daqui e pô-la em [temas.md](../referencias/temas.md).

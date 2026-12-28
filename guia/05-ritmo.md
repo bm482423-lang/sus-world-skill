@@ -78,13 +78,13 @@ Não há mínimo. Mas ver o vídeo sem som: se durante 4 s ninguém mexe a cara,
 
 Faz-se com o guião pronto, antes da voz. Uma linha por cena, e não por plano:
 
-| Cena | Segundos | Lugar | O que se passa | Como se entra | Gasta |
-|---|---|---|---|---|---|
-| 1 | 0 a 13 | Rua, noite | Gancho, o Nacho entorna, o Tomi dá | (início) | 0 |
-| 2 | 13 a 17 | Cozinha, noite | Cozinha com restos | Desliza pela janela | 0 |
-| 3 | 17 a 24 | Rua, manhã | Tigela cheia, don Ramón | Passagem: amanhece | 1 |
+| Cena | Segundos | Lugar | O que se passa | Nível (R15) | Como se entra | Gasta |
+|---|---|---|---|---|---|---|
+| 1 | 0 a 13 | Rua, noite | Gancho, o Nacho entorna, o Tomi dá | 1, sobe a 2 | (início) | 0 |
+| 2 | 13 a 17 | Cozinha, noite | Cozinha com restos | 2 | Desliza pela janela | 0 |
+| 3 | 17 a 24 | Rua, manhã | Tigela cheia, don Ramón | Sobe a 3 | Passagem: amanhece | 1 |
 
-O mapa completo da SOPA está em [07](07-exemplos.md#o-mapa-das-cenas). Se a coluna "Gasta" passar de 10, mudar o mapa agora: é de graça.
+O mapa completo da SOPA está em [07](07-exemplos.md#o-mapa-das-cenas). Se a coluna "Gasta" passar de 10, mudar o mapa agora: é de graça. A coluna "Nível" nunca fica vazia, e subir de nível gasta 0. A SOPA foi feita antes da R15: os níveis aqui mostram como seria hoje.
 
 ## A voz
 
@@ -117,6 +117,33 @@ No SANTA a música **desaparece** quatro vezes: quando o Tomi gela, quando o vid
 - **Um coração a bater mais depressa** é uma boa maneira de subir a tensão sem mexer na imagem (SANTA, dos 31 aos 33 s).
 - **No máximo três sons fortes** no vídeo todo.
 - **A voz ouve-se por cima de tudo.** Se o `voicecheck` falhar, baixa-se o que a tapa, e nunca o limite.
+
+## O ambiente por níveis
+
+É a [R15](02-regras.md). Aqui está como se faz sem estragar a calma.
+
+- **Uma só curva manda em tudo.** Escrever no `story.js` os segundos em que cada nível começa, tirados do `words.json`, e fazer luz, cor, nevoeiro e sombras seguirem esse número. Assim nada muda sozinho.
+- **Cada subida demora 2 a 4 s,** a deslizar, e começa na falha. A do nível 4 é a exceção: o silêncio entra de uma vez, mas a imagem continua sem corte.
+- **Só pode depender de `t`,** como tudo em `acts()`.
+
+```js
+// esboço, a adaptar: N2, N3, N4 e FIM são segundos do words.json
+const nivel=t=>1+ss(t,N2,N2+3)+ss(t,N3,N3+3)+ss(t,N4,N4+2);   // 1 a 4
+const amb=t=>(nivel(t)-1)/3*(1-ss(t,FIM,FIM+3));                 // 0 a 1; se acaba mal, FIM é a ponte
+```
+
+| O quê | Como | Cuidado |
+|---|---|---|
+| Cor e luz | Em `env(t)`: misturar a cor de `sun` e `hemi` do quente para o azul, e baixar a intensidade, com `amb(t)` | O céu (`skyTex`) também tem de mudar |
+| Sombras maiores | Baixar o sol (`sun.position`), para as sombras se alongarem | Ver se não tapam a cara |
+| Luzes que falham | Baixar e subir a força da luz em 0,4 s ou mais, duas ou três vezes, e deixá-la fraca | Piscar depressa conta como clarão. `ST.oscuro` apaga as janelas de repente: usar só com elas longe |
+| Nevoeiro | `ST.niebla`, a aproximar aos poucos. Exemplo em `cenarios-extra/medida/` | Bancos de nevoeiro riscam o chão em planos fechados |
+| Aproximação lenta | `p` para `p2` no mesmo plano | Não atravessar nada |
+| O monstro de baixo | Câmara junto ao chão, a apontar para cima, a deslizar até ele. Antes, só a sombra ou os olhos (`sil:1` em `medidor.js`) | Não o mostrar inteiro mais de 1 a 2 s |
+| Tomi sempre visível | Uma luz quente só para ele (`ST.luz`) e o tom da personagem (`TIN`) menos escuro do que o cenário | Ver o still em tamanho de telemóvel |
+| Som | No `mix2.py`: baixar as faixas ou os agudos da música por nível, `zumbido` no 3, tudo a zero durante 1 s antes do 4, `latido` se fizer falta | O som forte do 4 é um dos três do vídeo. `voicecheck` nas três linhas |
+
+Se o `ritmo.py` contar uma mudança brusca numa subida, alongar essa subida.
 
 ## A luz e o medo
 

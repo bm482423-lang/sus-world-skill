@@ -56,9 +56,15 @@ Três momentos: antes da voz, antes do render e com o mp4 pronto. Cada um é mai
 - [ ] 150 a 175 palavras (R11)
 - [ ] Há pelo menos 4 pausas de 1 s ou mais marcadas no guião (R11)
 
-### 6. Formato
+### 6. O ambiente piora?
 
-- [ ] O estilo é o que vem a seguir ao do último vídeo feito, na ordem A, B, C (R12)
+- [ ] Cada subida de nível tem ao lado a falha do Tomi que a causa, com o segundo (R15)
+- [ ] Começa no nível 1, e há 1 s de silêncio marcado antes do nível 4 (R15)
+- [ ] Nenhuma subida gasta um corte, e nenhuma cai numa pista (R15, R7)
+
+### 7. Formato
+
+- [ ] Não há PAUSA em [temas.md](../referencias/temas.md#de-quem-é-a-vez), e o estilo é o primeiro da fila ou, sem fila, o que vem a seguir ao do último vídeo feito (R12)
 - [ ] Gancho, ponte, título, época e limites: tudo "sim" na tabela da R12
 - [ ] Depois da última cena não há nenhuma pergunta a quem vê nem pedido para mandar o vídeo (R12)
 
@@ -77,6 +83,7 @@ Três momentos: antes da voz, antes do render e com o mp4 pronto. Cada um é mai
 - [ ] No frame 0, a cabeça do Tomi ocupa cerca de dois terços da largura, com 0 ou 1 coisas estranhas (R14)
 - [ ] Vi os stills dos segundos 4 a 12, um por segundo: o Tomi está em pelo menos 7 dos 9 (R13)
 - [ ] A imagem da revelação percebe-se sem ler a legenda
+- [ ] Um still de cada nível, lado a lado: vê-se piorar, e o Tomi reconhece-se em todos, em tamanho de telemóvel (R15)
 - [ ] As legendas não tapam olhos nem bocas
 
 **Teste sem som:** pôr a folha de stills por ordem e contar a história só com ela. Se não se consegue, falta uma imagem, e não uma frase.
@@ -90,6 +97,7 @@ Três momentos: antes da voz, antes do render e com o mp4 pronto. Cada um é mai
 - [ ] Frame 0 igual à capa e igual ao último; o loop não salta
 - [ ] Nenhum frame vazio ou preto por engano
 - [ ] Folha com 3 frames por segundo, com legendas, vista do princípio ao fim
+- [ ] O segundo antes do nível 4 está mesmo em silêncio, medido no mp4 (R15)
 - [ ] Depois da revelação há mesmo 1 a 2 s para assentar
 - [ ] As duas frases da história, ditas agora, ainda são as do início
 
@@ -111,6 +119,8 @@ Só se agenda com tudo certo. O que não consigo verificar é o som ao ouvido: m
 | Mudanças a mais no mp4 | Trocar cortes por deslizar | Tirar clarões | – |
 | Nada piora entre os 4 e os 12 s | Trazer para os 6 s a cena mais forte até aos 25 s | Passar a explicação para depois | Outra ideia |
 | Primeira imagem com coisas a mais | Aproximar a câmara da cara | Deixar a segunda coisa entrar depois de 1 s | – |
+| Os níveis parecem iguais (R15) | Afastar as cores dos dois | Juntar nevoeiro ou tirar um som | – |
+| O Tomi perde-se no escuro (R15) | Uma luz só para a cara dele | Clarear o nível 3 | – |
 | Não me sinto com ela | Um gesto que lhe custe alguma coisa | Fazer o gesto causar o problema | – |
 
 **Depois de mudar o enredo, a verificação A começa outra vez do princípio.** Uma correção numa ponta costuma partir a outra.

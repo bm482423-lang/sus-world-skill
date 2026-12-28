@@ -9,6 +9,7 @@ Tomi (boné verde, camisola amarela), Nacho (afro, camisola vermelha 10), Lu (do
 - Movimento vivo e luz sempre ligados (Bruno, 2026-12-27): ver "Movimento e luz" em `motor/README.md`.
 - Chuva, neve, fumo, relâmpago, nuvem de aparecer, passagens e fundos prontos quando a história pedir (Bruno, 2026-12-27): ver "Efeitos, fundos prontos e passagens" em `motor/README.md`.
 - **Imagem calma** (Bruno, 2026-12-27): no máximo 12 mudanças bruscas no vídeo todo, a contar cortes, clarões, passagens e câmara muito rápida. Dentro do mesmo lugar a câmara desliza de um plano para o outro, sem cortar. Como se faz: [guia 05](../guia/05-ritmo.md).
+- **O ambiente fica mais assustador por níveis** (Bruno, 2026-12-28): luz, cor, nevoeiro e som pioram com cada falha do Tomi, devagar e sem cortes, e o Tomi vê-se sempre bem. Regra: [R15](../guia/02-regras.md). Como se faz: [guia 05](../guia/05-ritmo.md#o-ambiente-por-níveis).
 - As personagens nunca ficam dentro de objetos nem tapadas por eles. Nada atravessa nada.
 - Se o segredo é um objeto do cenário, escondê-lo até à revelação (no vídeo da estrela, o cerro e o poste só aparecem quando se afasta o plano). Ver o frame 0 com esta pergunta: já se percebe o final?
 - Nos planos abertos as personagens ficam à altura das legendas (y 1480): descê-las para y 1740 com `capY` em `post.js`.
@@ -31,7 +32,7 @@ Tomi (boné verde, camisola amarela), Nacho (afro, camisola vermelha 10), Lu (do
 - Se o download direto estiver bloqueado, usar o `fallback_download_url` (storage.googleapis.com).
 
 ## Música e efeitos
-- Música nova em cada vídeo, que acompanhe a emoção e possa dar a volta no loop.
+- Música nova em cada vídeo, que acompanhe a emoção e os níveis do ambiente (R15), e possa dar a volta no loop.
 - Efeitos só para o que se vê acontecer, no frame certo, sempre abaixo da voz, sem número a cumprir. Quase todos discretos: no máximo três fortes no vídeo todo ([guia 05](../guia/05-ritmo.md)). O ambiente muda com o sítio.
 - Procurar primeiro em `motor/a/` antes de gerar efeitos novos.
 - Volume final: −14 LUFS.

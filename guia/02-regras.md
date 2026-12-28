@@ -1,10 +1,10 @@
 # 2. As regras, uma a uma
 
-Há **14 regras obrigatórias** (R1 a R14) e **28 técnicas opcionais**: T1 a T9 aqui, T10 a T28 em [09](09-tecnicas-extra.md). Não há mais nenhuma. Se outro ficheiro parecer pedir algo que não está aqui, é explicação ou exemplo.
+Há **15 regras obrigatórias** (R1 a R15) e **28 técnicas opcionais**: T1 a T9 aqui, T10 a T28 em [09](09-tecnicas-extra.md). Não há mais nenhuma. Se outro ficheiro parecer pedir algo que não está aqui, é explicação ou exemplo.
 
 Cada regra diz sempre o mesmo: o que fazer, o que não fazer, um exemplo certo, um errado, quando passa, quando falha e como se arranja.
 
-**Como se usam:** um vídeo só avança com as 14 em "passa". Não há "quase passa". As opcionais nunca fazem um vídeo falhar.
+**Como se usam:** um vídeo só avança com as 15 em "passa". Não há "quase passa". As opcionais nunca fazem um vídeo falhar.
 
 Os exemplos vêm do SANTA (publicado), de outros vídeos nossos e da SOPA, a história completa de [07 Exemplos](07-exemplos.md).
 
@@ -24,6 +24,7 @@ Os exemplos vêm do SANTA (publicado), de outros vídeos nossos e da SOPA, a his
 | R12 | Formato fixo do canal | Canal |
 | R13 | Dos 4 aos 12 s, piora para o Tomi; explica-se depois | Não perder gente no começo |
 | R14 | A primeira imagem é uma cara grande e uma só coisa estranha | Não perder gente no começo |
+| R15 | O ambiente fica mais assustador, por níveis | Suspense e medo |
 
 ---
 
@@ -164,7 +165,7 @@ Cada linha é sim ou não.
 | Nada dirigido a quem vê no fim | Nem pergunta, nem frase a pedir para mandar o vídeo a alguém. Nem na voz, nem no ecrã, nem no texto da publicação (Bruno, 2026-12-27) | Da última cena passa-se logo à ponte do loop | "¿Quién de tu casa cocina peor que don Ramón?" ou "Mándaselo al que siempre pide más sal." |
 | Ponte do loop | 3 a 7 palavras finais que ligam à primeira frase | "Y esta noche, no lo olvides…" | "Fin." |
 | Título | "Y si…" ou "Y quién…", uma palavra em MAIÚSCULAS, menos de 60 caracteres, sem emojis nem hashtags, sem denunciar o final | "Y si un monstruo probara tu SOPA" | "El monstruo que solo quería SAL 😱" |
-| Estilo | É o que vem a seguir ao do último vídeo feito, na ordem A, B, C: A, uma pessoa estranha; B, um lugar estranho; C, um segredo do dia a dia | O último foi A, este é B | Dois A seguidos, ou saltar do A para o C |
+| Estilo | É o primeiro da [fila](../referencias/temas.md#de-quem-é-a-vez) ou, com ela vazia, o que vem a seguir ao do último vídeo feito, na ordem A, B, C: A, uma pessoa estranha; B, um lugar estranho; C, um segredo do dia a dia | A fila diz C, este é C | Trocar de estilo sem o Bruno pedir |
 | Época | O tema serve para a data em que sai | Reis a 5 de janeiro | Natal a 10 de janeiro |
 | Limites | Sem sangue, violência gráfica nem morte mostrada. Sem pessoas reais ou famosas | Uma sombra atrás da porta | Uma arma usada contra alguém |
 | Pedidos | Nunca pedir likes, follows nem partilhas | | "Dale like" |
@@ -205,6 +206,35 @@ Pedido do Bruno, 2026-12-28. É o frame 0, que é também a capa e o último fra
 - **Falha se:** a frase precisa de um "e também".
 - **Como se arranja:** aproximar a câmara, e deixar a segunda coisa entrar depois de 1 s.
 - **O que não sabemos:** que a primeira imagem é que faz passar à frente é uma pista, com 5 vídeos comparados. Os dois terços são um número do Claude.
+
+## R15. O ambiente fica mais assustador, por níveis (obrigatória)
+
+Pedido do Bruno, 2026-12-28: "quando o monstro aparece deve ser mais aterrador", e "quando o tomi falha o ambiente do video fica mais assustador tal como os graficos para causar suspense". Vale para os vídeos novos, nos três estilos. **Cada falha do Tomi sobe um nível.**
+
+| Nível | Quando | Imagem | Som |
+|---|---|---|---|
+| 1. Normal | Do início até à primeira falha | Cores quentes, luz do dia | Sons do sítio, música completa |
+| 2. Primeira falha | O que piora entre os 4 e os 12 s (R13) | Cores mais frias, sombras maiores | A música perde instrumentos |
+| 3. Segunda falha | O que ele fez corre mal | As luzes falham, entra nevoeiro, a câmara aproxima-se devagar | Um som grave |
+| 4. O monstro aparece | O pior momento | Primeiro só a sombra ou os olhos; depois enorme, visto de baixo | **1 s de silêncio total**, e depois um som forte |
+| 5. Depois do twist | Da revelação à ponte | Acaba bem: a cor volta. Acaba mal: fica escuro | Acaba bem: a música volta. Acaba mal: quase nada |
+
+- **Fazer:** escurecer **dentro da mesma cena**, devagar, com a câmara a deslizar. Só se sobe; só se desce no nível 5.
+- **Fazer:** mostrar pouco o monstro. O que não se vê bem mete mais medo.
+- **Fazer:** manter o Tomi sempre bem visível, com luz na cara, porque muita gente vê no telemóvel.
+- **Não fazer:** cortar, dar clarões ou piscar as luzes depressa para mudar de nível. As 12 mudanças bruscas da R10 não aumentam.
+- **Não fazer:** começar já no escuro. Sem o nível 1 não se nota a diferença. Se a história for de noite, o nível 1 é a noite mais acolhedora: janelas acesas, luz quente.
+- **Não fazer:** escurecer ou pôr som numa pista (R7). O ambiente muda com a falha, e não com a pista.
+- **No estilo A,** o nível 4 é a pessoa, ou o que ela esconde. **No B,** é o que há no lugar.
+- **No estilo C,** o ambiente piora à medida que o segredo cresce: cada tentativa de esconder sobe um nível. O nível 4 é o momento em que o Tomi está quase a ser descoberto. Pode não haver monstro: serve uma sombra à porta ou alguém parado a olhar para ele, com o mesmo silêncio.
+- **Se a revelação for o monstro a aparecer,** o silêncio é um só, e serve para esta regra e para a R9.
+- **Se o Tomi só falhar uma vez,** o nível 3 entra quando a consequência dessa falha o apanha. Não se inventa outra falha.
+- **O loop:** o último frame continua igual ao frame 0. Se acaba mal, a luz do frame 0 volta só durante a ponte, a deslizar.
+- **Certo (exemplo):** o Tomi esconde o vaso partido e o sol da sala arrefece. Esconde-o outra vez e o candeeiro vai-se apagando. Silêncio. Uma sombra enorme pára debaixo da porta.
+- **Errado:** tudo escuro desde o segundo 0, ou um corte com clarão para o monstro inteiro, de frente e bem iluminado.
+- **Passa se:** a coluna "Nível" do [mapa das cenas](05-ritmo.md#o-mapa-das-cenas) está cheia e cada subida tem ao lado a falha que a causa; com um still de cada nível lado a lado, vê-se a diferença sem som; o Tomi reconhece-se em todos, em tamanho de telemóvel; e há 1 s de silêncio antes do nível 4.
+- **Falha se:** dois níveis seguidos parecem iguais, uma subida não tem falha, a mudança foi feita com um corte, ou a cara do Tomi se perde no escuro.
+- **Como se arranja:** afastar mais as cores dos dois níveis; juntar uma luz só para a cara do Tomi; alongar a passagem. Como se faz no motor: [05](05-ritmo.md#o-ambiente-por-níveis).
 
 ---
 

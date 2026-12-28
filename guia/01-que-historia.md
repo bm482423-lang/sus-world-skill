@@ -15,12 +15,14 @@ O Bruno pediu a 2026-12-27: "Mete no guia para ir alternando". Eram dois estilos
 
 ### Qual é o de hoje
 
-Ver o **último vídeo feito** em [temas.md](../referencias/temas.md): a primeira linha da tabela tem o estilo entre colchetes. **Fazer o seguinte na ordem A, B, C, e depois A outra vez.** Conta a ordem em que foram feitos, e não a data em que saem.
+**Primeiro, a [fila](../referencias/temas.md#de-quem-é-a-vez).** A 2026-12-28 o Bruno pediu que o próximo fosse C, fora da vez, e disse para ainda **não o fazer**: espera até ele dizer para começar. A fila é **C, B, A**: o B que ficou para trás faz-se logo a seguir ao C.
 
-- **Certo:** o último feito é o CARRO, **A**. O próximo é **B**, depois **C**, depois **A**. (O IGLÚ, B, foi recusado e não conta.)
-- **Errado:** saltar do A para o C porque a ideia C era melhor. Guarda-se para o vídeo seguinte.
-- **Passa se:** o estilo do vídeo novo é o que vem a seguir ao da primeira linha.
-- **Falha se:** é outro qualquer. Só o Bruno pode pedir um fora da vez; depois disso, a ordem continua a partir desse.
+Com a fila vazia, ver o **último vídeo feito** em [temas.md](../referencias/temas.md): a primeira linha da tabela tem o estilo entre colchetes. **Fazer o seguinte na ordem A, B, C, e depois A outra vez.** Conta a ordem em que foram feitos, e não a data em que saem.
+
+- **Certo:** o último feito é o CARRO, **A**, e a fila diz **C, B, A**. O próximo é **C**. Depois da fila, a ordem continua a partir do A: B, C, A. (O IGLÚ, B, foi recusado e não conta.)
+- **Errado:** saltar um estilo porque a ideia do outro era melhor. Guarda-se para o vídeo seguinte.
+- **Passa se:** o estilo do vídeo novo é o primeiro da fila ou, sem fila, o que vem a seguir ao da primeira linha.
+- **Falha se:** é outro qualquer. Só o Bruno pode pedir um fora da vez; escreve-se na fila, com o que ficou para trás logo a seguir.
 
 Se nenhuma ideia do estilo de hoje passar as provas, escrevem-se mais. Não se troca de estilo.
 
@@ -167,7 +169,7 @@ Usar uma família diferente das últimas 5 revelações. Se se repete sempre a m
 
 Os estilos A e B são para assustar. No C, o medo é ser descoberto. O MIDE foi feito de propósito mais assustador do que os outros; as técnicas dele estão em [medida](../motor/cenarios-extra/medida/README.md#o-que-faz-medo-aqui-sem-sangue).
 
-O medo vem do que se espera, não do que se vê.
+O medo vem do que se espera, não do que se vê. **O ambiente sobe de nível com cada falha do Tomi ([R15](02-regras.md), obrigatória).** Estas técnicas ajudam a fazê-lo:
 
 - **Quem vê sabe antes do Tomi.** A sombra sai do nevoeiro atrás dele, e ele olha para o outro lado.
 - **Silêncio.** Parar a música vale mais do que um grito.

@@ -72,6 +72,7 @@ export function camara(c,out=0,img){c.lineJoin=c.lineCap='round';
   ell(c,0,-18,66,66);fs(c,'#3a3f55',13);ell(c,0,-18,42,42);fs(c,'#14202e',9);ell(c,-14,-32,14,11);c.fillStyle='#bfe9ff';c.fill();P(c,c=>{c.roundRect(-132,-86,62,42,8);});fs(c,'#ffe98a',9);ell(c,108,-62,20,20);fs(c,'#e2141f',9);}
 export function drawProp(c,k,x,y,t){
   c.save();c.translate(x,y);c.lineJoin=c.lineCap='round';
+  if(k==='cable'){for(const[w,q]of[[22,INK],[10,'#4a3f8a']]){c.lineWidth=w;c.strokeStyle=q;P(c,c=>{c.moveTo(0,20);c.bezierCurveTo(-60,90,50,150,-10,230);c.quadraticCurveTo(-50,290,-150,300-0);});c.stroke();}P(c,c=>{c.roundRect(-26,-34,52,56,12);});fs(c,'#f4f4f8',11);for(const q of[-12,12]){P(c,c=>{c.rect(q-5,-66,10,30);});fs(c,'#c8ccd8',7);}}
   if(k==='bell'){c.rotate(Math.sin(t*40)*.5);P(c,c=>{c.moveTo(-8,0);c.lineTo(-8,-34);c.lineTo(8,-34);c.lineTo(8,0);});fs(c,'#7a4a1f',9);P(c,c=>{c.moveTo(-40,-34);c.bezierCurveTo(-30,-50,-34,-92,0,-94);c.bezierCurveTo(34,-92,30,-50,40,-34);c.closePath();});fs(c,'#ffcf2e',11);ell(c,0,-30,9,9);fs(c,'#8a5a10',7);}
   if(k==='sopa'||k==='sopa0'){c.scale(1.15,1.15); // bowl, full or empty, with steam
     P(c,c=>{c.moveTo(-88,-30);c.bezierCurveTo(-78,34,-46,50,-34,56);c.lineTo(34,56);c.bezierCurveTo(46,50,78,34,88,-30);c.closePath();});fs(c,'#fbf8f0',13);c.save();c.clip();c.fillStyle='#2f7bdc';c.fillRect(-100,-8,200,15);c.restore();ell(c,0,-30,88,22);fs(c,k==='sopa'?'#ff9a24':'#dfe3ee',12);

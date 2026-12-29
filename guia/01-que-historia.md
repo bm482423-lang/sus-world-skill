@@ -88,7 +88,7 @@ A SOPA é um destes moldes. Foi feita antes de o Bruno o dizer, e hoje não pass
 | Numa aldeia ninguém pode dormir | Não | Aldeia e proibição: molde recusado |
 | Uma rua onde as sombras chegam antes das pessoas | Não | A 2026-12-27 encontrei mais de dez títulos iguais |
 | Uma lavandaria que devolve roupa a mais | Não | Muitas histórias de lavandarias, algumas quase iguais |
-| Uma piscina onde fica o reflexo de quem já saiu | Talvez | Não encontrei nenhum igual a essa data, mas é parecida com o ESPEJO (sai a 2027-01-09): deixar passar mais de 5 vídeos |
+| Uma piscina onde fica o reflexo de quem já saiu | Talvez | Não encontrei nenhum igual a essa data, mas é parecida com o ESPEJO (arquivado): deixar passar mais de 5 vídeos |
 
 Não começar por "En este pueblo". Começar pelo lugar ("De esta piscina…") ou pelo Tomi.
 

@@ -44,14 +44,14 @@ Com menos de ~14 vídeos, um padrão é uma **pista**, não uma prova. Não muda
 | 12-31 16:00 | UVA (extra desse dia, escolha do Bruno) | – | | | | | |
 | 12-30 | FOTO (62 s; primeiro a sair com o começo e o final novos: comparar os segundos 4 a 12, os comentários e os envios) | – | | | | | |
 | 12-31 | LLAMA (final cómico, ecrã dividido) | – | | | | | |
-| 01-01 | MUÑECO (boneco de palha que acorda, gatinho escondido) | – | | | | | |
-| 01-02 | REYES (uma carta com uma mentira pesa; a mentira era da Lu) | – | | | | | |
-| 01-03 | ESTRELLA (don Ramón acende a estrela dos Reis à manivela) | – | | | | | |
-| 01-04 | ZAPATOS (os sapatos andam sozinhos até à janela vazia do sapateiro) | – | | | | | |
-| 01-05 | ROSCA (quem esconde o bonequinho desaparece; a Lu invisível há um ano) | – | | | | | |
-| 01-06 | MANO (sai uma mão do presente; o presente era ele) | – | | | | | |
-| 01-07 | PARAGUAS (tapa a quem mais precisa; primeiro com pergunta pessoal, frase de envio, 72,8 s, chuva e passagens) | – | | | | | |
-| 01-08 | MALETA | – | | | | | |
+| arquivado | MUÑECO (boneco de palha que acorda, gatinho escondido) | – | | | | | |
+| arquivado | REYES (uma carta com uma mentira pesa; a mentira era da Lu) | – | | | | | |
+| arquivado | ESTRELLA (don Ramón acende a estrela dos Reis à manivela) | – | | | | | |
+| arquivado | ZAPATOS (os sapatos andam sozinhos até à janela vazia do sapateiro) | – | | | | | |
+| arquivado | ROSCA (quem esconde o bonequinho desaparece; a Lu invisível há um ano) | – | | | | | |
+| arquivado | MANO (sai uma mão do presente; o presente era ele) | – | | | | | |
+| arquivado | PARAGUAS (tapa a quem mais precisa; primeiro com pergunta pessoal, frase de envio, 72,8 s, chuva e passagens) | – | | | | | |
+| arquivado | MALETA | – | | | | | |
 | 12-29 | CARRO (o Bruno disse "gostei" e adiantou-o de 01-10; abertura nova, R13 e R14; sem pergunta no final; estilo A) | – | | | | | |
 | 12-29 (16:00) | GORRA (estilo C, o primeiro; ambiente que escurece por níveis, R15; música criada cena a cena; técnicas opcionais T17, T21 e T23) | – | | | | | |
 

@@ -1,6 +1,6 @@
 # Acampamento na neve ("Y quién NACIÓ debajo de tu gorra")
 
-Estilo C, o primeiro feito com este estilo de propósito. **É o ponto de partida para os vídeos novos** (motor mais recente, música criada cena a cena). Um só lugar, com a câmara a deslizar da direita para a esquerda: rochas, bloco de gelo, fogueira e tenda. 3 passagens, o resto desliza.
+Estilo C, o primeiro feito com este estilo de propósito. Música criada cena a cena. O ponto de partida para os vídeos novos é agora `../recreativas/`. Um só lugar, com a câmara a deslizar da direita para a esquerda: rochas, bloco de gelo, fogueira e tenda. 3 passagens, o resto desliza.
 
 Para usar: copiar `motor/` para uma pasta de trabalho e depois estes ficheiros por cima. Correr `npm i --ignore-scripts`, `bash objetos.sh` e `sed 's/BUNDLE/main.b.js/' page.html > main.html`. São 2214 frames (73,8 s): `node render.mjs 820$w $w 4 0 2214`, e `-t 73.8` no `enc.sh`.
 

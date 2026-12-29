@@ -1,0 +1,13 @@
+# Arcade cabinet 0.86 wide, 1.95 tall, front is -y
+_perfil = [(-0.42,0),(0.40,0),(0.40,1.92),(-0.26,1.95),(-0.30,1.66),(-0.10,1.58),(-0.16,1.02),(-0.50,0.88),(-0.50,0.74),(-0.38,0.66)]
+lados = union([extrude2d(_perfil, x-0.035, x+0.035, plane="yz") for x in [-0.395,0.395]]) | mat("lados", color=(0.92,0.20,0.36))
+cuerpo = union([box(0.74,0.70,0.68,at=(0,0.02,0.36)), box(0.74,0.50,1.20,at=(0,0.13,1.28)), box(0.74,0.60,0.10,at=(0,0.05,1.88))]) | mat("cuerpo", color=(0.17,0.14,0.32))
+panel = box(0.74,0.40,0.07,at=(0,-0.28,0.84)) | bevel("all",0.02) | mat("panel", color=(1.0,0.78,0.14))
+marco = box(0.72,0.05,0.56,at=(0,-0.115,1.30)) | bevel("all",0.02) | mat("marco", color=(0.10,0.08,0.18))
+glass_pantalla = box(0.60,0.05,0.44,at=(0,-0.135,1.30)) | bevel("all",0.02) | mat("pantalla", color=(0.25,0.90,0.95))
+glass_letrero = box(0.72,0.05,0.22,at=(0,-0.255,1.79)) | bevel("all",0.02) | mat("letrero", color=(1.0,0.62,0.85))
+thin_palanca = union([cyl(0.018,0.14,segs=12,at=(-0.20,-0.32,0.94))]) | mat("palanca", color=(0.8,0.8,0.9))
+bola = sphere(0.055,segs=18,at=(-0.20,-0.32,1.03)) | mat("bola", color=(0.95,0.16,0.18))
+botones = union([cyl(0.036,0.05,segs=16,at=(x,y,0.89)) for (x,y) in [(0.02,-0.30),(0.13,-0.34),(0.24,-0.30),(0.13,-0.22)]]) | mat("botones", color=(0.20,0.80,0.45))
+monedero = box(0.26,0.05,0.30,at=(0,-0.345,0.36)) | bevel("all",0.02) | mat("monedero", color=(0.62,0.66,0.80))
+ranura = union([box(0.03,0.03,0.09,at=(x,-0.375,0.40)) for x in [-0.06,0.06]]) | mat("ranura", color=(0.10,0.08,0.18))

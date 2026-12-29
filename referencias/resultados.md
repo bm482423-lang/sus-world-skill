@@ -19,7 +19,7 @@ Com menos de ~14 vídeos, um padrão é uma **pista**, não uma prova. Não muda
 ## O que o Bruno acha que funciona melhor, por confirmar nos números
 - 2026-12-27: histórias estranhas e meio assustadoras (a cidade onde todos andam de costas, o gigante adormecido). No mesmo dia achou esse molde muito visto e pediu para alternar dois estilos, A (uma pessoa estranha) e B (um lugar estranho); disse também que "coisas assustadoras aumentam" o público. A 2026-12-28 juntou-se o C (um segredo do dia a dia). Marcar o estilo de cada vídeo e comparar. Ver [temas.md](temas.md).
 
-## Números (lidos a 2026-12-24; SANTA no YouTube e MERIENDA a 2026-12-25; SANTA, TODOS, NIEVE, OLVIDARA e Compilação a 2026-12-27, 11:36; todos os de 12-23 em diante outra vez a 2026-12-28: YouTube às 09:58, TikTok às 04:22, Instagram às 11:36)
+## Números (lidos a 2026-12-24; SANTA no YouTube e MERIENDA a 2026-12-25; SANTA, TODOS, NIEVE, OLVIDARA e Compilação a 2026-12-27, 11:36; todos os de 12-23 em diante outra vez a 2026-12-28: YouTube às 09:58, TikTok às 04:22, Instagram às 11:36; de OLVIDARA em diante, Instagram e TikTok a 2026-12-29, 11:40)
 "–" quer dizer sem dados. "Saltaram" é quem saiu nos primeiros 3 s no Instagram.
 
 | Data | Vídeo | YouTube | Instagram | TikTok | Tempo médio IG | Tempo médio TikTok | Saltaram |
@@ -37,10 +37,10 @@ Com menos de ~14 vídeos, um padrão é uma **pista**, não uma prova. Não muda
 | 12-24 | Compilação 1 | 34 | | | | | |
 | 12-25 | TODOS (3 dias e meio) | 1336 | 1545 | 295 | 23,9 s | 11,0 s | 24,2% |
 | 12-26 | NIEVE (2 dias e meio; o Bruno achou-o confuso) | 1285 | 344 | 273 | 16,8 s | 7,8 s | 29,9% |
-| 12-27 | OLVIDARA (36 h, ainda a crescer; primeiro com o teste "tem de fazer sentido") | 1360 | 1308 | 269 | 20,6 s | 12,5 s | 38,6% |
-| 12-27 (16:00) | SOPA (19 h, ainda a crescer; segundo vídeo do mesmo dia; primeiro com o guia novo e o ritmo calmo, 74,6 s) | 1411 | 1715 | – | 33,8 s | – | 25,5% |
-| 12-28 | MONTAÑA (11 h, ainda a crescer; primeiro com todas as regras da história e com a voz do Roberto fixa, 72,4 s, ritmo antigo) | 1218 | 1252 | 75 | 31,0 s | 14,1 s | 24,9% |
-| 12-28 (16:00) | MIDE (estilo A, ritmo calmo, 75 s, mais assustador de propósito: comparar com a SOPA) | – | | | | | |
+| 12-27 | OLVIDARA (2 dias e meio; primeiro com o teste "tem de fazer sentido") | 1360 | 1308 | 269 | 20,6 s | 12,5 s | 38,6% |
+| 12-27 (16:00) | SOPA (43 h; segundo vídeo do mesmo dia; primeiro com o guia novo e o ritmo calmo, 74,6 s) | 1411 | 1716 | – | 33,8 s | – | 25,5% |
+| 12-28 | MONTAÑA (35 h; primeiro com todas as regras da história e com a voz do Roberto fixa, 72,4 s, ritmo antigo) | 1218 | 1259 | 248 | 30,9 s | 11,7 s | 25,0% |
+| 12-28 (16:00) | MIDE (19 h; estilo A, ritmo calmo, 75 s, mais assustador de propósito) | – | 184 | – | 24,0 s | – | 29,2% |
 | 12-31 16:00 | UVA (extra desse dia, escolha do Bruno) | – | | | | | |
 | 12-30 | FOTO (62 s; primeiro a sair com o começo e o final novos: comparar os segundos 4 a 12, os comentários e os envios) | – | | | | | |
 | 12-31 | LLAMA (final cómico, ecrã dividido) | – | | | | | |
@@ -52,10 +52,12 @@ Com menos de ~14 vídeos, um padrão é uma **pista**, não uma prova. Não muda
 | arquivado | MANO (sai uma mão do presente; o presente era ele) | – | | | | | |
 | arquivado | PARAGUAS (tapa a quem mais precisa; primeiro com pergunta pessoal, frase de envio, 72,8 s, chuva e passagens) | – | | | | | |
 | arquivado | MALETA | – | | | | | |
-| 12-29 | CARRO (o Bruno disse "gostei" e adiantou-o de 01-10; abertura nova, R13 e R14; sem pergunta no final; estilo A) | – | | | | | |
+| 12-29 | CARRO (11 h, ainda a crescer; o Bruno disse "gostei"; abertura nova, R13 e R14; sem pergunta no final; estilo A, 73,9 s) | – | 2068 | 275 | 41,1 s | 21,4 s | 20,8% |
 | 12-29 (16:00) | GORRA (estilo C, o primeiro; ambiente que escurece por níveis, R15; música criada cena a cena; técnicas opcionais T17, T21 e T23) | – | | | | | |
+| 2027-01-01 | BAILA (estilo B; parte de uma moda do momento, os vídeos de dança; R13, R14, R15; música criada cena a cena; técnicas opcionais T8 e T15; 73,2 s) | – | | | | | |
 
 ## Pistas até agora
+- **CARRO (só 11 h, lido a 2026-12-29 às 11:40):** o maior tempo médio de sempre no Instagram (41,1 s, 56% do vídeo; o SANTA tem 54%) e no TikTok (21,4 s; o SANTA tem 15,7 s), e quase o menor número de saltos (20,8%). É o primeiro com a abertura nova (R13, R14) e sem pergunta final. É uma pista a favor da abertura nova: confirmar com a GORRA e o BAILA. O MIDE, também do estilo A mas com a abertura antiga, tem 24,0 s e 29,2%.
 - **O começo (YouTube Studio, 2026-12-27, 23:58):** ainda a ver, OLVIDARA 85% aos 7 s e 64% aos 12 s; NIEVE 90% e 67%; TODOS 83% aos 6 s e 66% aos 11 s. Continuaram a ver no feed: OLVIDARA 59,3%, SOPA 58,0% (8 h), NIEVE 57,3%, TODOS 69,8%, SANTA 75,9%. Tempo médio: SOPA 0:49 de 1:15, OLVIDARA 0:38 de 1:04. Daqui vêm as regras R13 e R14 do guia (Bruno, 2026-12-28): nos primeiros vídeos com elas, comparar estes mesmos segundos.
 - **SANTA:** o vídeo mais visto do canal no YouTube (7437 views, 153 gostos; o melhor antes era a PIZZA, com 4359), mais de 3 vezes o melhor TikTok anterior e o maior tempo médio. No Instagram tem também o maior tempo médio até agora (32,0 s, contra 30,6 s da Ruleta), mas ainda só com 171 views. Mudaram várias coisas ao mesmo tempo (época, personagem conhecida, título no primeiro frame, alguém que sabe o teu segredo), por isso não se sabe qual contou.
 - **"Y quién…" com um pequeno roubo do dia a dia:** média de 2822 views no YouTube, contra 1412 nos "Y si…" (3 contra 4 vídeos).
@@ -79,6 +81,7 @@ Com menos de ~14 vídeos, um padrão é uma **pista**, não uma prova. Não muda
 | IGLÚ | 7 (o `planos.py` conta 4) | 6,0 | não saiu, recusado |
 | CARRO | 1 (o `planos.py` conta 2) | 3,4 | ainda não saiu |
 | GORRA | 0 (o `planos.py` conta 3) | 5,0 | ainda não saiu |
+| BAILA | 0 (o `planos.py` conta 2) | 6,4 | ainda não saiu |
 
 Atualização de 2026-12-28: a MONTAÑA (32 mudanças) segurou mais gente no feed do que a SOPA (6), por isso o ritmo calmo ainda NÃO está provado.
 

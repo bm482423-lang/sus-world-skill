@@ -1,5 +1,7 @@
 # Motor dos vídeos
 
+**Para fazer um vídeo chega o [API.md](API.md)**, com a base pronta (`base/`, criada por `nuevo.sh`). Este README explica a versão antiga (`story.js`, `post.js`, `mix2.py` desta pasta) e as escolhas do Bruno; serve de consulta.
+
 three.js no Chrome sem janela, sem GPU. A versão que está aqui desenha "Y quién está detrás del ESPEJO" (1688 frames, 56,27 s): copiar a pasta e mudar a história.
 
 ## Comandos (dentro da pasta copiada)

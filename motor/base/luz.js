@@ -1,0 +1,3 @@
+// light: [sun, strength, sky side, ground side, strength]; d camp by day, f colder, w warm memory, c dusk, n night without fire, b pink dawn, m the reveal
+const LUZ={d:['#fff0dc',2.0,'#dfe9ff','#b4c4ee',1.6],f:['#e6ecff',1.6,'#cbdaff','#8fa4dc',1.45],w:['#ffd9a0',2.3,'#fff0d8','#f0c8b0',1.7],c:['#a9b4f0',1.0,'#8f9fe6','#46559e',1.2],n:['#7f9ff4',.7,'#7389e0','#26367a',.95],b:['#ffc9b4',1.5,'#f3d4f0','#a59ad6',1.45],m:['#b9a4f0',.95,'#a797e4','#4c4590',1.1],i:['#fff',1,'#fff','#fff',1],in:['#fff',1,'#fff','#fff',1]};
+const CIELO={d:['#3f7ad0','#8fbdf0','#e9f0ff'],f:['#35589e','#7b9bd6','#c4d2f0'],w:['#f0a878','#fbd0a4','#fff0d8'],c:['#1a2460','#46509c','#a486b8'],n:['#050a26','#0b1540','#1a2560'],b:['#4a5cae','#c58fc4','#ffd0b8'],m:['#1c1848','#4a3a86','#8a64a4']};

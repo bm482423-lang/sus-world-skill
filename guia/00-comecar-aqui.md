@@ -18,7 +18,7 @@ O modelo é o vídeo do SANTA. O Bruno disse que é "mais calmo e fixa muito mai
 | 8 | [08 Erros nossos](08-erros.md) | O que já correu mal, e como se corrige | Quando um teste falha |
 | 9 | [09 Técnicas extra](09-tecnicas-extra.md) | Mais 19 opcionais, para a ideia, o meio, a revelação, o som e a revisão | Ao escolher a ideia, e quando uma parte estiver fraca |
 
-Ler os nove antes de cada vídeo. São compridos porque explicam bem, não porque peçam muita coisa: o que é obrigatório cabe na lista a seguir.
+Para fazer um vídeo lê-se a [folha de trabalho](../FOLHA.md), que tem tudo o que é obrigatório (Bruno, 2026-12-29). Estes nove ficheiros são para consulta: abre-se o que a folha indica, ou o que explica o teste que falhou.
 
 ## O que é obrigatório
 

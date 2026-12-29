@@ -1,6 +1,6 @@
 # Salão de jogos ("Y quién BAILA detrás de ti")
 
-Estilo B. **É o ponto de partida para os vídeos novos** (motor mais recente). Um só lugar, com a câmara sempre de frente para a máquina de baile e o corredor escuro por trás: "atrás" é sempre para o fundo do ecrã. 2 passagens (noite e loop), o resto desliza.
+Estilo B. Os vídeos novos partem de `../../base/` (ver `../../API.md`); daqui tira-se o cenário e as ideias. Um só lugar, com a câmara sempre de frente para a máquina de baile e o corredor escuro por trás: "atrás" é sempre para o fundo do ecrã. 2 passagens (noite e loop), o resto desliza.
 
 Para usar: copiar `motor/` para uma pasta de trabalho e depois estes ficheiros por cima. Correr `npm i --ignore-scripts`, `bash objetos.sh maquina recreativa mostrador manota` e `sed 's/BUNDLE/main.b.js/' page.html > main.html`. São 2196 frames (73,2 s): `node render.mjs 820$w $w 4 0 2196`, e `-t 73.2` no `enc.sh`. Com 11 máquinas em cena o render é lento, cerca de 2 frames por segundo com 4 processos (uns 20 minutos).
 

@@ -26,7 +26,7 @@ function env(t){const[a,b,k]=ST.sky,q=k.toFixed(2)+a+b;
   if(q!==skyK){skyK=q;const g=skyC.getContext('2d'),G=g.createLinearGradient(0,0,0,960);CIELO[a].forEach((c,i)=>G.addColorStop([0,.55,1][i],'#'+mzc(c,CIELO[b][i],k).getHexString()));g.fillStyle=G;g.fillRect(0,0,8,960);skyT.needsUpdate=true;}
   const A=LUZ[a],B=LUZ[b],I=LUZ['i'],j=ST.int||0,N=(x,y,z)=>lp(lp(x,y,k),z,j),Q=(o,x,y,z)=>o.copy(mzc(x,y,k)).lerp(cB.set(z),j);
   Q(sun.color,A[0],B[0],I[0]);sun.intensity=N(A[1],B[1],I[1]);Q(hemi.color,A[2],B[2],I[2]);Q(hemi.groundColor,A[3],B[3],I[3]);hemi.intensity=N(A[4],B[4],I[4]);
-  const X=cam.position.x;sun.position.set(X+(ST.inn?3:-5),12,ST.inn?-10:9);sun.target.position.set(X,0,-1);sun.target.updateMatrixWorld();}
+  const X=cam.position.x;const[sx,sy,sz]=ST.sol||(ST.inn?[3,12,-10]:[-5,12,9]);sun.position.set(X+sx,sy,sz);sun.target.position.set(X,0,-1);sun.target.updateMatrixWorld();}
 function hideUnused(){for(const b of pool.values()){if(!b.used){b.mesh.visible=false;b.sh.visible=false;}b.used=0;}}
 function draw3d(t,g){NOW=t;const c=setCam(t);if(OPT.mov)past(t);acts(t);env(t);hideUnused();paint(c);g.drawImage(gl,0,0);return{c};}
 const proj=(x,y,z)=>{const v=new T.Vector3(x,y,z).project(cam);return[(v.x+1)/2*W,(1-v.y)/2*H];};

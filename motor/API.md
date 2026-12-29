@@ -26,7 +26,7 @@ bash niv.sh a/m1.mp3                            # volume por segundo
 - Tempo: `ss(t,a,b)` 0→1 suave · `lp(a,b,k)` · `cl(x)` 0..1 · `pop(t,a,d)` salta para 1 · `back(k)` · `kf(t,[[t0,v],[t1,v]])` (números ou listas) · `sw(t,[[t0,v]…])` sem suavizar · `hop(t,a,b,p,q,h)` salto de p para q · `inR(t,a,b)` · `mzc(corA,corB,k)` cor (`'#'+….getHexString()`) · `proj(x,y,z)` ponto do ecrã.
 - Personagem: `const lu=mk1('lu')`; `lu(x,y,z,escala,pose)`. A mesma figura duas vezes: `mk1('x1','x1b')`. Altura 1,6 com escala 1; Tomi .92, don Ramón 1.12, Nacho .94. Câmara do lado +z. x para a direita.
 - `put(chave,x,y,z,g=>{…desenho 2D…},assinatura,{s,rz,tint,flip,gy})` para um desenho solto. `drawProp(g,'cap',x,y,t)`.
-- Ambiente: `ST={sky:['d','c',k],niebla:[perto,longe,cor],luz:[x,y,z,força],…}`; `TIN` = tom das personagens; `int`/`inn` para interiores.
+- Ambiente: `ST={sky:['d','c',k],niebla:[perto,longe,cor],luz:[x,y,z,força],…}`; `TIN` = tom das personagens; `sol:[x,y,z]` = de onde vem a luz (mais baixo = sombras mais compridas); `int`/`inn` para interiores.
   Céus e luzes em `luz.js`: `d` dia, `f` dia frio, `w` memória quente, `c` anoitecer, `n` noite, `b` madrugada, `m` revelação, `i`/`in` neutro. Novos: `LUZ.x=[sol,força,céu,chão,força]`, `CIELO.x=[cima,meio,baixo]`.
 - Planos `SH`: um por linha. `{t,d,p,p2,l,l2,f}`: desliza em `d` s até `p`, e segue de `p` a `p2`, a olhar de `l` a `l2`, lente `f` (36–38). `cut:1`, `whip:1`, `cut:1,tr:'PaperTear',td:.6` mudam de lugar (`ComicPanels, ImpactFrames, BurnThrough, SplatterWipe, Shatter`). `sh:t` = abanão. Rodar mais de 60° pede `d` ≥ .6. O último plano começa em `LOOP` e é igual ao primeiro.
 - Distâncias que resultam: cara grande `p` a 3,3 de z da personagem, olhar a y 1,56; corpo inteiro a 6–8; legendas a y 1610 px (`capY`).
@@ -45,7 +45,7 @@ bash niv.sh a/m1.mp3                            # volume por segundo
 
 **Personagens (`LOOKS`):** tomi, nacho, lu, ramon, mateo · mama, abuelo, chema (sapateiro), mar, meche, pablo, tbebe · idades: viejo, tviejo, tviejo2, nviejo, luvieja, ramonB, m20, m30, m50, r10…r70, rnino · melchor, gaspar, baltasar · figurantes x1…x5. Nova: em `story.js`, `LOOKS.nova={shirt,pants,shoe,hair,hc,…}`; `hair`: cap, afro, buns, bun, long, loose, side, flat, spiky, beanie, old, none; opções `dress, apron, glasses, stache, scarf:'#cor', hood, susp, wr, old, lash, ear, band, beret, rayas, crown, skin`.
 
-**Objetos na mão:** aguja alto antorcha(0) balde ball bandeja(0) baston bell bolsa caballito cam camL cap catalejo cazo cereza cono(0) cuaderno dulce farol foto gato hoja huevo jar lapiz leche marker martillo moneda mtorta(2) mug nota paja papa perro(2) phone rey(2) salb salv sombrero sopa(0) suit tamal tape tazon tel(0) tijeras torta trapo uva vaso zana, e `caja`, `plato:n`, `zap:cor:escala`, `cera:n`. O `(0)` é vazio ou apagado. Novo: uma linha `if(k==='nome'){…}` em `drawProp` de `chars.js`, com `P(c,c=>{…});fs(c,'#cor',11);`.
+**Objetos na mão:** aguja alto antorcha(0) balde ball bandeja(0) baston bell bolsa cable caballito cam camL cap catalejo cazo cereza cono(0) cuaderno dulce farol foto gato hoja huevo jar lapiz leche marker martillo moneda mtorta(2) mug nota paja papa perro(2) phone rey(2) salb salv sombrero sopa(0) suit tamal tape tazon tel(0) tijeras torta trapo uva vaso zana, e `caja`, `plato:n`, `zap:cor:escala`, `cera:n`. O `(0)` é vazio ou apagado. Novo: uma linha `if(k==='nome'){…}` em `drawProp` de `chars.js`, com `P(c,c=>{…});fs(c,'#cor',11);`.
 
 ## set.js
 - `mk(pai,geometria,cor,x,y,z,{r,s,w:0 sem contorno,cast:false,e:brilho})`, `box(p,w,h,d,cor,x,y,z,o)`, `cyl(p,r1,r2,h,…)`, `sph(p,r,…)`, `tor(p,r,tubo,…)`, `sign(p,'TEXTO',w,h,fundo,letra,x,y,z,{border})`, `lights(p,[a],[b],n,descai,cores)`, `rnd()`, `mat(cor,brilho)`, `geo(nome,()=>…)`. **Só para chão e fundo distante.**
@@ -55,13 +55,16 @@ bash niv.sh a/m1.mp3                            # volume por segundo
 - Folha de papel ou ecrã desenhado: `CanvasTexture` num plano, com `needsUpdate=true`.
 
 ## Objetos Sculta
-Regras em `sculta/BRIEF.md`. Reutilizar primeiro (`ls sculta/*.sculta`): arbolseco arco banco barril bloque cabana caja carrito carro casa cuchara cueva escuela estufa farola fogata iglu lampara libro linterna lona maniqui mesa olla paraguas perchero pino plato portico porton puerta puesto reja rocas saco salero semaforo silla taller taza tienda trineo. Para um novo: `node_modules/.bin/sculta spec` uma vez, e um `.sculta` parecido como modelo.
+Regras em `sculta/BRIEF.md`. Reutilizar primeiro (`ls sculta/*.sculta`): arbolseco arco banco barril bloque cabana caja carrito carro casa cuchara cueva escuela estufa farola fogata iglu lampara libro linterna lona maniqui manota (mão gigante) maquina (de baile) mesa mostrador olla paraguas perchero pino plato portico porton puerta puesto recreativa reja rocas saco salero semaforo silla taller taza tienda trineo. Para um novo: `node_modules/.bin/sculta spec` uma vez, e um `.sculta` parecido como modelo.
 
 ## mix.py
 `from sonido import *`. `put('hit',t,dB,velocidade,pan,maxd=s)`, `steps(a,b,cada,dB,pan0,pan1)`, `tone(t,f0,f1,dur,dB)`, `latido(a,b,cada0,cada1,dB)`, `zumbido(a,b,Hz,dB)`, `tick, ding, boing, bubbles`. Contínuo: `A=bucle('a/viento.mp3')*env([(t,nível)…])[:,None]`. Música: `CUES=[(ficheiro,entra,sai,fade in,fade out,dB,início no ficheiro)]`. Silêncio total: `Z=[(de,até,.02)]`. `final(CUES,A,Z,ganho da música)`. Avisa `CURTA` se a faixa acabar antes. Sons prontos: `ls a/`.
 Valores habituais em dB: passos −16 a −21, pancada −6 a −9, `whoosh` −18 a −20, o som forte do nível 4 −1 a −3.
 
 ## Cuidados que já custaram tempo
+- Muitos objetos em cena tornam o render lento (11 máquinas: ~2 frames por segundo). Repetir poucos.
+- Uma figura escura no escuro quase não se vê: perto, com contorno claro, e ver esses stills em grande.
+- Sculta: `extrude2d(pontos, z0, z1)`; com um só número a peça sobe até 1 metro. Em 2D, `absellipse` até `Math.PI*2`.
 - Ver um still a meio de cada viagem: a câmara vai em linha reta.
 - Quem está atrás de uma coisa alta: subir o `y` ou aproximar em `z`.
 - O que está a mais de 7 unidades atrás do ponto para onde se olha fica desfocado.

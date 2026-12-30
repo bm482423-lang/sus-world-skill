@@ -3,6 +3,8 @@
 #include "animales.hpp"
 inline Mood TARDE{unit(V(-.75f,.52f,.62f)),V(1.55f,1.08f,.66f),V(.30f,.36f,.50f),V(.14f,.17f,.05f),unit(V(-.6f,.5f,-.7f)),V(1.5f,.85f,.42f),V(.80f,.62f,.52f),.010f,0};
 inline Mood NOCHE{unit(V(.55f,.75f,.45f)),V(.36f,.50f,.74f),V(.075f,.11f,.19f),V(.02f,.035f,.04f),unit(V(.35f,.55f,-.8f)),V(.55f,.85f,1.2f),V(.060f,.105f,.155f),.085f,1};
+inline Mood DIA{unit(V(-.55f,.75f,.62f)),V(1.55f,1.32f,1.02f),V(.36f,.44f,.58f),V(.16f,.20f,.07f),unit(V(-.6f,.5f,-.7f)),V(1.2f,.95f,.6f),V(.72f,.76f,.80f),.006f,0};
+inline Mood PARED{unit(V(-.24f,-.23f,1)),V(1.45f,1.02f,.62f),V(.085f,.10f,.17f),V(.10f,.06f,.03f),unit(V(.5f,.6f,-.5f)),V(.45f,.55f,.85f),V(.06f,.08f,.12f),0,1};
 const V LUNA=unit(V(.12f,.36f,-1));
 inline float suelo(float x,float z){float d=ss(5,30,sqrt(x*x+z*z));return 1.7f*d*noise(x*.055f+9,z*.055f+3)+.8f*d+.03f*noise(x*.7f,z*.7f)-.0f;}
 inline V cielo(V d){float az=atan2f(d.x,-d.z),y=d.y;
@@ -30,6 +32,13 @@ struct Granja{
    for(float hh:{.48f,.96f}){V p(x,y+hh,z+.08f),q(x2,y2+hh+.05f*sin(i*3+hh*9),z2+.08f);V c=(p+q)*.5f,dd=q-p;Axes R;R.x=unit(dd);R.z=unit(cross(R.x,Y));R.y=cross(R.z,R.x);caja(S,c,{length(dd)*.52f,.07f,.03f},col(0x9a8872),R);}}
   roble(S,V(6.6f,0,-13),0);
  }
+ // pared del granero de cerca (z=-3), para el teatro de sombras. El suelo no proyecta: la luz sale de abajo.
+ static constexpr float PZ=-2.95f;
+ void pared(Stage&S){S.cast=false;S.mesh(90,90,[&](float u,float v){V p(-9+18*u,0,PZ+v*13);p.y=suelo(p.x,p.z);return Point{p,V(.1f),p,GROUND};});S.cast=true;V red=col(0x7c3026),wh=col(0xa89f90);
+  caja(S,{0,3.4f,PZ-.15f},{9,3.7f,.15f},red);caja(S,{0,.12f,PZ+.03f},{9,.14f,.05f},wh);caja(S,{0,5.6f,PZ+.03f},{9,.09f,.05f},wh);for(float x:{-3.3f,3.3f})caja(S,{x,3.f,PZ+.03f},{.09f,3.2f,.05f},wh);}
+ static V enPared(V p){V K=M.keyDir;V q=p-K*((p.z-PZ)/K.z);q.z=PZ+.012f;return q;}
+ void paca(Stage&S,V c,int pass){V h(.55f,.33f,.36f);if(!pass){caja(S,c+Y*h.y,h,col(0xc79a3c));for(float x:{-.25f,.25f})caja(S,c+V(x,h.y,0),h*V(.03f,1.03f,1.03f),col(0x6a3a22));}
+  else for(int i=0;i<7000;++i){RNG R{8000u+i*7u};int f=R.r()*3;V q(R.s(),R.s(),1),n=Z;if(f==1){q=V(R.s(),1,R.s());n=Y;}if(f==2){float sx=R.s()>0?1:-1;q=V(sx,R.s(),R.s());n=X*sx;}V p=c+Y*h.y+q*h;V d=unit(R.v()+n*.5f);S.hair(p,p+d*R.span(.05f,.13f),.0035f,light(unit(n+R.v()*.5f),unit(S.eye.p-p),col(0xe0b850)*(.6f+.6f*R.r()),S.shade(p,.03f),.8f),1,true);}}
  void roble(Stage&S,V o,int pass){o.y=suelo(o.x,o.z)-.1f;RNG R{61};V bark=col(0x5a4636);
   if(!pass)S.pipe(12,12,[&](float u){return Point{o+V(.25f*sin(u*3),2.9f*u,0),bark,V(.62f-.26f*u+.4f*sq(1-min(1.f,u*4)),0,0),WOOD};});
   for(int i=0;i<15;++i){float a=i*2.4f,r=.5f+1.9f*sqrt(i/15.f);V c=o+V(r*cos(a)*1.35f,3.9f+1.2f*R.s()+.9f*(1-r/2.4f),r*sin(a));float q=R.span(.95f,1.4f);V k=mix(col(0x3e5122),col(0x7d8a35),R.r());

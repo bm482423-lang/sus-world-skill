@@ -12,7 +12,7 @@ inline V light(V N,V E,V base,float sh,float ao,float fur=1){
  return c+M.rim*(base*.7f+V(.03f))*(r*(.15f+1.9f*f*fur))*(.4f+.6f*sh)*ao;
 }
 struct Bone{Axes A;V piv,pos;V operator()(V p)const{return pos+A(p-piv);}
- Bone child(V pv,V axis,float a)const{Bone b;b.piv=pv;b.pos=(*this)(pv);b.A=A;V w=A(axis);b.A.x=rot(A.x,w,a);b.A.y=rot(A.y,w,a);b.A.z=rot(A.z,w,a);return b;}};
+ Bone child(V pv,V axis,float a)const{Bone b;b.piv=pv;b.pos=(*this)(pv);b.A=A;V w=unit(A(axis));b.A.x=rot(A.x,w,a);b.A.y=rot(A.y,w,a);b.A.z=rot(A.z,w,a);return b;}};
 struct Blob{V a,b;float ra,rb;int bone=0;float k=.08f;V sc=1;};
 inline Blob ball(V c,V r,int bone=0,float k=.08f){return {c,c,0,0,bone,k,r};}
 inline float one(const Blob&b,V p){
@@ -80,6 +80,7 @@ inline vector<Eye> eyes;struct Lash{V a,b;float w;};inline vector<Lash> lashes;
 inline void pestanas(Stage&S){for(auto&l:lashes)S.hair(l.a,l.b,l.w,V(.01f),1,true);lashes.clear();}
 // open: 0 cerrado, 1 normal, 1.35 susto. brow: + preocupado, - enfadado
 inline void eye(Stage&S,V c,float r,Axes A,float d,V target,float open,float brow,V lid,V iris,float pupil=.55f,bool bar=false,float glow=0,float lash=1){
+ float sc=length(A.x);A.x=A.x/sc;A.y=A.y/sc;A.z=A.z/sc;r*=sc;
  Axes R=A.turn(A.y,d*.20f);V g=unit(unit(target-c)+A.x*(d*.09f));float lim=dot(g,A.z);if(lim<.94f){V s=unit(g-A.z*lim);g=A.z*.94f+s*.341f;}
  eyes.push_back({c,g,R,r,pupil,iris*.12f,iris,bar,glow});S.oval(c,V(r),V(1),EYE,R,56,V(eyes.size()-1,0,0));
  for(float sg:{-1.f,1.f}){

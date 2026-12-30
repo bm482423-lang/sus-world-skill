@@ -15,7 +15,7 @@ struct Axes {
  V x=X,y=Y,z=Z;
  V operator()(V p) const{return x*p.x+y*p.y+z*p.z;}
  V local(V p)const{return V(dot(x,p),dot(y,p),dot(z,p));}
- Axes turn(V axis,float a)const{return {rot(x,axis,a),rot(y,axis,a),rot(z,axis,a)};}
+ Axes turn(V axis,float a)const{axis=unit(axis);return {rot(x,axis,a),rot(y,axis,a),rot(z,axis,a)};}
 };
 struct Lens {
  int w=0,h=0;
@@ -43,7 +43,7 @@ struct Stage {
  vector<float> z,shadow;
  vector<Film> hit;
  Frame image;
- bool cast=true;
+ bool cast=true,sombra=false; // sombra: solo proyecta sombra, no se ve
  Stage(int W,int H,int scale=2):w(W*scale),h(H*scale),ss(scale),w0(W),h0(H),z(w*h,9999),hit(w*h),image(w,h){}
  void aim(V from,V at,float width,V up=Y){eye.aim(w,h,from,at,width,up);}
  void light(V dir,V at,float width,int res=1280){
@@ -73,6 +73,7 @@ struct Stage {
   if(cast&&ls)tri(a.l,b.l,c.l,ls,ls,[&](int k,float u,float v){
    float d=a.l.z+u*(b.l.z-a.l.z)+v*(c.l.z-a.l.z);shadow[k]=min(shadow[k],d);
   });
+  if(sombra)return;
   float ia=1/a.r.z,ib=1/b.r.z,ic=1/c.r.z;
   tri(a.r,b.r,c.r,w,h,[&](int k,float u,float v){
    float x=ia*(1-u-v),y=ib*u,t=ic*v,d=1/(x+y+t);

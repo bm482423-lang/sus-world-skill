@@ -16,6 +16,15 @@ Texto em todos: **o título, uma linha em branco e uma ou duas frases sobre a hi
 
 Mudar o texto de um post agendado: no Metricool, `updateScheduledPost` com o post inteiro (o id muda, o uuid não); no Buffer, `edit_post` só com `text`.
 
+## YouTube pela ligação direta (`motor/yt_enviar.py`)
+Escolha do Bruno (2026-12-30), porque o Metricool grátis passou a dar 4 vídeos de YouTube por mês. **Ainda não testada com o canal real: só usar depois de um envio de teste correr bem.** Até lá, o passo 3 não muda.
+- Chaves nas variáveis do ambiente: `YT_CLIENT_ID`, `YT_CLIENT_SECRET`, `YT_REFRESH_TOKEN`. Nunca as mostrar, nem as pedir no chat.
+- `python3 motor/yt_enviar.py quem` confirma que a chave é do canal Sus World.
+- `python3 motor/yt_enviar.py enviar v.mp4 --capa c.png --titulo "..." --texto t.txt --quando 2027-01-02T00:00` envia e agenda (hora de Lisboa). O vídeo fica privado e é o YouTube que o publica à hora.
+- `lista` mostra os 50 últimos, com a data; `mudar ID --quando ...` muda a data de um agendado.
+- O programa recusa um título que já exista no canal. Se a capa falhar, não reenviar o vídeo.
+- Nunca o mesmo vídeo aqui e no Metricool: no Metricool fica só o Instagram.
+
 ## Regras
 - Nunca dois vídeos no mesmo dia, nem o mesmo vídeo no mesmo canal pelos dois serviços.
 - Pedido do Bruno: não marcar como gerado por IA. Deixar de fora `isAiGenerated`, `isAiGeneratedContent` e `isAigc`.

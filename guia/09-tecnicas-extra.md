@@ -1,6 +1,6 @@
 # 9. Técnicas extra
 
-Acrescentadas a 2026-12-28, porque o Bruno pediu as técnicas "que forem preciso" de duas skills de guião, para os vídeos chegarem a mais gente. **São todas opcionais.** As 15 regras obrigatórias ganham sempre: se uma técnica daqui chocar com uma delas, não se usa.
+Acrescentadas a 2026-12-28, porque o Bruno pediu as técnicas "que forem preciso" de duas skills de guião, para os vídeos chegarem a mais gente. **São todas opcionais.** As 17 regras obrigatórias ganham sempre: se uma técnica daqui chocar com uma delas, não se usa.
 
 **Quantas:** continua a valer o limite de duas ou três opcionais por vídeo, contando T1 a T9 e as daqui. Cinco não contam, porque não juntam nada à história, só ajudam a escolher ou a cortar: **T12, T14, T24, T27 e T28**.
 

@@ -1,10 +1,10 @@
 # 2. As regras, uma a uma
 
-Há **15 regras obrigatórias** (R1 a R15) e **28 técnicas opcionais**: T1 a T9 aqui, T10 a T28 em [09](09-tecnicas-extra.md). Não há mais nenhuma. Se outro ficheiro parecer pedir algo que não está aqui, é explicação ou exemplo.
+Há **17 regras obrigatórias** (R1 a R17) e **28 técnicas opcionais**: T1 a T9 aqui, T10 a T28 em [09](09-tecnicas-extra.md). Não há mais nenhuma. Se outro ficheiro parecer pedir algo que não está aqui, é explicação ou exemplo.
 
 Cada regra diz sempre o mesmo: o que fazer, o que não fazer, um exemplo certo, um errado, quando passa, quando falha e como se arranja.
 
-**Como se usam:** um vídeo só avança com as 15 em "passa". Não há "quase passa". As opcionais nunca fazem um vídeo falhar.
+**Como se usam:** um vídeo só avança com as 17 em "passa". Não há "quase passa". As opcionais nunca fazem um vídeo falhar.
 
 Os exemplos vêm do SANTA (publicado), de outros vídeos nossos e da SOPA, a história completa de [07 Exemplos](07-exemplos.md).
 
@@ -25,6 +25,8 @@ Os exemplos vêm do SANTA (publicado), de outros vídeos nossos e da SOPA, a his
 | R13 | Dos 4 aos 12 s, piora para o Tomi; explica-se depois | Não perder gente no começo |
 | R14 | A primeira imagem é uma cara grande e uma só coisa estranha | Não perder gente no começo |
 | R15 | O ambiente fica mais assustador, por níveis | Suspense e medo |
+| R16 | As dúvidas encadeiam-se | Não perder gente no meio |
+| R17 | Cortar 10% no fim | Ritmo |
 
 ---
 
@@ -235,6 +237,36 @@ Pedido do Bruno, 2026-12-28: "quando o monstro aparece deve ser mais aterrador",
 - **Passa se:** a coluna "Nível" do [mapa das cenas](05-ritmo.md#o-mapa-das-cenas) está cheia e cada subida tem ao lado a falha que a causa; com um still de cada nível lado a lado, vê-se a diferença sem som; o Tomi reconhece-se em todos, em tamanho de telemóvel; e há 1 s de silêncio antes do nível 4.
 - **Falha se:** dois níveis seguidos parecem iguais, uma subida não tem falha, a mudança foi feita com um corte, ou a cara do Tomi se perde no escuro.
 - **Como se arranja:** afastar mais as cores dos dois níveis; juntar uma luz só para a cara do Tomi; alongar a passagem. Como se faz no motor: [05](05-ritmo.md#o-ambiente-por-níveis).
+
+## R16. As dúvidas encadeiam-se (obrigatória)
+
+Pedido do Bruno, 2026-12-31 ("Aplica o 1 e o 3"), a partir de um guia de vídeos curtos (@TheNecoHub). Vale para os vídeos novos. O meio perde gente quando quem vê sente que já percebeu tudo.
+
+- **Fazer:** escolher 2 ou 3 dúvidas pequenas que nascem **da** pergunta principal, e escrever em que segundo cada uma abre e em que segundo se responde.
+- **Fazer:** abrir a primeira logo a seguir ao gancho, com o que piora entre os 4 e os 12 s (R13). Abrir a seguinte **antes** de responder à anterior. Guardar a resposta principal para a revelação (R9).
+- **Fazer:** abrir a dúvida com uma coisa que acontece. Uma frase curta também serve: "Pero hay algo raro…", "Y ahí todo sale mal."
+- **Não fazer:** juntar um mistério de outra história, outro lugar ou outro twist (R2). As dúvidas pequenas são degraus da mesma pergunta.
+- **Não fazer:** abrir uma dúvida em cima de uma pista (R7), nem deixar uma sem resposta (R4). A coisa que assusta pode voltar noutro episódio, mas a dúvida deste fica respondida.
+- **Não confundir** com perguntas a quem vê no fim, que continuam proibidas (R12).
+- **Certo (exemplo inventado):** pergunta principal: quem toca o sino do celeiro? Aos 6 s, o sino toca e falta uma ovelha: onde está ela? Aos 20 s, a Lucera vê pegadas que sobem pela parede: de que são? Só aos 24 s encontra a ovelha, sã e salva, em cima do telhado. A dúvida das pegadas já estava aberta.
+- **Errado:** a ovelha aparece aos 20 s, e só aos 28 s surge outra coisa estranha. Durante 8 s não há nada para saber além do sino.
+- **Passa se:** a lista das dúvidas está cheia, cada uma abre antes de a anterior fechar, e todas têm a resposta copiada do guião ou de uma imagem planeada.
+- **Falha se:** há um momento, entre o gancho e a revelação, só com a pergunta principal aberta, exceto nos segundos mesmo antes da revelação; ou uma dúvida fica sem resposta.
+- **Como se arranja:** trazer a dúvida seguinte uma frase para trás; se não couber, atrasar a resposta da anterior; se não tiver resposta, tirá-la.
+
+## R17. Cortar 10% no fim (obrigatória)
+
+Mesmo pedido do Bruno, 2026-12-31. Combina com o ritmo rápido da série da quinta.
+
+- **Fazer:** escrever o guião com 167 a 194 palavras e depois tirar pelo menos 10%, para ficar nas 150 a 175 da R11. Faz-se **antes da voz**, quando ainda não custa nada.
+- **Fazer:** antes do render, repetir na folha de imagens: tirar cada plano, ou parte dele, que não traz nada de novo.
+- **A pergunta, frase a frase:** se eu tirar isto, alguém deixa de perceber, de gostar da personagem ou de ter medo? Se não, sai.
+- **Não fazer:** cortar as pausas marcadas, o silêncio antes do susto, o tempo para assentar depois da revelação, uma pista, ou a resposta a uma dúvida (R16). Nem acelerar a voz.
+- **Certo:** "Lucera entra en el granero, muy despacio, sin hacer ruido" passa a "Lucera entra en el granero". O devagar vê-se.
+- **Errado:** tirar 1 s de silêncio antes de aparecerem os olhos, para o vídeo ficar mais curto.
+- **Passa se:** estão guardadas as duas versões do guião, a segunda tem pelo menos menos 10% de palavras, e as duas frases da R1 ainda se contam só com ela.
+- **Falha se:** a versão final é a primeira, ou o corte tirou uma razão (R4).
+- **Como se arranja:** cortar primeiro o que a imagem mostra, depois os adjetivos, depois uma cena que só caiba com "e depois".
 
 ---
 

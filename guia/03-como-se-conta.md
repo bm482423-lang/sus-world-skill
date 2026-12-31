@@ -109,9 +109,11 @@ O meio não precisa de mais ideias. Precisa que **a mesma** pergunta aperte. Na 
 6. bate;
 7. entra.
 
-Sete degraus, uma pergunta, nenhum mistério novo. É assim que uma história simples aguenta 45 segundos.
+Sete degraus, uma pergunta, nenhum mistério de outra história. É assim que uma história simples aguenta 45 segundos.
 
-**Como verificar:** escrever a pergunta em que o público está a pensar em cada cena. Se mudar mais de uma vez, a história são duas.
+**Desde 2026-12-31, os degraus encadeiam-se ([R16](02-regras.md)):** cada um abre uma dúvida pequena, e a seguinte abre antes de essa ter resposta.
+
+**Como verificar:** escrever a pergunta em que o público está a pensar em cada cena, sem contar as dúvidas pequenas. Se a pergunta principal mudar mais de uma vez, a história são duas.
 
 ### "Por isso" e "mas"
 

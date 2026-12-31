@@ -114,7 +114,7 @@ O título, uma linha em branco e uma ou duas frases em espanhol (Bruno, 2026-12-
 1. **Ler em voz alta,** com as pausas. Onde se tropeça, reescrever.
 2. **Tapar o guião e contar a história.** O que se esquece ao contar está a mais.
 3. **Cortar o que a imagem mostra.**
-4. **Contar as palavras.**
+4. **Cortar 10%** ([R17](02-regras.md)): de 167–194 palavras para 150–175. Guardar as duas versões. **Contar as palavras.**
 5. **Sublinhar MAIÚSCULAS e perguntas.** Nenhuma pode tocar numa pista.
 6. **Ler a última frase e a primeira, seguidas.**
 7. Passar à [verificação A](06-verificar.md#a-antes-de-gastar-créditos-na-voz).

@@ -9,7 +9,7 @@ O modelo é o vídeo do SANTA. O Bruno disse que é "mais calmo e fixa muito mai
 | Ordem | Ficheiro | Para que serve | Quando voltar a ele |
 |---|---|---|---|
 | 1 | [01 Que história contar](01-que-historia.md) | Escolher a ideia certa | Antes de escolher o tema |
-| 2 | [02 As regras, uma a uma](02-regras.md) | As 15 obrigatórias e as 9 primeiras opcionais, com certo, errado e quando passa | Sempre que houver dúvida: é aqui que se decide |
+| 2 | [02 As regras, uma a uma](02-regras.md) | As 17 obrigatórias e as 9 primeiras opcionais, com certo, errado e quando passa | Sempre que houver dúvida: é aqui que se decide |
 | 3 | [03 Como se conta](03-como-se-conta.md) | Começo, meio, revelação e final | Enquanto se monta o enredo |
 | 4 | [04 O guião](04-guiao.md) | Escrever as frases, o final, o título e a voz | Ao escrever a narração |
 | 5 | [05 Ritmo, imagem e som](05-ritmo.md) | Conseguir a calma do SANTA no motor | Ao planear os planos, a voz e o som |
@@ -39,6 +39,8 @@ E o formato, que não muda de vídeo para vídeo:
 - a primeira imagem é uma cara grande e uma só coisa estranha (Bruno, 2026-12-28; [R14](02-regras.md));
 - entre os 4 e os 12 segundos acontece ao Tomi uma coisa pior, com ele no ecrã, e só depois se explica a regra (Bruno, 2026-12-28; [R13](02-regras.md));
 - o ambiente fica mais assustador por níveis, e cada falha do Tomi sobe um, sem mais cortes (Bruno, 2026-12-28; [R15](02-regras.md));
+- no meio há sempre uma dúvida pequena aberta, e a seguinte abre antes de a anterior ter resposta (Bruno, 2026-12-31; [R16](02-regras.md));
+- no fim, corta-se 10% do guião e o que não faz falta na imagem (Bruno, 2026-12-31; [R17](02-regras.md));
 - no fim, só a ponte do loop, **sem pergunta a quem vê e sem pedir para mandar o vídeo a alguém**;
 - voz do SANTA (Roberto);
 - tema que sirva para a data em que o vídeo sai;

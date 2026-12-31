@@ -62,7 +62,13 @@ Três momentos: antes da voz, antes do render e com o mp4 pronto. Cada um é mai
 - [ ] Começa no nível 1, e há 1 s de silêncio marcado antes do nível 4 (R15)
 - [ ] Nenhuma subida gasta um corte, e nenhuma cai numa pista (R15, R7)
 
-### 7. Formato
+### 7. O meio prende?
+
+- [ ] 2 ou 3 dúvidas pequenas, com o segundo em que cada uma abre e se responde; a seguinte abre antes de a anterior fechar (R16)
+- [ ] Todas têm resposta, nenhuma cai numa pista, e a principal só se responde na revelação (R16, R7)
+- [ ] Cortei pelo menos 10% das palavras, e as pausas e silêncios ficaram (R17)
+
+### 8. Formato
 
 - [ ] Não há PAUSA em [temas.md](../referencias/temas.md#de-quem-é-a-vez), e o estilo é o primeiro da fila ou, sem fila, o que vem a seguir ao do último vídeo feito (R12)
 - [ ] Gancho, ponte, título, época e limites: tudo "sim" na tabela da R12
@@ -85,6 +91,7 @@ Três momentos: antes da voz, antes do render e com o mp4 pronto. Cada um é mai
 - [ ] A imagem da revelação percebe-se sem ler a legenda
 - [ ] Um still de cada nível, lado a lado: vê-se piorar, e o Tomi reconhece-se em todos, em tamanho de telemóvel (R15)
 - [ ] As legendas não tapam olhos nem bocas
+- [ ] Tirei da folha cada plano, ou parte dele, que não traz nada de novo, sem tocar nos silêncios (R17)
 
 **Teste sem som:** pôr a folha de stills por ordem e contar a história só com ela. Se não se consegue, falta uma imagem, e não uma frase.
 
@@ -122,6 +129,8 @@ Só se agenda com tudo certo. O que não consigo verificar é o som ao ouvido: m
 | Primeira imagem com coisas a mais | Aproximar a câmara da cara | Deixar a segunda coisa entrar depois de 1 s | – |
 | Os níveis parecem iguais (R15) | Afastar as cores dos dois | Juntar nevoeiro ou tirar um som | – |
 | O Tomi perde-se no escuro (R15) | Uma luz só para a cara dele | Clarear o nível 3 | – |
+| Um momento sem dúvida aberta (R16) | Abrir a seguinte uma frase mais cedo | Atrasar a resposta da anterior | – |
+| Uma dúvida sem resposta (R16) | Responder-lhe numa imagem ou frase curta | Tirá-la | – |
 | Não me sinto com ela | Um gesto que lhe custe alguma coisa | Fazer o gesto causar o problema | – |
 
 **Depois de mudar o enredo, a verificação A começa outra vez do princípio.** Uma correção numa ponta costuma partir a outra.

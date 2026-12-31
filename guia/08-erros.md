@@ -33,7 +33,7 @@ O que já correu mal, porque correu mal e como se arranja. Quando um vídeo novo
 ### Um enredo para cumprir o guia
 - **O que aconteceu:** o guia antigo pedia tantas coisas (duas reviravoltas, três pistas, decisão com custo, momento leve, golpe final, algo novo a cada 3 s) que os guiões tentavam meter todas em 70 s.
 - **Regra:** R2, e a regra das opcionais.
-- **Como seria hoje:** as 15 obrigatórias e, no máximo, duas ou três opcionais, com a razão escrita.
+- **Como seria hoje:** as 17 obrigatórias e, no máximo, duas ou três opcionais, com a razão escrita.
 
 ### Um começo que para para dar a data
 - **O que aconteceu:** 11 dos 14 primeiros guiões tinham "Es noche de Reyes" ou parecido entre os 3 e os 7 s. TODOS e NIEVE perderam muita gente entre os 4 e os 12 s.
@@ -107,5 +107,5 @@ O que já correu mal, porque correu mal e como se arranja. Quando um vídeo novo
 
 1. O que aconteceu, com as palavras do Bruno, se ele falou.
 2. Porquê, com um número ou uma frase do guião.
-3. A regra que falhou. Se nenhuma falhou, **não criar logo outra**: ver primeiro se uma das 15 pode ser mais clara.
+3. A regra que falhou. Se nenhuma falhou, **não criar logo outra**: ver primeiro se uma das 17 pode ser mais clara.
 4. Como seria hoje.

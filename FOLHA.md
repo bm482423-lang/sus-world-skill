@@ -3,7 +3,7 @@
 Feita a 2026-12-29: o Bruno aprovou os cortes de tokens "sem perder qualidade". Tem tudo o que é **obrigatório**. O `guia/` e as `referencias/` continuam a valer e servem de consulta: abre-se só a parte indicada, com `grep` ou `sed -n`, quando há dúvida ou um teste falha. Se esta folha e o guia não disserem o mesmo, ganha o mais recente. O que o Bruno disser ganha a tudo.
 
 ## Série da quinta (pedido do Bruno, 2026-12-30)
-Os vídeos novos passam a ser acontecimentos estranhos e assustadores numa quinta, com a vaca Lucera em vez do Tomi, animais estranhos (uns amigos, outros não) e ligação a uma coisa viral. **Ritmo rápido** (Bruno, 2026-12-30, achou o teste lento): algo novo a cada 2-4 s; ganha à regra da imagem calma. Sem vídeos de teste: faz-se logo o episódio final. O primeiro (o ombro) é mostrado ao Bruno antes de agendar (estado e personagens: memória, `topics/sus-world-farm-series.md`). Motor: `motor-granja/README.md`. Muda só a ideia principal e a imagem: onde esta folha diz Tomi, lê-se Lucera, e os estilos A/B/C, as personagens em 2D e o Sculta não se aplicam. O resto continua obrigatório: R1 a R15, tempos, voz, música, verificações e publicação.
+Os vídeos novos passam a ser acontecimentos estranhos e assustadores numa quinta, com a vaca Lucera em vez do Tomi, animais estranhos (uns amigos, outros não) e ligação a uma coisa viral. **Ritmo rápido** (Bruno, 2026-12-30, achou o teste lento): algo novo a cada 2-4 s; ganha à regra da imagem calma. Sem vídeos de teste: faz-se logo o episódio final. O primeiro (o ombro) é mostrado ao Bruno antes de agendar (estado e personagens: memória, `topics/sus-world-farm-series.md`). Motor: `motor-granja/README.md`. Muda só a ideia principal e a imagem: onde esta folha diz Tomi, lê-se Lucera, e os estilos A/B/C, as personagens em 2D e o Sculta não se aplicam. O resto continua obrigatório: R1 a R17, tempos, voz, música, verificações e publicação.
 
 ## Gastar pouco sem baixar a qualidade
 - Ler por inteiro só: esta folha, `motor/API.md`, `referencias/temas.md` (até à linha 40) e as notas da memória que a tarefa indica. Não ler `chars.js`, `world.js`, `vivo.js`, `fx.js`, `guioes.md`, nem os guias por ordem.
@@ -28,7 +28,7 @@ Métricas em `getAnalyticsDataByMetrics` (brandId 8420812), últimos 10 dias:
 - **Recusados pelo Bruno:** aldeia ou cidade com regra ou proibição, objetos à porta, monstro que vem à noite, lista de regras, impostor à porta, lobo disfarçado. Não começar por "En este pueblo".
 - Nunca repetir ideia, categoria dos últimos 3 vídeos nem mecanismo do anterior. 2 em cada 3 fora de casa. Sem pessoas reais ou famosas.
 
-## 4. As 15 regras (todas têm de passar)
+## 4. As 17 regras (todas têm de passar)
 | | Passa se |
 |---|---|
 | R1 | A história **com o final** cabe em 2 frases de 30 palavras no máximo, que uma criança de 10 anos entende sem perguntar nada |
@@ -46,27 +46,29 @@ Métricas em `getAnalyticsDataByMetrics` (brandId 8420812), últimos 10 dias:
 | R13 | Entre os 4 e os 12 s acontece ao Tomi **uma** coisa pior do que a do gancho. Nesses segundos nada se explica (regra, data, lugar, personagens). O Tomi está em 7 ou mais dos 9 stills |
 | R14 | Frame 0: cara do Tomi assustada, cerca de 2/3 da largura, e no máximo **uma** coisa estranha (a do gancho, nunca uma pista) |
 | R15 | O ambiente sobe um nível a cada falha do Tomi (abaixo), devagar, sem cortes nem clarões, e nunca por causa de uma pista |
+| R16 | **Dúvidas encadeadas:** 2 ou 3 dúvidas pequenas dentro da pergunta principal. A primeira abre logo a seguir ao gancho; a seguinte abre **antes** de a anterior ter resposta; a principal só se responde na revelação. Todas têm resposta, e nenhuma cai numa pista (R7) |
+| R17 | **Cortar 10%:** o guião escreve-se com 167–194 palavras e corta-se pelo menos 10%, até às 150–175 da R11. Antes do render, tirar também o que não faz falta na imagem. Nunca se cortam as pausas marcadas nem os silêncios |
 
 **R15, níveis:** 1 normal, quente, sons do sítio, música completa → 2 primeira falha (4–12 s): mais frio, sombras maiores, menos instrumentos → 3 segunda falha: luzes falham, nevoeiro, câmara aproxima-se, som grave → 4 o que assusta aparece: **1 s de silêncio total**, primeiro sombra ou olhos, depois enorme visto de baixo, 1 a 2 s no máximo, som forte → 5 depois do twist: a cor volta se acaba bem, fica escuro se acaba mal. No C, o 4 é quase ser descoberto. Cada subida demora 2–4 s. O Tomi vê-se sempre, com luz na cara. Se for de noite, o nível 1 é a noite acolhedora.
 
 **Se duas chocarem:** perceber-se à primeira > calma e simplicidade > não se adivinhar > o resto. Técnicas opcionais (T1–T28, `guia/02` e `guia/09`): 2 ou 3 no máximo, e só se a história pedir.
 
 ## 5. Enredo e guião
-**Folha do enredo**, uma frase por linha, pela ordem fim → história falsa → começo: 1 verdade · 2 imagem da verdade · 3 frase da revelação · 4 história falsa · 5 pergunta dos 3 s · 6 o que o Tomi quer e o gesto · 7 o que ele faz que causa o problema · 8 pistas, com o que parecem e o que são · 9 porque acaba assim · 10 emoção · 11 o que piora aos 4–12 s · 12 as falhas que sobem o ambiente. Uma linha que precise de duas frases = enredo complicado: parar e simplificar.
+**Folha do enredo**, uma frase por linha, pela ordem fim → história falsa → começo: 1 verdade · 2 imagem da verdade · 3 frase da revelação · 4 história falsa · 5 pergunta dos 3 s · 6 o que o Tomi quer e o gesto · 7 o que ele faz que causa o problema · 8 pistas, com o que parecem e o que são · 9 porque acaba assim · 10 emoção · 11 o que piora aos 4–12 s · 12 as falhas que sobem o ambiente · 13 as dúvidas pequenas, cada uma com o segundo em que abre e o segundo em que se responde (R16; esta linha pode ter 2 ou 3 frases). Outra linha que precise de duas frases = enredo complicado: parar e simplificar.
 
 | Segundos | O quê | Palavras |
 |---|---|---|
 | 0–4 | Gancho: a coisa estranha já a acontecer, dita na primeira frase | 12–18 |
 | 4–12 | Piora para o Tomi, com o gesto | 20–30 |
 | 12–30 | O que faltar explicar, a acontecer; corre mal por causa dele | 30–40 |
-| 30–47 | **A mesma** pergunta aperta, degrau a degrau | 35–45 |
+| 30–47 | **A mesma** pergunta aperta, degrau a degrau, com a dúvida seguinte já aberta (R16) | 35–45 |
 | 47–54 | Revelação | 3–10 |
 | 54–71 | O que muda a seguir (não acabar só em pena) | 30–45 |
 | 71–73 | Ponte que liga à primeira frase | 3–7 |
 
 - Espanhol latino neutro, presente, frases de 3–12 palavras, uma ação cada, palavras de criança. O que acontece vem primeiro. Não narrar o que se vê. Diálogo curto com o nome antes. Uma MAIÚSCULA por frase no máximo. Pausas marcadas `(1 s)`.
 - Emoção em inglês, uma por mudança: `[curious] [whispers] [nervous] [gasps] [softly] [shouting] [warmly]`. A revelação costuma pedir calma.
-- Rever: ler em voz alta, contar a história de cor, cortar o que a imagem mostra, `wc -w` sem as indicações, ler a última frase seguida da primeira.
+- Rever: ler em voz alta, contar a história de cor, cortar o que a imagem mostra, **cortar 10%** (R17: guardar as duas versões), `wc -w` sem as indicações, ler a última frase seguida da primeira.
 - **Mapa das cenas:** cena · segundos · lugar · o que se passa · nível · como entra · mudanças gastas (10 no máximo).
 
 ## 6. Formato do canal (R12)
@@ -79,11 +81,11 @@ Métricas em `getAnalyticsDataByMetrics` (brandId 8420812), últimos 10 dias:
 - Frame 0 = capa = último frame. Título no terço de cima. Legendas de 1–2 palavras, nunca sobre olhos ou boca.
 
 ## 7. Verificação A, antes da voz (com a prova ao lado)
-1. R1 a R9, R13 e R14, uma a uma. Seis perguntas respondidas só com frases do guião: quem é e o que quer? o que é estranho? o que correu mal e porquê? porque fez cada um o que fez? o que se descobre? porque acaba assim?
+1. R1 a R9, R13, R14, R16 e R17, uma a uma. Seis perguntas respondidas só com frases do guião: quem é e o que quer? o que é estranho? o que correu mal e porquê? porque fez cada um o que fez? o que se descobre? porque acaba assim?
 2. **Leitores de fora** (Agent, model haiku ou sonnet, só com o texto do guião): dois leem tudo e contam a história e o que não perceberam; dois leem só até aos 22 s e dão 3 finais; dois até aos 48 s e dão 3 finais. Se a história sair errada ou o nosso final aparecer, corrigir e repetir com leitores novos.
 3. Palavras, pausas, mapa com 10 mudanças ou menos, cada nível com a falha que o causa, ponto 6.
 
-**Quando falha:** duas frases → tirar um lugar, nome ou poder; depois outra razão; depois outra ideia. Cena solta → cortar. Adivinha-se aos 22 s → mudar a pista; aos 48 s → tirar a última. Já existe → outra premissa do mesmo estilo. Revelação com explicação → outra imagem. Nada piora aos 4–12 s → trazer para os 6 s a cena mais forte. Depois de mudar o enredo, a verificação A começa do princípio. Mais em `guia/06-verificar.md`.
+**Quando falha:** duas frases → tirar um lugar, nome ou poder; depois outra razão; depois outra ideia. Cena solta → cortar. Adivinha-se aos 22 s → mudar a pista; aos 48 s → tirar a última. Já existe → outra premissa do mesmo estilo. Revelação com explicação → outra imagem. Nada piora aos 4–12 s → trazer para os 6 s a cena mais forte. Um momento sem dúvida aberta → abrir a seguinte uma frase mais cedo. Dúvida sem resposta → responder-lhe ou tirá-la. Depois de mudar o enredo, a verificação A começa do princípio. Mais em `guia/06-verificar.md`.
 
 ## 8. Voz e som
 - Voz **sempre** Roberto, `kv8mm0O10LmmJ1KUHP4L`, `eleven_v4`, uma só take. Sem ela, parar. `voice.py`: `W`, `KEEP`, `SP=1`.
@@ -92,7 +94,7 @@ Métricas em `getAnalyticsDataByMetrics` (brandId 8420812), últimos 10 dias:
 - 3 sons fortes no máximo. Efeitos só para o que se vê, no frame certo. Chuva, fogo e vento em `AMB`. **`voicecheck` OK nas três linhas**; não baixar os limites. −14 LUFS.
 
 ## 9. Imagem, verificações B e C
-**B, antes do render:** `planos.py` passa · folha com o meio de cada plano **e de cada viagem**: uma coisa importante, percebida em 1 s, nada atravessado · stills dos 4 aos 12 s · um still de cada nível lado a lado, com o Tomi visível · frame 0 (R14, não mostra o final) e último · pistas visíveis sem saltarem · legendas fora das caras · a revelação percebe-se sem legenda · a história conta-se só com a folha.
+**B, antes do render:** `planos.py` passa · folha com o meio de cada plano **e de cada viagem**: uma coisa importante, percebida em 1 s, nada atravessado · stills dos 4 aos 12 s · um still de cada nível lado a lado, com o Tomi visível · frame 0 (R14, não mostra o final) e último · pistas visíveis sem saltarem · legendas fora das caras · a revelação percebe-se sem legenda · a história conta-se só com a folha · tirado o que não faz falta (R17).
 **C, no mp4:** 70–75 s · `ritmo.py` 12 ou menos · voicecheck · −14 LUFS · música presente e a zero onde a tabela diz · 1 s de silêncio antes do nível 4 · frame 0 = capa = último · sem frames pretos · folha com 3 frames por segundo e legendas (`hoja.sh`) vista toda.
 Guardar mp4, capa.png e `motor/` sem frames em `/mnt/project-files/sus-world/<data>-<slug>/`.
 

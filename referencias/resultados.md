@@ -55,6 +55,7 @@ Com menos de ~14 vídeos, um padrão é uma **pista**, não uma prova. Não muda
 | 12-29 | CARRO (11 h, ainda a crescer; o Bruno disse "gostei"; abertura nova, R13 e R14; sem pergunta no final; estilo A, 73,9 s) | – | 2068 | 275 | 41,1 s | 21,4 s | 20,8% |
 | 12-29 (16:00) | GORRA (estilo C, o primeiro; ambiente que escurece por níveis, R15; música criada cena a cena; técnicas opcionais T17, T21 e T23) | – | | | | | |
 | 2027-01-01 | BAILA (estilo B; parte de uma moda do momento, os vídeos de dança; R13, R14, R15; música criada cena a cena; técnicas opcionais T8 e T15; 73,2 s) | – | | | | | |
+| 2027-01-02 | TECHO (quinta, episódio 2; tema "a cena de que todos falam"; R16 e R17; 73,0 s; uma coisa nova a cada 2-4 s) | – | | | | | |
 
 ## Pistas até agora
 - **CARRO (só 11 h, lido a 2026-12-29 às 11:40):** o maior tempo médio de sempre no Instagram (41,1 s, 56% do vídeo; o SANTA tem 54%) e no TikTok (21,4 s; o SANTA tem 15,7 s), e quase o menor número de saltos (20,8%). É o primeiro com a abertura nova (R13, R14) e sem pergunta final. É uma pista a favor da abertura nova: confirmar com a GORRA e o BAILA. O MIDE, também do estilo A mas com a abertura antiga, tem 24,0 s e 29,2%.

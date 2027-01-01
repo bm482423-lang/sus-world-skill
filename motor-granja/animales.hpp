@@ -57,7 +57,8 @@ struct Vaca{
    for(int i=0;i<4;++i){auto&q=b[3+i*2];V f=L[i].foot;for(float d:{-1.f,1.f})S.mesh(18,8,[&](float u,float v){float a=u*TAU,r=v<.75f?1-.22f*v/.75f:.78f*(1-(v-.75f)*4);float y=min(v/.75f,1.f)*.15f;return Point{q(V(f.x+d*.056f+.064f*r*cos(a),y,f.z+.025f+.125f*r*sin(a)-.03f*y/.1f)),PEZ*(.7f+.5f*v),V(a*3,y*30,0),SKIN};});}
    H=Bone{A.turn(A.y,P.ny+P.hy),V(0),b[1](V(0,2.06f,.96f))};H.A=H.A.turn(H.A.x,-P.hp).turn(H.A.z,0);H.A=H.A.turn(H.A.z,P.hr);
    J=H.child({0,-.10f,.18f},X,P.mouth*.42f);hb={H,J};head.pose(S,hb);
-   for(float d:{-1.f,1.f}){eye(S,eyeW(d),.106f,H.A,d,P.look,P.open,P.brow,NEGRO*1.2f,col(0x8a4a1c),.50f,false,P.glow);
+   for(float d:{-1.f,1.f}){eye(S,eyeW(d),.106f,H.A,d,P.look,P.open,P.brow,mix(col(0x80645c),NEGRO*1.2f,ss(.03f,.15f,P.open)),col(0x8a4a1c),.50f,false,P.glow);
+
     V n=surf(HB,{d*.105f,-.10f,.95f},-Z);Axes R=H.A.turn(H.A.y,d*.45f).turn(H.A.z,-d*.30f);S.oval(H(n+V(0,0,-.012f)),V(.047f,.030f,.022f),col(0x3a1416),DARK,R,20);S.oval(H(n+V(-d*.008f,.034f,-.012f)),V(.055f,.014f,.02f),ROSA*1.02f,SKIN,R,18);}
    float W=.205f;auto mo=[&](float u,float v){float x=(2*u-1)*W,y=lip(x,P.smile);V a=surf(HB,{x,y,.95f},-Z);V hi=H(a),lo=J(a-Y*.004f);lo=mix(hi,lo,pow(sat(sin(PI*clip(u,.0f,1))),.55f));return mix(hi,lo,v)+H.A.z*(.006f+.02f*sin(PI*v)*P.mouth);};
    if(P.mouth>.03f)S.mesh(40,12,[&](float u,float v){return Point{mo(u,v),mix(col(0x2a0a10),col(0xd86a6c),ss(.55f,.7f,v-1.2f*sq(u-.5f))),V(u,v,0),WET};});

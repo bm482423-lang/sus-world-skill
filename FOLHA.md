@@ -11,13 +11,13 @@ Os vídeos novos passam a ser acontecimentos estranhos e assustadores numa quint
 - **Não cortar:** Opus, o teste dos leitores, a procura de cópias, as folhas de imagens, as verificações A, B e C. Se uma regra ficar em dúvida, lê-se a regra completa em `guia/02-regras.md`.
 
 ## 1. Data
-Próxima meia-noite livre (00:00 de Lisboa). Ver Metricool `getScheduledPosts` (blogId 8420812) **e** Buffer `list_posts` (org 6b082097b1b925c96ec42369, status só `["scheduled"]`). Livre = sem vídeo em nenhum dos dois e sem reserva na memória. Rascunhos não ocupam. Nunca dois vídeos no mesmo dia. O tema tem de servir para a **data em que sai**: 1–26 dez Natal · 27 dez–1 jan passagem de ano · 2–6 jan Reis · 14 fev · Carnaval · Páscoa · Dia da Mãe e do Pai · verão · regresso às aulas · 24 out–2 nov Halloween e Mortos. Perto da festa, ela faz parte do enredo; longe, a estação do ano chega.
+Próxima meia-noite livre (00:00 de Lisboa). Ver Metricool `getScheduledPosts` (blogId 8420812) **e** Buffer `list_posts` (org 6b082097b1b925c96ec42369, status só `["scheduled"]`). Ver também `python3 motor/yt_enviar.py lista` (YouTube). Livre = sem vídeo em nenhum dos três e sem reserva na memória. Rascunhos não ocupam. Nunca dois vídeos no mesmo dia. O tema tem de servir para a **data em que sai**: 1–26 dez Natal · 27 dez–1 jan passagem de ano · 2–6 jan Reis · 14 fev · Carnaval · Páscoa · Dia da Mãe e do Pai · verão · regresso às aulas · 24 out–2 nov Halloween e Mortos. Perto da festa, ela faz parte do enredo; longe, a estação do ano chega.
 
 ## 2. Resultados (10 min no máximo, só ler)
 Métricas em `getAnalyticsDataByMetrics` (brandId 8420812), últimos 10 dias:
 - TikTok TKPO02,05,07 (views),08,09,10,13 (até ao fim),15 (tempo médio) · Instagram IGRE02,03,23 (views),24 (tempo),30 (saltaram),07,10,21 · YouTube YTVV02,17,06 (views),08 (tempo),09,11,12. O que faltar: Buffer `list_posts` status `["sent"]`, includeMetrics true.
 - Contam a partir das 48 h; fecham aos 7 dias. Atualizar as linhas em `referencias/resultados.md` e na memória. Um padrão é uma pista; não mudar tudo por um vídeo.
-- **Confirmar o vídeo que saiu na última meia-noite** nos três canais, com a capa. Se o YouTube falhou por "Video Uploads per day": criar só o do YouTube para mais tarde hoje, depois das 08:15. Nunca repetir os canais que saíram.
+- **Confirmar o vídeo que saiu na última meia-noite** nos três canais, com a capa. No YouTube, `yt_enviar.py lista` tem de dar "public"; se ainda estiver "private", `mudar ID --quando` para daqui a uns minutos, sem reenviar o vídeo. Nunca repetir os canais que saíram.
 
 ## 3. Tema e estilo
 - Estilos em rotação: **A** uma pessoa faz sempre a mesma coisa estranha (porque é que ela faz isto? a razão assusta, e percebe-se por um objeto); **B** um lugar pequeno e concreto onde acontece sempre a mesma coisa (porque é que aqui é assim?); **C** o Tomi faz uma coisa pequena e errada e esconde-a, e o problema cresce **por** a esconder (completa-se "por esconder __, aconteceu __"; sem culpa grave nem lição de moral). De quem é a vez: a fila de `referencias/temas.md`; sem fila, o que vem a seguir ao último feito, A, B, C.
@@ -99,13 +99,13 @@ Métricas em `getAnalyticsDataByMetrics` (brandId 8420812), últimos 10 dias:
 Guardar mp4, capa.png e `motor/` sem frames em `/mnt/project-files/sus-world/<data>-<slug>/`.
 
 ## 10. Agendar, sem perguntar
-1. Ver outra vez os dois calendários. Se a data mudou e o tema já não é da época, não agendar e avisar.
+1. Ver outra vez os três calendários. Se a data mudou e o tema já não é da época, não agendar e avisar.
 2. `sus-world-media` (add_repo com push): `videos/<slug>.mp4` e `covers/<slug>.png` em main, menos de 100 MB, do render original. Confirmar que os dois endereços raw descarregam.
 3. **Texto:** título, linha em branco, 1 ou 2 frases em espanhol: o que acontece no começo, com as palavras que alguém pesquisa, e "Una historia corta de misterio y miedo, en dibujos animados." adaptada. Nunca a razão nem uma pista. Sem perguntas, pedidos ou hashtags.
-4. **YouTube + Instagram:** Metricool `createScheduledPost`, media raw, `videoThumbnailUrl` raw da capa. YouTube type short, ENTERTAINMENT, público, madeForKids false, notifySubscribers false. Instagram REEL, showReelOnFeed true.
+4. **YouTube:** `python3 motor/yt_enviar.py enviar v.mp4 --capa capa.png --titulo "..." --texto t.txt --quando AAAA-MM-DDT00:00` (hora de Lisboa, capa até 2 MB, t.txt com o texto do ponto 3). Nunca também pelo Metricool. Se der erro: correr `lista` antes de repetir; se faltar uma chave ou for recusada, agendar os outros dois canais e dizer ao Bruno qual é, sem a pedir no chat. **Instagram:** Metricool `createScheduledPost` só com Instagram, media raw, `videoThumbnailUrl` raw da capa, REEL, showReelOnFeed true.
 5. **TikTok:** Buffer, canal 6b082aec8541f09ecbaf049e: `upload_asset` (url raw) → `create_post` automatic, customScheduled, dueAt, metadata.tiktok.title, thumbnailOffset 0. Buffer cheio (10) → Metricool, à parte: videoCoverMilliseconds 0, PUBLIC_TO_EVERYONE. Nunca nos dois.
 6. **NUNCA marcar como gerado por IA:** deixar de fora isAiGenerated, isAiGeneratedContent e isAigc (pedido do Bruno).
-7. Confirmar os três nos calendários.
+7. Confirmar: YouTube com `python3 motor/yt_enviar.py lista` (private, com a data em "sai"), Instagram no Metricool, TikTok no Buffer.
 
 ## 11. Registar
 - **Memória:** tema `[estilo · categoria · mecanismo · sítio]`, emoção, pasta do motor em `topics-done`; data e ids em `publishing`; DONE em `trends`; linha nova em `results`.

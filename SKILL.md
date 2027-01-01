@@ -15,7 +15,7 @@ Para um vídeo novo, ler por inteiro só a **[folha de trabalho](FOLHA.md)** (to
 
 ## Passos
 0. **Há PAUSA?** Ver [de quem é a vez](referencias/temas.md#de-quem-é-a-vez). Com a pausa escrita, não se faz nenhum vídeo até o Bruno dizer.
-1. **Data primeiro.** Encontrar a próxima meia-noite livre (00:00 de Lisboa, um vídeo por dia), vendo o Metricool e o Buffer. O tema tem de ser da época dessa data, não do dia em que o vídeo é feito.
+1. **Data primeiro.** Encontrar a próxima meia-noite livre (00:00 de Lisboa, um vídeo por dia), vendo o YouTube (`motor/yt_enviar.py lista`), o Metricool e o Buffer. O tema tem de ser da época dessa data, não do dia em que o vídeo é feito.
 2. **Resultados.** Ler os números recentes, atualizar `referencias/resultados.md` e usar o que resultou.
 3. **Tema e título.** [Guia 01](guia/01-que-historia.md). **Rodar três estilos** (Bruno, 2026-12-27 e 2026-12-28): A, uma pessoa que faz uma coisa estranha; B, um lugar onde acontece uma; C, uma coisa errada que o Tomi fez e esconde. Fazer o primeiro da fila de `temas.md`; com a fila vazia, o que vem a seguir ao último feito (primeira linha da tabela). Cinco ideias, procurar cópias da premissa no YouTube, comparar a primeira imagem das três melhores, escolher uma. Ver as regras de rotação em `temas.md`. Escrever 3 títulos e escolher o mais irresistível.
 4. **Enredo e guião.** [Guia 03](guia/03-como-se-conta.md): preencher a folha do enredo e contar a história em duas frases simples. [Guia 04](guia/04-guiao.md): escrever o guião, 150–175 palavras, com as pausas marcadas. [Guia 05](guia/05-ritmo.md): fazer o mapa das cenas, com o nível do ambiente de cada uma. **Antes de gastar créditos na voz, passar a verificação A de [guia 06](guia/06-verificar.md), com a prova ao lado de cada resposta.** A clareza vem antes do espanto.
@@ -26,7 +26,7 @@ Para um vídeo novo, ler por inteiro só a **[folha de trabalho](FOLHA.md)** (to
 9. **Render e montagem.** 4 processos em paralelo, em segundo plano (cerca de 16 min); depois `mix.py` e `enc.sh`. A capa é o frame 0, guardado como `capa.png`.
 10. **Verificar o mp4,** com a verificação C do guia 06. Duração 70–75 s, som a −14 LUFS, `voicecheck` com OK nas três linhas (voz acima da música, do ambiente e de tudo), frame 0 igual à capa, loop sem salto, nenhum frame vazio. Correr `ritmo.py` e guardar os dois números: mais de 12 mudanças bruscas é para corrigir antes de agendar.
 11. **Guardar** mp4, `capa.png` e `motor/` (sem frames) em `/mnt/project-files/sus-world/<data>-<slug>/`.
-12. **Publicar.** Enviar mp4 e capa para `sus-world-media` e agendar: YouTube e Instagram pelo Metricool, TikTok pelo Buffer. Não é preciso perguntar ao Bruno. Confirmar nos dois calendários. Ver [publicação](referencias/publicacao.md).
+12. **Publicar.** Enviar mp4 e capa para `sus-world-media` e agendar: YouTube por `motor/yt_enviar.py`, Instagram pelo Metricool, TikTok pelo Buffer. Não é preciso perguntar ao Bruno. Confirmar nos três. Ver [publicação](referencias/publicacao.md).
 13. **Registar o que se aprendeu** (abaixo) e dizer ao Bruno o título, a data e a história em duas frases, com o vídeo e a capa.
 
 ## Registar, sempre, no fim de cada vídeo

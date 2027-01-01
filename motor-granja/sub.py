@@ -9,6 +9,7 @@ for i,(w,a,b) in enumerate(W):
     nxt=W[i+1][0] if i+1<len(W) else ''
     mayus=nxt[:1] in '¡¿' or nxt[:1].isupper() and nxt not in('Lucera','Pita','Pita,','SUBIR')
     if len(cur)>1 and cur[-2][0]=='en' and w=='ella':mayus=True
+    if w[-1] in '.?!:…' or w=='Yo,':mayus=True
     if mayus or gap>.35 or len(cur)>=2 and w.lower().strip('¡¿!?,') not in corta or len(cur)>=3 or len(txt)>11:g.append(cur);cur=[]
 f=lambda t:'0:%02d:%05.2f'%(t//60,t%60)
 o=H

@@ -16,11 +16,11 @@ inline V cielo(V d){float az=atan2f(d.x,-d.z),y=d.y;
 inline void caja(Stage&S,V c,V h,V k,Axes A={},int tag=WOOD){auto P=[&](float x,float y,float z){V q(x*h.x,y*h.y,z*h.z);return Point{c+A(q),k,q+c,tag};};
  S.face(P(-1,-1,1),P(1,-1,1),P(1,1,1),P(-1,1,1));S.face(P(1,-1,-1),P(-1,-1,-1),P(-1,1,-1),P(1,1,-1));S.face(P(1,-1,1),P(1,-1,-1),P(1,1,-1),P(1,1,1));S.face(P(-1,-1,-1),P(-1,-1,1),P(-1,1,1),P(-1,1,-1));S.face(P(-1,1,1),P(1,1,1),P(1,1,-1),P(-1,1,-1));}
 struct Granja{
- V barn=V(-5.4f,0,-11);float valla=-3.4f;bool luz=true;
+ V barn=V(-5.4f,0,-11);float giro=.42f;float valla=-3.4f;bool luz=true;
  void solido(Stage&S){
   // suelo, más fino cerca del centro
   S.mesh(170,170,[&](float u,float v){float a=2*u-1,b=2*v-1;float x=a*(6+54*a*a),z=-10+b*(8+44*b*b);return Point{V(x,suelo(x,z),z),V(.1f),V(x,0,z),GROUND};});
-  Axes A=Axes{}.turn(Y,.42f);V o=barn;o.y=suelo(o.x,o.z)-.1f;auto W=[&](V p){return o+A(p);};V red=col(0x8e2f22),wh=col(0xd8cdb8),rf=col(0x4d4240);
+  Axes A=Axes{}.turn(Y,giro);V o=barn;o.y=suelo(o.x,o.z)-.1f;auto W=[&](V p){return o+A(p);};V red=col(0x8e2f22),wh=col(0xd8cdb8),rf=col(0x4d4240);
   const float w=2.7f,h=3.2f,d=3.8f;V pf[5]={{-w,0,0},{-w,h,0},{0,h+2.5f,0},{w,h,0},{w,0,0}};V k1(-w*.72f,h+1.5f,0),k2(w*.72f,h+1.5f,0);
   auto P=[&](V p,V c){return Point{W(p),c,p,WOOD};};
   for(float z:{d,-d}){V q=Z*z;S.face(P(pf[0]+q,red),P(pf[4]+q,red),P(pf[3]+q,red),P(pf[1]+q,red));S.face(P(pf[1]+q,red),P(pf[3]+q,red),P(k2+q,red),P(k1+q,red));S.triangle(P(k1+q,red),P(k2+q,red),P(pf[2]+q,red));}

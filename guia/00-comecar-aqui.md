@@ -36,7 +36,7 @@ E o formato, que não muda de vídeo para vídeo:
 
 - [três estilos, um de cada vez](01-que-historia.md#três-estilos-um-de-cada-vez): A, uma pessoa estranha; B, um lugar estranho; C, um segredo do dia a dia;
 - gancho nos primeiros 3 segundos;
-- a primeira imagem é uma cara grande e uma só coisa estranha (Bruno, 2026-12-28; [R14](02-regras.md));
+- a primeira imagem é uma cara grande e uma só coisa estranha (Bruno, 2026-12-28), e essa coisa é a trend, reconhecida em 1 s (Bruno, 2027-01-01; [R14](02-regras.md));
 - entre os 4 e os 12 segundos acontece ao Tomi uma coisa pior, com ele no ecrã, e só depois se explica a regra (Bruno, 2026-12-28; [R13](02-regras.md));
 - o ambiente fica mais assustador por níveis, e cada falha do Tomi sobe um, sem mais cortes (Bruno, 2026-12-28; [R15](02-regras.md));
 - no meio há sempre uma dúvida pequena aberta, e a seguinte abre antes de a anterior ter resposta (Bruno, 2026-12-31; [R16](02-regras.md));

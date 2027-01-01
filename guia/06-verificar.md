@@ -36,6 +36,7 @@ Três momentos: antes da voz, antes do render e com o mp4 pronto. Cada um é mai
 - [ ] Nenhuma frase entre os 4 e os 12 s explica a regra, a data, o lugar ou outra personagem (R13)
 - [ ] Comparei as primeiras imagens de três ideias antes do guião, e as três frases estão guardadas ([01](01-que-historia.md#comparar-três-primeiras-imagens))
 - [ ] A primeira imagem planeada é uma cara grande e, no máximo, uma coisa estranha (R14)
+- [ ] Essa coisa é a trend, e reconhece-se em 1 s sem título nem som (R14)
 
 ### 4. O final está guardado?
 
@@ -86,7 +87,7 @@ Três momentos: antes da voz, antes do render e com o mp4 pronto. Cada um é mai
 - [ ] Ninguém está dentro de um objeto nem tapado por ele
 - [ ] As pistas veem-se, sem saltarem à vista
 - [ ] O frame 0 não mostra o final
-- [ ] No frame 0, a cabeça do Tomi ocupa cerca de dois terços da largura, com 0 ou 1 coisas estranhas (R14)
+- [ ] No frame 0, a cabeça do Tomi ocupa cerca de dois terços da largura, com 0 ou 1 coisas estranhas, e a trend reconhece-se no still sem título (R14)
 - [ ] Vi os stills dos segundos 4 a 12, um por segundo: o Tomi está em pelo menos 7 dos 9 (R13)
 - [ ] A imagem da revelação percebe-se sem ler a legenda
 - [ ] Um still de cada nível, lado a lado: vê-se piorar, e o Tomi reconhece-se em todos, em tamanho de telemóvel (R15)

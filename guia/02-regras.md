@@ -23,7 +23,7 @@ Os exemplos vêm do SANTA (publicado), de outros vídeos nossos e da SOPA, a his
 | R11 | 150 a 175 palavras, com pausas, sem acelerar | Calma |
 | R12 | Formato fixo do canal | Canal |
 | R13 | Dos 4 aos 12 s, piora para o Tomi; explica-se depois | Não perder gente no começo |
-| R14 | A primeira imagem é uma cara grande e uma só coisa estranha | Não perder gente no começo |
+| R14 | A primeira imagem é uma cara grande e uma só coisa estranha, que é a trend | Não perder gente no começo |
 | R15 | O ambiente fica mais assustador, por níveis | Suspense e medo |
 | R16 | As dúvidas encadeiam-se | Não perder gente no meio |
 | R17 | Cortar 10% no fim | Ritmo |
@@ -194,7 +194,7 @@ Pedido do Bruno, 2026-12-28 ("aplica as duas"). Em OLVIDARA, TODOS e NIEVE, foi 
 - **Como se arranja:** procurar a cena mais forte até aos 25 s e trazê-la para os 6 s. A explicação passa para o lugar dela.
 - **Se a personagem principal não for o Tomi,** a regra vale para ela.
 
-## R14. A primeira imagem é uma cara grande e uma só coisa estranha (obrigatória)
+## R14. A primeira imagem é uma cara grande e uma só coisa estranha, que é a trend (obrigatória)
 
 Pedido do Bruno, 2026-12-28. É o frame 0, que é também a capa e o último frame.
 
@@ -207,6 +207,18 @@ Pedido do Bruno, 2026-12-28. É o frame 0, que é também a capa e o último fra
 - **Passa se:** a cabeça do Tomi, com o gorro, ocupa cerca de dois terços da largura; contam-se 0 ou 1 coisas estranhas; e, visto o still 1 segundo em tamanho de telemóvel, diz-se o que lá está numa frase curta.
 - **Falha se:** a frase precisa de um "e também".
 - **Como se arranja:** aproximar a câmara, e deixar a segunda coisa entrar depois de 1 s.
+
+**A trend reconhece-se logo na primeira imagem.** O Bruno disse que sim a 2027-01-01; vale para os vídeos da quinta a partir do episódio 3.
+
+- **Fazer:** a coisa estranha ao lado da cara **é** a trend, na forma em que toda a gente a viu no telemóvel. Não se junta uma segunda coisa: continua a ser uma cara e uma coisa.
+- **Não fazer:** aproveitar só a situação da trend; explicá-la no título ou na voz; usar marcas, personagens de filmes, pessoas reais ou músicas reais.
+- **Certo (luzes no céu):** a cara da Lucera e, por cima do celeiro, uma bola de luz no céu escuro, como nos vídeos de telemóvel.
+- **Errado (TECHO):** a trend era a cena pós-créditos de um filme, mas a imagem era um telhado. Ninguém a liga ao filme.
+- **Passa se:** visto o still 1 segundo, sem título nem som, a frase que diz o que lá está já contém o nome da trend ("uma vaca e uma luz estranha no céu").
+- **Falha se:** é preciso acrescentar "isto vem de…".
+- **Se chocar com "não pode denunciar o final":** mostra-se a trend e esconde-se a razão (a luz vê-se; o fio e a boca, não).
+- **Como se arranja:** primeiro mudar a imagem; se nenhuma serve, mudar de tema, na pesquisa e não a meio do vídeo.
+
 - **O que não sabemos:** que a primeira imagem é que faz passar à frente é uma pista, com 5 vídeos comparados. Os dois terços são um número do Claude.
 
 ## R15. O ambiente fica mais assustador, por níveis (obrigatória)

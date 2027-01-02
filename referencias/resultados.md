@@ -19,6 +19,22 @@ Com menos de ~14 vídeos, um padrão é uma **pista**, não uma prova. Não muda
 ## O que o Bruno acha que funciona melhor, por confirmar nos números
 - 2026-12-27: histórias estranhas e meio assustadoras (a cidade onde todos andam de costas, o gigante adormecido). No mesmo dia achou esse molde muito visto e pediu para alternar dois estilos, A (uma pessoa estranha) e B (um lugar estranho); disse também que "coisas assustadoras aumentam" o público. A 2026-12-28 juntou-se o C (um segredo do dia a dia). Marcar o estilo de cada vídeo e comparar. Ver [temas.md](temas.md).
 
+## Leitura de 2027-01-02, cerca das 11:00
+Visualizações YouTube / Instagram · tempo médio no Instagram · saltaram no Instagram. "–" = sem dados.
+
+| Vídeo | YouTube | Instagram | Tempo médio | Saltaram |
+|---|---|---|---|---|
+| TECHO (11 h) | 489 | 1831 | 34,2 s | – |
+| HOMBRO | 1512 | 1877 | 30,5 s | 24,7 % |
+| BAILA | 1146 | 1523 | 31,4 s | 24,7 % |
+| FOTO | **8234** | 1391 | 31,8 s | 23,0 % |
+| LLAMA | 1801 | 1313 | 36,8 s | 22,1 % |
+| UVA | 1334 | 201 | 28,9 s | 21,4 % |
+| CARRO | – | 2074 | 41,0 s | 20,9 % |
+| GORRA | – | 251 | 23,6 s | 21,5 % |
+
+A FOTO (a mãe nunca aparece nas fotografias) é o melhor de sempre no YouTube. Daí a regra do Bruno de 2027-01-02: cada episódio da quinta tem um familiar próximo, como a mãe ou o pai, e um momento triste, sem perder o susto. É pista, não prova.
+
 ## Números (lidos a 2026-12-24; SANTA no YouTube e MERIENDA a 2026-12-25; SANTA, TODOS, NIEVE, OLVIDARA e Compilação a 2026-12-27, 11:36; todos os de 12-23 em diante outra vez a 2026-12-28: YouTube às 09:58, TikTok às 04:22, Instagram às 11:36; de OLVIDARA em diante, Instagram e TikTok a 2026-12-29, 11:40)
 "–" quer dizer sem dados. "Saltaram" é quem saiu nos primeiros 3 s no Instagram.
 

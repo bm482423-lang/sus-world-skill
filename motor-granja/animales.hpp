@@ -18,6 +18,7 @@ template<class F>inline void ear(Stage&S,F place,V out,V in,float len,float wid,
  for(int i=0;i<9000;++i){RNG R{seed+i*77u};float a=R.r()*TAU,b=asinf(R.s());V q=e(a,b),n=unit(cross(e(a+.01f,b)-e(a-.01f,b),e(a,b+.01f)-e(a,b-.01f)));V p=place(q),N=unit(place(q+n*.01f)-p),G=unit(place(q+V(.01f,.002f*sin(a)*4,0))-p);float k=cos(a)*cos(b);Skin::strand(S,p,N,G,fl*(k>.6f?.45f:1),.0022f,ccol(a,b),0,seed+i,t);}
 }
 struct Vaca{
+ static inline V OSC=NEGRO;V osc=NEGRO;
  Skin body,udder,head;Leg L[4];Blobs HB;
  static float dot2(V p){return norm2(p);}
  static V bodyCol(V p,V){float w=.05f*fbm3(p*7,2);float s=p.x<0?31:0;float n=noise3(p*1.75f+V(3.3f+s,1.7f,.6f))+.25f*noise3(p*4+V(s))+w;
@@ -26,12 +27,12 @@ struct Vaca{
   k=max(k,ss(.62f,.72f,p.z+w)*ss(1.38f,1.50f,p.y+w*2));                                             // cuello oscuro
   float hz=(p.z+.92f)/.42f,hy=(p.y-1.20f)/.42f;float near=ss(.75f,.62f,length(V(hz,hy,0)));k*=1-near*ss(.1f,.2f,x);
   k=max(k,ss(.03f,-.03f,heart(hz,hy)+w)*ss(.12f,.2f,x));                                           // corazón en la cadera
-  k*=1-ss(.66f,.56f,p.y+w);return mix(CREMA,NEGRO,k);}
- static V headCol(V p,V){float w=.012f*fbm3(p*18,2);float mz=ss(.50f,.55f,p.z-.55f*max(0.f,p.y+.04f)+w+.34f*ss(-.10f,-.26f,p.y));V c=mix(NEGRO,CREMA,mz);
+  k*=1-ss(.66f,.56f,p.y+w);return mix(CREMA,OSC,k);}
+ static V headCol(V p,V){float w=.012f*fbm3(p*18,2);float mz=ss(.50f,.55f,p.z-.55f*max(0.f,p.y+.04f)+w+.34f*ss(-.10f,-.26f,p.y));V c=mix(OSC,CREMA,mz);
   float st=star(p.x,p.y-.235f,.125f)+w*.4f;if(p.z>.05f)c=mix(c,CREMA,ss(.006f,-.006f,st));
   float no=ss(.10f,-.02f,sq(p.x/.245f)+sq((p.y+.125f)/.15f)-1+w*3)*ss(.50f,.58f,p.z);c=mix(c,ROSA*(.92f+.3f*fbm3(p*40,2)),no);return c;}
  static float nose(V p){return ss(.10f,-.02f,sq(p.x/.245f)+sq((p.y+.125f)/.15f)-1)*ss(.50f,.58f,p.z);}
- Vaca(){
+ Vaca(V oscuro=NEGRO){OSC=osc=oscuro;
   Blobs b{ball({0,1.27f,-.82f},{.40f,.42f,.46f},0,.2f),ball({0,1.16f,-.22f},{.47f,.49f,.72f},0,.25f),ball({0,1.23f,.36f},{.37f,.48f,.42f},0,.2f),{{0,1.42f,.42f},{0,1.98f,.86f},.31f,.215f,1,.22f},ball({0,1.02f,.62f},{.20f,.26f,.18f},0,.2f)};
   for(float x:{-1.f,1.f}){b.push_back(ball({x*.235f,1.44f,.38f},{.155f,.23f,.19f},x>0?4:2,.13f));if(x>0)b.push_back(ball({.25f,1.40f,.40f},{.21f,.21f,.23f},4,.12f));}
   for(int i=0;i<4;++i){float x=(i&1)?1:-1;bool fr=i<2;Leg&l=L[i];if(fr)l={{.23f*x,1.05f,.40f},{.23f*x,.64f,.43f},{.23f*x,.10f,.40f}};else l={{.25f*x,1.12f,-.86f},{.25f*x,.68f,-1.02f},{.25f*x,.10f,-.94f}};
@@ -43,21 +44,21 @@ struct Vaca{
   for(float d:{-1.f,1.f}){HB.push_back(ball({d*.195f,.225f,.19f},{.10f,.055f,.09f},0,.07f));HB.push_back(ball({d*.17f,-.05f,.22f},{.12f,.12f,.15f},0,.08f));}
   head.build(HB,.0155f,headCol,[](V p,V n){V g=unit(V(p.x*1.2f,p.y*.6f+.25f,-1));return Hair{g,(.036f+.012f*ss(.2f,-.1f,p.z))*(1-nose(p))*ss(.115f,.18f,length(V(abs(p.x)-.156f,p.y-.108f,p.z-.262f)))-.002f};},120000);head.hw=.0019f;
  }
- Bone H;V eyeW(float d)const{return H(V(d*.156f,.108f,.262f));}
+ Bone H,Cu;V eyeW(float d)const{return H(V(d*.156f,.108f,.262f));}
  float lip(float x,float s)const{return -.228f+(.25f+s*1.1f)*x*x;}
  void draw(Stage&S,const Pose&P,float t,int pass){
   static vector<Bone> b;static Bone J;static vector<Bone> hb;
-  Axes A=Axes{}.turn(Y,P.yaw);float br=.012f*sin(t*2.2f)+P.breath;
+  Axes A=escala(Axes{}.turn(Y,P.yaw),P.scale);float br=.012f*sin(t*2.2f)+P.breath;
   if(pass==0){
-   float bob=P.go*(.018f*cos(P.walk*TAU*2)-.035f);Bone B{A,V(0),P.pos+Y*bob};B.A=B.A.turn(B.A.z,.025f*P.go*sin(P.walk*TAU)+P.roll+.13f*P.hombro);b.assign(10,B);
+   float bob=P.go*(.018f*cos(P.walk*TAU*2)-.035f);Bone B{A,V(0),P.pos+Y*bob};B.A=B.A.turn(Axes{}.turn(Y,P.yaw).z,.025f*P.go*sin(P.walk*TAU)+P.roll+.13f*P.hombro);b.assign(10,B);
    b[1]=B.child({0,1.45f,.40f},Y,P.ny);b[1]=[&]{Bone c=b[1];V w=c.A.x;c.A=c.A.turn(w,-P.np+br);return c;}();
-   const float ph[4]={.25f,.75f,0,.5f};
+   Cu=b[1];const float ph[4]={.25f,.75f,0,.5f};
    for(int i=0;i<4;++i){float a,c;float hu=i==1?P.hombro:0;V f=step(L[i].foot,P.walk+ph[i],P.go,.66f,.17f)-Y*bob;f.y-=.13f*hu;ik(L[i],f,i<2?1:-1,a,c);int u=2+i*2;b[u]=B.child(L[i].hip,X,a);b[u].pos+=B.A(V(.07f,.34f,.05f))*hu;Bone lo=B.child(L[i].hip,X,c);lo.piv=L[i].knee;lo.pos=b[u](L[i].knee);b[u+1]=lo;}
    body.pose(S,b);udder.pose(S,b);
    for(int i=0;i<4;++i){auto&q=b[3+i*2];V f=L[i].foot;for(float d:{-1.f,1.f})S.mesh(18,8,[&](float u,float v){float a=u*TAU,r=v<.75f?1-.22f*v/.75f:.78f*(1-(v-.75f)*4);float y=min(v/.75f,1.f)*.15f;return Point{q(V(f.x+d*.056f+.064f*r*cos(a),y,f.z+.025f+.125f*r*sin(a)-.03f*y/.1f)),PEZ*(.7f+.5f*v),V(a*3,y*30,0),SKIN};});}
    H=Bone{A.turn(A.y,P.ny+P.hy),V(0),b[1](V(0,2.06f,.96f))};H.A=H.A.turn(H.A.x,-P.hp).turn(H.A.z,0);H.A=H.A.turn(H.A.z,P.hr);
    J=H.child({0,-.10f,.18f},X,P.mouth*.42f);hb={H,J};head.pose(S,hb);
-   for(float d:{-1.f,1.f}){eye(S,eyeW(d),.106f,H.A,d,P.look,P.open,P.brow,mix(col(0x80645c),NEGRO*1.2f,ss(.03f,.15f,P.open)),col(0x8a4a1c),.50f,false,P.glow);
+   for(float d:{-1.f,1.f}){eye(S,eyeW(d),.106f,H.A,d,P.look,P.open,P.brow,mix(col(0x80645c),osc*1.2f,ss(.03f,.15f,P.open)),col(0x8a4a1c),.50f,false,P.glow);
 
     V n=surf(HB,{d*.105f,-.10f,.95f},-Z);Axes R=H.A.turn(H.A.y,d*.45f).turn(H.A.z,-d*.30f);S.oval(H(n+V(0,0,-.012f)),V(.047f,.030f,.022f),col(0x3a1416),DARK,R,20);S.oval(H(n+V(-d*.008f,.034f,-.012f)),V(.055f,.014f,.02f),ROSA*1.02f,SKIN,R,18);}
    float W=.205f;auto mo=[&](float u,float v){float x=(2*u-1)*W,y=lip(x,P.smile);V a=surf(HB,{x,y,.95f},-Z);V hi=H(a),lo=J(a-Y*.004f);lo=mix(hi,lo,pow(sat(sin(PI*clip(u,.0f,1))),.55f));return mix(hi,lo,v)+H.A.z*(.006f+.02f*sin(PI*v)*P.mouth);};
@@ -67,23 +68,23 @@ struct Vaca{
   auto ep=[&](float d,float an){return [=,this](V q){q=rot(q,X,-.35f);q=rot(q,Z,an);q=rot(q,Y,-.25f);q.x*=d;return H(V(d*.225f,.195f,-.03f)+q);};};
   float fl=.10f*gauss((frac(t*.37f)-.5f)/.03f)*sin(t*38);
   auto tail=[&](float u){V p=mix(V(0,1.45f,-1.24f),V(0,.62f,-1.42f),u);p.z-=.16f*sin(u*PI);p.x+=.16f*u*u*sin(t*1.7f-u*2)+.05f*P.go*sin(P.walk*TAU)*u;return b[0](p);};
-  if(pass==0){tube(S,tail,[](float u){return .05f-.025f*u;},[](float u){return u<.35f?NEGRO:CREMA;},24,PELT);
+  if(pass==0){tube(S,tail,[](float u){return .05f-.025f*u;},[this](float u){return u<.35f?osc:CREMA;},24,PELT);
    for(float d:{-1.f,1.f})(void)d;}
   if(pass==1){body.fur(S,t);head.fur(S,t,2.2f);
-   tubeFur(S,tail,[](float u){return .05f-.025f*u;},[](float u){return u<.35f?NEGRO:CREMA;},5000,.05f,.0025f,0,t,99);
-   for(int i=0;i<2600;++i){RNG R{5000u+i*31u};float u=.80f+.2f*R.r();V p=tail(u),e=p+V(R.s()*.10f,-.34f-.16f*R.r(),R.s()*.10f-.02f)+X*(.05f*sin(t*1.7f-3));V m=mix(p,e,.5f)+V(R.s(),0,R.s())*.05f;V c=mix(CREMA,NEGRO,ss(.35f,.7f,R.r()))*(.6f+.6f*R.r());c=light(unit(V(R.s(),.2f,R.s())),unit(S.eye.p-p),c,S.shade(p,.02f),.8f);S.hair(p,m,.0035f,c,.95f,true);S.hair(m,e,.0025f,c,.9f,true);}
+   tubeFur(S,tail,[](float u){return .05f-.025f*u;},[this](float u){return u<.35f?osc:CREMA;},5000,.05f,.0025f,0,t,99);
+   for(int i=0;i<2600;++i){RNG R{5000u+i*31u};float u=.80f+.2f*R.r();V p=tail(u),e=p+V(R.s()*.10f,-.34f-.16f*R.r(),R.s()*.10f-.02f)+X*(.05f*sin(t*1.7f-3));V m=mix(p,e,.5f)+V(R.s(),0,R.s())*.05f;V c=mix(CREMA,osc,ss(.35f,.7f,R.r()))*(.6f+.6f*R.r());c=light(unit(V(R.s(),.2f,R.s())),unit(S.eye.p-p),c,S.shade(p,.02f),.8f)+foco(p,Y,c);S.hair(p,m,.0035f,c,.95f,true);S.hair(m,e,.0025f,c,.9f,true);}
    // flequillo crema, mechones rizados
    for(int k=0;k<84;++k){RNG R{900u+k*17u};float a=R.r()*TAU,q=sqrt(R.r());V r0(q*.15f*cos(a),.36f+.02f*R.s(),-.02f+q*.12f*sin(a));V dir=unit(V(r0.x*5+R.s()*.5f,1.f,.25f+R.s()*.5f));float ln=R.span(.13f,.24f),cr=R.span(2.4f,4.2f),ph=R.r()*TAU;V sx=ortho(dir),sy=cross(dir,sx);
-    for(int i=0;i<85;++i){V j=R.v()*.011f;float br2=.45f+.75f*R.r();V pr=0;for(int n=0;n<=16;++n){float u=n/16.f;V p=r0+j*(1.6f-1.35f*u*u)+V(0,-.03f*(1-u),0)+dir*(ln*u)+(sx*cos(ph+u*cr*2)+sy*sin(ph+u*cr*2))*((.036f+.012f*u)*min(1.f,u*3))+V(r0.x*1.6f,-.05f,.06f)*(u*u*.5f)+X*(.012f*u*sin(t*2+k));V p0=p-V(0,.36f,0);p=H(p);if(n){V m=H.A(unit(V(p0.x*1.2f,.10f,p0.z)+j*14+(sx*cos(ph+u*cr*2)+sy*sin(ph+u*cr*2))*.22f));V c=light(m,unit(S.eye.p-p),CREMA*1.05f*br2,S.shade(p,.03f),.35f+.65f*u)*(.55f+.55f*u);S.hair(pr,p,.0021f*(1-.5f*u),c,.95f,true);}pr=p;}}}
+    for(int i=0;i<85;++i){V j=R.v()*.011f;float br2=.45f+.75f*R.r();V pr=0;for(int n=0;n<=16;++n){float u=n/16.f;V p=r0+j*(1.6f-1.35f*u*u)+V(0,-.03f*(1-u),0)+dir*(ln*u)+(sx*cos(ph+u*cr*2)+sy*sin(ph+u*cr*2))*((.036f+.012f*u)*min(1.f,u*3))+V(r0.x*1.6f,-.05f,.06f)*(u*u*.5f)+X*(.012f*u*sin(t*2+k));V p0=p-V(0,.36f,0);p=H(p);if(n){V m=H.A(unit(V(p0.x*1.2f,.10f,p0.z)+j*14+(sx*cos(ph+u*cr*2)+sy*sin(ph+u*cr*2))*.22f));V c=(light(m,unit(S.eye.p-p),CREMA*1.05f*br2,S.shade(p,.03f),.35f+.65f*u)+foco(p,m,CREMA*br2))*(.55f+.55f*u);S.hair(pr,p,.0021f*(1-.5f*u),c,.95f,true);}pr=p;}}}
    for(float d:{-1.f,1.f})for(int i=0;i<12;++i){RNG R{300u+i*7u+(d>0?500u:0u)};V p=surf(HB,{d*R.span(.12f,.21f),R.span(-.22f,-.14f),.9f},-Z);V e=p+V(d*R.span(.08f,.18f),R.span(-.10f,.03f),R.span(.03f,.1f));S.hair(H(p),H(e),.0014f,M.key*.4f+M.amb*.4f,.6f);}
   }
   if(pass==1||pass==0)for(float d:{-1.f,1.f}){float an=(d<0?P.earL:P.earR)+.12f+fl*(d>0?1:0);if(pass==0){Stage&Q=S;auto pl=ep(d,an);auto e=[&](float a,float b2){float f=sin(a),h=cos(a),r=cos(b2),y=sin(b2);return V(.40f*(.5f+.5f*y),.145f*r*f*(1-.25f*y),-(h>0?.045f:.085f)*sq(r*h));};
-    Q.mesh(48,30,[&](float u,float v){float a=u*TAU,q=(v-.5f)*PI;return Point{pl(e(a,q)),mix(NEGRO,ROSA*.8f,ss(.42f,.66f,cos(a)*cos(q)))*.85f,V(a,q,0),PELT};});}
+    Q.mesh(48,30,[&](float u,float v){float a=u*TAU,q=(v-.5f)*PI;return Point{pl(e(a,q)),mix(osc,ROSA*.8f,ss(.42f,.66f,cos(a)*cos(q)))*.85f,V(a,q,0),PELT};});}
    else {earFur(S,ep(d,an),t,d>0?70000u:90000u);}}
  }
  template<class F>void earFur(Stage&S,F place,float t,unsigned seed){
   auto e=[&](float a,float b2){float f=sin(a),h=cos(a),r=cos(b2),y=sin(b2);return V(.40f*(.5f+.5f*y),.145f*r*f*(1-.25f*y),-(h>0?.045f:.085f)*sq(r*h));};
-  for(int i=0;i<12000;++i){RNG R{seed+i*77u};float a=R.r()*TAU,b=asinf(R.s());V q=e(a,b),n=unit(cross(e(a+.01f,b)-e(a-.01f,b),e(a,b+.01f)-e(a,b-.01f)));V p=place(q),N=unit(place(q+n*.01f)-p);if(dot(N,unit(S.eye.p-p))<0&&cos(a)>0)continue;V G=unit(place(q+V(.01f,.006f*sin(a),0))-p);float k=cos(a)*cos(b);Skin::strand(S,p,N,G,k>.6f?.018f:.042f,.002f,mix(NEGRO,ROSA*.8f,ss(.42f,.66f,k)),0,seed+i,t);}
+  for(int i=0;i<12000;++i){RNG R{seed+i*77u};float a=R.r()*TAU,b=asinf(R.s());V q=e(a,b),n=unit(cross(e(a+.01f,b)-e(a-.01f,b),e(a,b+.01f)-e(a,b-.01f)));V p=place(q),N=unit(place(q+n*.01f)-p);if(dot(N,unit(S.eye.p-p))<0&&cos(a)>0)continue;V G=unit(place(q+V(.01f,.006f*sin(a),0))-p);float k=cos(a)*cos(b);Skin::strand(S,p,N,G,k>.6f?.018f:.042f,.002f,mix(osc,ROSA*.8f,ss(.42f,.66f,k)),0,seed+i,t);}
  }
 };
 struct Gallina{ // Pita: cuerpo de gallina, patas de dos metros

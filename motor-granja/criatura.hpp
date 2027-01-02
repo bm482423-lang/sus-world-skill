@@ -11,6 +11,9 @@ inline V light(V N,V E,V base,float sh,float ao,float fur=1){
  V c=base*(M.key*d+M.amb*(.55f+.45f*N.y)*ao+M.bounce*sat(-N.y*.6f+.35f)*ao);
  return c+M.rim*(base*.7f+V(.03f))*(r*(.15f+1.9f*f*fur))*(.4f+.6f*sh)*ao;
 }
+// Luz de bola (Foco): ilumina lo cercano, sin sombra. VIENTO inclina el pelo y la hierba.
+struct Foco{V p,c;float r=2;bool on=false;};inline Foco FOCO;inline V VIENTO;
+inline V foco(V p,V N,V base){if(!FOCO.on)return 0;V d=FOCO.p-p;float q=norm2(d);return base*FOCO.c*(sat(dot(N,unit(d))*.7f+.3f)/(1+q/sq(FOCO.r)));}
 struct Bone{Axes A;V piv,pos;V operator()(V p)const{return pos+A(p-piv);}
  Bone child(V pv,V axis,float a)const{Bone b;b.piv=pv;b.pos=(*this)(pv);b.A=A;V w=unit(A(axis));b.A.x=rot(A.x,w,a);b.A.y=rot(A.y,w,a);b.A.z=rot(A.z,w,a);return b;}};
 struct Blob{V a,b;float ra,rb;int bone=0;float k=.08f;V sc=1;};
@@ -67,9 +70,9 @@ struct Skin{
  static void strand(Stage&S,V p,V m,V g,float len,float w,V c,float curl,unsigned id,float t){
   V E=unit(S.eye.p-p);float fc=dot(E,m);if(fc<-.35f)return;
   RNG R{id*7919u+13};float q=R.r(),s=R.r();len*=.7f+.6f*q*q;g=unit(g-m*dot(g,m));
-  V d=unit(g+m*(.42f+.25f*R.r())+R.v()*.16f+X*(.05f*sin(t*2.1f+p.x*3+p.z*2)));
+  V d=unit(g+m*(.42f+.25f*R.r())+R.v()*.16f+X*(.05f*sin(t*2.1f+p.x*3+p.z*2))+VIENTO*(.7f+.5f*sin(t*17+p.x*9+p.y*7)));
   V nn=unit(m+g*.15f+R.v()*.12f);float sh=S.shade(p+m*.02f,.02f,1.6f);
-  V b=light(nn,E,c*(.72f+.5f*s),sh,.55f+.45f*q);
+  V b=light(nn,E,c*(.72f+.5f*s),sh,.55f+.45f*q)+foco(p,nn,c*(.72f+.5f*s));
   V e=p+d*len+g*(len*.25f),o=p-m*.008f,h=mix(p,e,.5f)+m*(len*.13f);
   if(curl>0){V k=unit(cross(m,g)+R.v()*.5f);h+=k*(curl*len*(s-.5f)*2);e+=m*(curl*len*.3f)-g*(curl*len*.6f);}
   S.hair(o,h,w,b*.85f,.95f,true);S.hair(h,e,w*.6f,b*1.12f,.85f,true);
